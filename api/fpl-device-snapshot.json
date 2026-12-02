@@ -1,27 +1,27 @@
 {
   "project": "AI x Kanitnan FPL Quest",
-  "updated_at_th": "2026-12-01T21:35:54.257+07:00",
-  "generated_at": "2026-12-01T14:35:54.257Z",
-  "gameweek": 12,
-  "deadline_th": "2026-11-28T01:30:00.000+07:00",
-  "deadline_utc": "2026-11-27T18:30:00Z",
-  "status": "final",
+  "updated_at_th": "2026-12-02T19:53:35.858+07:00",
+  "generated_at": "2026-12-02T12:53:35.858Z",
+  "gameweek": 13,
+  "deadline_th": "2026-12-02T01:30:00.000+07:00",
+  "deadline_utc": "2026-12-01T18:30:00Z",
+  "status": "provisional",
   "team": {
     "name": "Yedtsuna",
     "entry_id": 3944270,
     "rank": 2,
     "points": 767,
-    "gw_points": 50,
-    "money_in_bank": "£0.5m",
+    "gw_points": 0,
+    "money_in_bank": "£0.3m",
     "confidence": null,
     "risk_level": "not_assessed"
   },
   "starting_formation": "3-4-3",
   "starting_xi": [
     {
-      "name": "Verbruggen",
-      "club": "Brighton",
-      "fixture": "NEW (H)",
+      "name": "Kinsky",
+      "club": "Spurs",
+      "fixture": "FUL (H)",
       "kit": null,
       "captain": false,
       "vice_captain": false
@@ -29,15 +29,15 @@
     {
       "name": "Gabriel",
       "club": "Arsenal",
-      "fixture": "MCI (H)",
+      "fixture": "BRE (A)",
       "kit": null,
       "captain": false,
       "vice_captain": false
     },
     {
-      "name": "Bogle",
-      "club": "Leeds",
-      "fixture": "COV (H)",
+      "name": "Van Hecke",
+      "club": "Spurs",
+      "fixture": "FUL (H)",
       "kit": null,
       "captain": false,
       "vice_captain": false
@@ -45,23 +45,23 @@
     {
       "name": "De Cuyper",
       "club": "Brighton",
-      "fixture": "NEW (H)",
-      "kit": null,
-      "captain": false,
-      "vice_captain": true
-    },
-    {
-      "name": "Wirtz",
-      "club": "Liverpool",
-      "fixture": "EVE (A)",
+      "fixture": "BOU (A)",
       "kit": null,
       "captain": false,
       "vice_captain": false
     },
     {
+      "name": "Wirtz",
+      "club": "Liverpool",
+      "fixture": "SUN (H)",
+      "kit": null,
+      "captain": false,
+      "vice_captain": true
+    },
+    {
       "name": "Groß",
       "club": "Brighton",
-      "fixture": "NEW (H)",
+      "fixture": "BOU (A)",
       "kit": null,
       "captain": false,
       "vice_captain": false
@@ -69,15 +69,15 @@
     {
       "name": "Tavernier",
       "club": "Bournemouth",
-      "fixture": "FUL (A)",
+      "fixture": "BHA (H)",
       "kit": null,
       "captain": false,
       "vice_captain": false
     },
     {
-      "name": "Mbeumo",
-      "club": "Man Utd",
-      "fixture": "BRE (H)",
+      "name": "Rogers",
+      "club": "Chelsea",
+      "fixture": "CRY (H)",
       "kit": null,
       "captain": false,
       "vice_captain": false
@@ -85,15 +85,15 @@
     {
       "name": "Haaland",
       "club": "Man City",
-      "fixture": "ARS (A)",
+      "fixture": "LEE (H)",
       "kit": null,
-      "captain": false,
+      "captain": true,
       "vice_captain": false
     },
     {
       "name": "Evanilson",
       "club": "Bournemouth",
-      "fixture": "FUL (A)",
+      "fixture": "BHA (H)",
       "kit": null,
       "captain": false,
       "vice_captain": false
@@ -101,20 +101,20 @@
     {
       "name": "N.Jackson",
       "club": "Aston Villa",
-      "fixture": "IPS (A)",
+      "fixture": "EVE (H)",
       "kit": null,
-      "captain": true,
+      "captain": false,
       "vice_captain": false
     }
   ],
   "bench": [
-    "Dubravka",
-    "Rogers",
-    "Calafiori",
-    "Diop"
+    "Verbruggen",
+    "Mbeumo",
+    "Diop",
+    "Bogle"
   ],
-  "captain": "N.Jackson",
-  "vice_captain": "De Cuyper",
+  "captain": "Haaland",
+  "vice_captain": "Wirtz",
   "mini_league": {
     "id": 872362,
     "name": "AFC Premier",
@@ -140,7 +140,7 @@
         "rank": 2,
         "team": "Yedtsuna",
         "points": 767,
-        "captain": "N.Jackson",
+        "captain": "Haaland",
         "chips": [
           "3xc"
         ]
@@ -149,7 +149,7 @@
         "rank": 3,
         "team": "GrossProfit United",
         "points": 746,
-        "captain": "N.Jackson",
+        "captain": "Isak",
         "chips": [
           "bboost",
           "wildcard",
@@ -158,6 +158,18 @@
       },
       {
         "rank": 4,
+        "team": "tamako-",
+        "points": 730,
+        "captain": "Rogers",
+        "chips": [
+          "bboost",
+          "freehit",
+          "wildcard",
+          "3xc"
+        ]
+      },
+      {
+        "rank": 5,
         "team": "Runner Up FC",
         "points": 725,
         "captain": "Isak",
@@ -169,22 +181,10 @@
         ]
       },
       {
-        "rank": 5,
-        "team": "tamako-",
-        "points": 722,
-        "captain": "Isak",
-        "chips": [
-          "bboost",
-          "freehit",
-          "wildcard",
-          "3xc"
-        ]
-      },
-      {
         "rank": 6,
         "team": "KC888",
-        "points": 705,
-        "captain": "Evanilson",
+        "points": 706,
+        "captain": "Haaland",
         "chips": [
           "3xc",
           "wildcard"
