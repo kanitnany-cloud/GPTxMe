@@ -1,6 +1,6 @@
 {
   "project": "AI x Kanitnan FPL Quest",
-  "updated_at_th": "14/12/2569 21:42:29",
+  "updated_at_th": "15/12/2569 18:51:38",
   "gameweek": 15,
   "team": {
     "name": "Yedtsuna",
@@ -17,14 +17,14 @@
     "leader": {
       "team": "ช่วยใจดีกับลุงหน่อย",
       "manager": "Palm Xavier",
-      "points": 943,
+      "points": 951,
       "captain": "Haaland"
     },
     "top": [
       {
         "rank": 1,
         "team": "ช่วยใจดีกับลุงหน่อย",
-        "points": 943,
+        "points": 951,
         "captain": "Haaland",
         "chips": [
           "bboost",
@@ -45,7 +45,7 @@
       {
         "rank": 3,
         "team": "GrossProfit United",
-        "points": 894,
+        "points": 903,
         "captain": "Haaland",
         "chips": [
           "bboost",
@@ -56,7 +56,7 @@
       {
         "rank": 4,
         "team": "tamako-",
-        "points": 865,
+        "points": 867,
         "captain": "Haaland",
         "chips": [
           "bboost",
@@ -79,7 +79,7 @@
       {
         "rank": 6,
         "team": "Runner Up FC",
-        "points": 849,
+        "points": 862,
         "captain": "B.Fernandes",
         "chips": [
           "bboost",
@@ -91,7 +91,7 @@
       {
         "rank": 7,
         "team": "RelegationBattle",
-        "points": 826,
+        "points": 834,
         "captain": "Barnes",
         "chips": [
           "bboost",
@@ -100,13 +100,13 @@
       },
       {
         "rank": 8,
-        "team": "SilverBank",
-        "points": 824,
-        "captain": "Isak",
+        "team": "Bombadoo FC.",
+        "points": 830,
+        "captain": "Wirtz",
         "chips": [
-          "3xc",
-          "wildcard",
-          "bboost"
+          "bboost",
+          "freehit",
+          "wildcard"
         ]
       }
     ]
@@ -127,7 +127,7 @@
       "owners": 14,
       "captains": 0,
       "gw_points": 10,
-      "total_points": 130,
+      "total_points": 140,
       "owned_by_me": true
     },
     {
@@ -172,7 +172,7 @@
       "owners": 10,
       "captains": 0,
       "gw_points": 5,
-      "total_points": 40,
+      "total_points": 45,
       "owned_by_me": false
     },
     {
@@ -181,7 +181,7 @@
       "owners": 10,
       "captains": 0,
       "gw_points": 2,
-      "total_points": 16,
+      "total_points": 18,
       "owned_by_me": true
     }
   ],
@@ -189,7 +189,7 @@
     {
       "kickoff_time": "2026-12-12T15:00:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "home": "FUL",
       "away": "BRE",
       "home_score": 0,
@@ -198,7 +198,7 @@
     {
       "kickoff_time": "2026-12-12T15:00:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "home": "IPS",
       "away": "NEW",
       "home_score": 0,
@@ -207,7 +207,7 @@
     {
       "kickoff_time": "2026-12-12T15:00:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "home": "LIV",
       "away": "LEE",
       "home_score": 0,
@@ -216,7 +216,7 @@
     {
       "kickoff_time": "2026-12-12T17:30:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "home": "MCI",
       "away": "CHE",
       "home_score": 3,
@@ -225,7 +225,7 @@
     {
       "kickoff_time": "2026-12-13T14:00:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "home": "ARS",
       "away": "BOU",
       "home_score": 4,
@@ -234,7 +234,7 @@
     {
       "kickoff_time": "2026-12-13T14:00:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "home": "BHA",
       "away": "EVE",
       "home_score": 2,
@@ -243,7 +243,7 @@
     {
       "kickoff_time": "2026-12-13T14:00:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "home": "SUN",
       "away": "NFO",
       "home_score": 2,
@@ -252,7 +252,7 @@
     {
       "kickoff_time": "2026-12-13T16:30:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "home": "COV",
       "away": "AVL",
       "home_score": 0,
@@ -261,7 +261,7 @@
     {
       "kickoff_time": "2026-12-13T19:00:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "home": "CRY",
       "away": "MUN",
       "home_score": 2,
@@ -269,12 +269,12 @@
     },
     {
       "kickoff_time": "2026-12-14T20:00:00Z",
-      "started": false,
-      "finished": false,
+      "started": true,
+      "finished": true,
       "home": "HUL",
       "away": "TOT",
-      "home_score": null,
-      "away_score": null
+      "home_score": 2,
+      "away_score": 0
     }
   ],
   "strategy": {
