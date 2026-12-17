@@ -1,5 +1,5 @@
 {
-  "generatedAt": "17/12/2569 19:56:24",
+  "generatedAt": "18/12/2569 05:00:22",
   "modelVersion": "v1.2",
   "league": {
     "admin_entry": 2164081,
@@ -473,9 +473,9 @@
             "form": 6.4,
             "outgoingForm": 0,
             "upgrade": 6.4,
-            "globalOwner": 6.4,
+            "globalOwner": 6.5,
             "fixture": "BRE H v NEW",
-            "score": 27.35,
+            "score": 27.36,
             "threat": false
           },
           {
@@ -490,7 +490,7 @@
             "upgrade": 7,
             "globalOwner": 14.4,
             "fixture": "HUL A v MCI",
-            "score": 26.51,
+            "score": 26.52,
             "threat": false
           },
           {
@@ -503,25 +503,10 @@
             "form": 7,
             "outgoingForm": 3,
             "upgrade": 4,
-            "globalOwner": 11.5,
+            "globalOwner": 11.7,
             "fixture": "BOU H v COV",
-            "score": 26.27,
+            "score": 26.34,
             "threat": false
-          },
-          {
-            "out": "Isak",
-            "in": "Calvert-Lewin",
-            "outPrice": 9.3,
-            "inPrice": 6.4,
-            "club": "LEE",
-            "position": 4,
-            "form": 6.6,
-            "outgoingForm": 2.6,
-            "upgrade": 4,
-            "globalOwner": 27.1,
-            "fixture": "LEE H v FUL",
-            "score": 25.18,
-            "threat": true
           },
           {
             "out": "Konsa",
@@ -535,7 +520,7 @@
             "upgrade": 4.6,
             "globalOwner": 2.8,
             "fixture": "SUN H v CRY",
-            "score": 23.91,
+            "score": 23.92,
             "threat": false
           },
           {
@@ -548,9 +533,24 @@
             "form": 5.4,
             "outgoingForm": 1,
             "upgrade": 4.4,
-            "globalOwner": 2,
+            "globalOwner": 2.1,
             "fixture": "SUN H v CRY",
-            "score": 23.16,
+            "score": 23.17,
+            "threat": false
+          },
+          {
+            "out": "Konsa",
+            "in": "Elvedi",
+            "outPrice": 4.6,
+            "inPrice": 4.5,
+            "club": "LEE",
+            "position": 2,
+            "form": 5.4,
+            "outgoingForm": 1,
+            "upgrade": 4.4,
+            "globalOwner": 0.5,
+            "fixture": "LEE H v FUL",
+            "score": 23.08,
             "threat": false
           },
           {
@@ -563,9 +563,9 @@
             "form": 3.8,
             "outgoingForm": 2.6,
             "upgrade": 1.2,
-            "globalOwner": 31.5,
+            "globalOwner": 31.7,
             "fixture": "BOU H v COV",
-            "score": 15.49,
+            "score": 15.57,
             "threat": true
           },
           {
@@ -580,7 +580,7 @@
             "upgrade": 0.6,
             "globalOwner": 40.3,
             "fixture": "ARS H v MUN",
-            "score": 11.82,
+            "score": 11.83,
             "threat": true
           }
         ],
@@ -591,7 +591,7 @@
             "price": 11.7,
             "maxPrice": 9.4,
             "out": "Wirtz",
-            "globalOwner": 20.6,
+            "globalOwner": 20.5,
             "reason": "ราคาเกินงบของ transfer เดียว"
           }
         ],
@@ -982,7 +982,7 @@
       "simulated": {
         "action": "likely_transfer",
         "confidence": "medium",
-        "transferPressure": 88,
+        "transferPressure": 100,
         "candidates": [
           {
             "out": "Raya",
@@ -994,9 +994,9 @@
             "form": 6.4,
             "outgoingForm": 2,
             "upgrade": 4.4,
-            "globalOwner": 6.4,
+            "globalOwner": 6.5,
             "fixture": "BRE H v NEW",
-            "score": 22.55,
+            "score": 22.56,
             "threat": false
           },
           {
@@ -1011,7 +1011,7 @@
             "upgrade": 5,
             "globalOwner": 14.4,
             "fixture": "HUL A v MCI",
-            "score": 21.71,
+            "score": 21.72,
             "threat": false
           },
           {
@@ -1026,7 +1026,7 @@
             "upgrade": 3.4,
             "globalOwner": 2.8,
             "fixture": "SUN H v CRY",
-            "score": 20.55,
+            "score": 20.56,
             "threat": false
           },
           {
@@ -1041,7 +1041,7 @@
             "upgrade": 2.6,
             "globalOwner": 2.5,
             "fixture": "BRE H v NEW",
-            "score": 20.19,
+            "score": 20.21,
             "threat": false
           },
           {
@@ -1054,9 +1054,9 @@
             "form": 5.4,
             "outgoingForm": 2.2,
             "upgrade": 3.2,
-            "globalOwner": 2,
+            "globalOwner": 2.1,
             "fixture": "SUN H v CRY",
-            "score": 19.8,
+            "score": 19.81,
             "threat": false
           },
           {
@@ -1071,7 +1071,7 @@
             "upgrade": 3.2,
             "globalOwner": 0.5,
             "fixture": "LEE H v FUL",
-            "score": 19.71,
+            "score": 19.72,
             "threat": false
           },
           {
@@ -1086,7 +1086,7 @@
             "upgrade": 0,
             "globalOwner": 53.6,
             "fixture": "BHA H v IPS",
-            "score": 13.07,
+            "score": 13.1,
             "threat": true
           }
         ],
@@ -1097,7 +1097,7 @@
             "price": 7.1,
             "maxPrice": 6.6,
             "out": "Calvert-Lewin",
-            "globalOwner": 31.6,
+            "globalOwner": 31.5,
             "reason": "ราคาเกินงบของ transfer เดียว"
           },
           {
@@ -1106,7 +1106,7 @@
             "price": 6.7,
             "maxPrice": 6.6,
             "out": "Calvert-Lewin",
-            "globalOwner": 31.5,
+            "globalOwner": 31.7,
             "reason": "ราคาเกินงบของ transfer เดียว"
           },
           {
@@ -1115,7 +1115,7 @@
             "price": 9.3,
             "maxPrice": 6.6,
             "out": "Calvert-Lewin",
-            "globalOwner": 26.3,
+            "globalOwner": 26.1,
             "reason": "ราคาเกินงบของ transfer เดียว"
           },
           {
@@ -1124,13 +1124,13 @@
             "price": 11.7,
             "maxPrice": 8.3,
             "out": "Wirtz",
-            "globalOwner": 20.6,
+            "globalOwner": 20.5,
             "reason": "ราคาเกินงบของ transfer เดียว"
           }
         ],
         "captain": "Haaland",
         "captainConfidence": "last_revealed",
-        "reason": "อัตราใช้ FT จากอดีต 47%"
+        "reason": "มีผู้เล่น status ไม่พร้อม 1 คน"
       },
       "learning": {
         "forecastVsActual": [
@@ -1673,21 +1673,6 @@
         "transferPressure": 100,
         "candidates": [
           {
-            "out": "Isak",
-            "in": "Calvert-Lewin",
-            "outPrice": 9.3,
-            "inPrice": 6.4,
-            "club": "LEE",
-            "position": 4,
-            "form": 6.6,
-            "outgoingForm": 2.6,
-            "upgrade": 4,
-            "globalOwner": 27.1,
-            "fixture": "LEE H v FUL",
-            "score": 25.18,
-            "threat": true
-          },
-          {
             "out": "De Cuyper",
             "in": "Hill",
             "outPrice": 5.7,
@@ -1697,9 +1682,9 @@
             "form": 7,
             "outgoingForm": 3.2,
             "upgrade": 3.8,
-            "globalOwner": 11.5,
+            "globalOwner": 11.7,
             "fixture": "BOU H v COV",
-            "score": 24.71,
+            "score": 24.78,
             "threat": false
           },
           {
@@ -1712,9 +1697,9 @@
             "form": 7.2,
             "outgoingForm": 3.6,
             "upgrade": 3.6,
-            "globalOwner": 36.5,
+            "globalOwner": 36.6,
             "fixture": "LIV H v TOT",
-            "score": 24.24,
+            "score": 24.28,
             "threat": true
           },
           {
@@ -1727,9 +1712,9 @@
             "form": 6.4,
             "outgoingForm": 2,
             "upgrade": 4.4,
-            "globalOwner": 6.4,
+            "globalOwner": 6.5,
             "fixture": "BRE H v NEW",
-            "score": 23.75,
+            "score": 23.76,
             "threat": false
           },
           {
@@ -1744,7 +1729,7 @@
             "upgrade": 5,
             "globalOwner": 14.4,
             "fixture": "HUL A v MCI",
-            "score": 22.91,
+            "score": 22.92,
             "threat": false
           },
           {
@@ -1759,7 +1744,22 @@
             "upgrade": 3.4,
             "globalOwner": 2.5,
             "fixture": "BRE H v NEW",
-            "score": 21.63,
+            "score": 21.65,
+            "threat": false
+          },
+          {
+            "out": "Isak",
+            "in": "Mateta",
+            "outPrice": 9.3,
+            "inPrice": 6.4,
+            "club": "CRY",
+            "position": 4,
+            "form": 6.6,
+            "outgoingForm": 2.6,
+            "upgrade": 4,
+            "globalOwner": 3.3,
+            "fixture": "CRY A v SUN",
+            "score": 21.62,
             "threat": false
           },
           {
@@ -1772,9 +1772,9 @@
             "form": 3.8,
             "outgoingForm": 2.6,
             "upgrade": 1.2,
-            "globalOwner": 31.5,
+            "globalOwner": 31.7,
             "fixture": "BOU H v COV",
-            "score": 15.49,
+            "score": 15.57,
             "threat": true
           },
           {
@@ -1787,9 +1787,9 @@
             "form": 4.4,
             "outgoingForm": 3.6,
             "upgrade": 0.8,
-            "globalOwner": 41.2,
+            "globalOwner": 41.3,
             "fixture": "CHE H v AVL",
-            "score": 14.72,
+            "score": 14.75,
             "threat": true
           }
         ],
@@ -1809,7 +1809,7 @@
             "price": 11.7,
             "maxPrice": 9.9,
             "out": "Palmer",
-            "globalOwner": 20.6,
+            "globalOwner": 20.5,
             "reason": "ราคาเกินงบของ transfer เดียว"
           }
         ],
@@ -2412,21 +2412,6 @@
         "candidates": [
           {
             "out": "Isak",
-            "in": "Calvert-Lewin",
-            "outPrice": 9.3,
-            "inPrice": 6.4,
-            "club": "LEE",
-            "position": 4,
-            "form": 6.6,
-            "outgoingForm": 2.6,
-            "upgrade": 4,
-            "globalOwner": 27.1,
-            "fixture": "LEE H v FUL",
-            "score": 25.18,
-            "threat": true
-          },
-          {
-            "out": "Isak",
             "in": "Mateta",
             "outPrice": 9.3,
             "inPrice": 6.4,
@@ -2435,9 +2420,9 @@
             "form": 6.6,
             "outgoingForm": 2.6,
             "upgrade": 4,
-            "globalOwner": 3.2,
+            "globalOwner": 3.3,
             "fixture": "CRY A v SUN",
-            "score": 21.59,
+            "score": 21.62,
             "threat": false
           },
           {
@@ -2452,7 +2437,7 @@
             "upgrade": 2.6,
             "globalOwner": 2.8,
             "fixture": "SUN H v CRY",
-            "score": 20.31,
+            "score": 20.32,
             "threat": false
           },
           {
@@ -2467,7 +2452,7 @@
             "upgrade": 2.6,
             "globalOwner": 2.5,
             "fixture": "BRE H v NEW",
-            "score": 20.19,
+            "score": 20.21,
             "threat": false
           },
           {
@@ -2480,9 +2465,9 @@
             "form": 7.2,
             "outgoingForm": 4.4,
             "upgrade": 2.8,
-            "globalOwner": 24,
+            "globalOwner": 23.9,
             "fixture": "NEW A v BRE",
-            "score": 20.19,
+            "score": 20.2,
             "threat": true
           },
           {
@@ -2495,9 +2480,24 @@
             "form": 5.4,
             "outgoingForm": 3,
             "upgrade": 2.4,
-            "globalOwner": 2,
+            "globalOwner": 2.1,
             "fixture": "SUN H v CRY",
-            "score": 19.56,
+            "score": 19.57,
+            "threat": false
+          },
+          {
+            "out": "Van Hecke",
+            "in": "Elvedi",
+            "outPrice": 5.3,
+            "inPrice": 4.5,
+            "club": "LEE",
+            "position": 2,
+            "form": 5.4,
+            "outgoingForm": 3,
+            "upgrade": 2.4,
+            "globalOwner": 0.5,
+            "fixture": "LEE H v FUL",
+            "score": 19.48,
             "threat": false
           },
           {
@@ -2510,9 +2510,9 @@
             "form": 5.4,
             "outgoingForm": 2.6,
             "upgrade": 2.8,
-            "globalOwner": 31.6,
+            "globalOwner": 31.5,
             "fixture": "AVL A v CHE",
-            "score": 17.77,
+            "score": 17.8,
             "threat": true
           },
           {
@@ -2525,9 +2525,9 @@
             "form": 5.4,
             "outgoingForm": 3.8,
             "upgrade": 1.6,
-            "globalOwner": 31.6,
+            "globalOwner": 31.5,
             "fixture": "AVL A v CHE",
-            "score": 15.61,
+            "score": 15.64,
             "threat": true
           }
         ],
@@ -2547,7 +2547,7 @@
             "price": 11.7,
             "maxPrice": 8.6,
             "out": "Wirtz",
-            "globalOwner": 20.6,
+            "globalOwner": 20.5,
             "reason": "ราคาเกินงบของ transfer เดียว"
           }
         ],
@@ -2973,25 +2973,10 @@
             "form": 7,
             "outgoingForm": 3,
             "upgrade": 4,
-            "globalOwner": 11.5,
+            "globalOwner": 11.7,
             "fixture": "BOU H v COV",
-            "score": 26.27,
+            "score": 26.34,
             "threat": false
-          },
-          {
-            "out": "Thiago",
-            "in": "Calvert-Lewin",
-            "outPrice": 7.7,
-            "inPrice": 6.4,
-            "club": "LEE",
-            "position": 4,
-            "form": 6.6,
-            "outgoingForm": 2.2,
-            "upgrade": 4.4,
-            "globalOwner": 27.1,
-            "fixture": "LEE H v FUL",
-            "score": 25.9,
-            "threat": true
           },
           {
             "out": "Raya",
@@ -3003,9 +2988,9 @@
             "form": 6.4,
             "outgoingForm": 2,
             "upgrade": 4.4,
-            "globalOwner": 6.4,
+            "globalOwner": 6.5,
             "fixture": "BRE H v NEW",
-            "score": 22.55,
+            "score": 22.56,
             "threat": false
           },
           {
@@ -3018,9 +3003,9 @@
             "form": 6.6,
             "outgoingForm": 2.2,
             "upgrade": 4.4,
-            "globalOwner": 3.2,
+            "globalOwner": 3.3,
             "fixture": "CRY A v SUN",
-            "score": 22.31,
+            "score": 22.34,
             "threat": false
           },
           {
@@ -3035,7 +3020,7 @@
             "upgrade": 3,
             "globalOwner": 2.5,
             "fixture": "BRE H v NEW",
-            "score": 22.11,
+            "score": 22.13,
             "threat": false
           },
           {
@@ -3050,7 +3035,22 @@
             "upgrade": 5,
             "globalOwner": 14.4,
             "fixture": "HUL A v MCI",
-            "score": 21.71,
+            "score": 21.72,
+            "threat": false
+          },
+          {
+            "out": "Van Hecke",
+            "in": "O'Nien",
+            "outPrice": 5.3,
+            "inPrice": 3.9,
+            "club": "SUN",
+            "position": 2,
+            "form": 5.6,
+            "outgoingForm": 3,
+            "upgrade": 2.6,
+            "globalOwner": 2.8,
+            "fixture": "SUN H v CRY",
+            "score": 20.32,
             "threat": false
           },
           {
@@ -3063,9 +3063,9 @@
             "form": 3.8,
             "outgoingForm": 2.2,
             "upgrade": 1.6,
-            "globalOwner": 31.5,
+            "globalOwner": 31.7,
             "fixture": "BOU H v COV",
-            "score": 16.21,
+            "score": 16.29,
             "threat": true
           },
           {
@@ -3080,7 +3080,7 @@
             "upgrade": 0.2,
             "globalOwner": 37.1,
             "fixture": "BOU H v COV",
-            "score": 15.11,
+            "score": 15.14,
             "threat": true
           }
         ],
@@ -3091,7 +3091,7 @@
             "price": 11.7,
             "maxPrice": 10.2,
             "out": "Wirtz",
-            "globalOwner": 20.6,
+            "globalOwner": 20.5,
             "reason": "ราคาเกินงบของ transfer เดียว"
           }
         ],
@@ -3576,9 +3576,9 @@
             "form": 7,
             "outgoingForm": 3.2,
             "upgrade": 3.8,
-            "globalOwner": 11.5,
+            "globalOwner": 11.7,
             "fixture": "BOU H v COV",
-            "score": 24.71,
+            "score": 24.78,
             "threat": false
           },
           {
@@ -3593,7 +3593,7 @@
             "upgrade": 4.6,
             "globalOwner": 2.8,
             "fixture": "SUN H v CRY",
-            "score": 23.91,
+            "score": 23.92,
             "threat": false
           },
           {
@@ -3606,9 +3606,9 @@
             "form": 5.4,
             "outgoingForm": 1,
             "upgrade": 4.4,
-            "globalOwner": 2,
+            "globalOwner": 2.1,
             "fixture": "SUN H v CRY",
-            "score": 23.16,
+            "score": 23.17,
             "threat": false
           },
           {
@@ -3623,7 +3623,7 @@
             "upgrade": 4.4,
             "globalOwner": 0.5,
             "fixture": "LEE H v FUL",
-            "score": 23.07,
+            "score": 23.08,
             "threat": false
           },
           {
@@ -3636,9 +3636,9 @@
             "form": 6,
             "outgoingForm": 1,
             "upgrade": 5,
-            "globalOwner": 11.9,
+            "globalOwner": 12,
             "fixture": "HUL A v MCI",
-            "score": 21.1,
+            "score": 21.12,
             "threat": false
           },
           {
@@ -3653,7 +3653,7 @@
             "upgrade": 4,
             "globalOwner": 6.8,
             "fixture": "BRE H v NEW",
-            "score": 20.7,
+            "score": 20.71,
             "threat": false
           }
         ],
@@ -3679,7 +3679,7 @@
         ],
         "captain": "B.Fernandes",
         "captainConfidence": "last_revealed",
-        "reason": "มีผู้เล่น status ไม่พร้อม 1 คน"
+        "reason": "มีผู้เล่น status ไม่พร้อม 2 คน"
       },
       "learning": {
         "forecastVsActual": [
@@ -4028,9 +4028,9 @@
             "form": 7,
             "outgoingForm": 1.6,
             "upgrade": 5.4,
-            "globalOwner": 11.5,
+            "globalOwner": 11.7,
             "fixture": "BOU H v COV",
-            "score": 27.59,
+            "score": 27.66,
             "threat": false
           },
           {
@@ -4043,24 +4043,9 @@
             "form": 7.2,
             "outgoingForm": 2.6,
             "upgrade": 4.6,
-            "globalOwner": 36.5,
+            "globalOwner": 36.6,
             "fixture": "LIV H v TOT",
-            "score": 26.04,
-            "threat": true
-          },
-          {
-            "out": "Isak",
-            "in": "Calvert-Lewin",
-            "outPrice": 9.3,
-            "inPrice": 6.4,
-            "club": "LEE",
-            "position": 4,
-            "form": 6.6,
-            "outgoingForm": 2.6,
-            "upgrade": 4,
-            "globalOwner": 27.1,
-            "fixture": "LEE H v FUL",
-            "score": 25.18,
+            "score": 26.08,
             "threat": true
           },
           {
@@ -4073,9 +4058,9 @@
             "form": 6.4,
             "outgoingForm": 1.6,
             "upgrade": 4.8,
-            "globalOwner": 6.4,
+            "globalOwner": 6.5,
             "fixture": "BRE H v NEW",
-            "score": 24.47,
+            "score": 24.48,
             "threat": false
           },
           {
@@ -4090,7 +4075,7 @@
             "upgrade": 4.6,
             "globalOwner": 2.5,
             "fixture": "BRE H v NEW",
-            "score": 23.79,
+            "score": 23.81,
             "threat": false
           },
           {
@@ -4105,7 +4090,22 @@
             "upgrade": 5.4,
             "globalOwner": 14.4,
             "fixture": "HUL A v MCI",
-            "score": 23.63,
+            "score": 23.64,
+            "threat": false
+          },
+          {
+            "out": "Mainoo",
+            "in": "Lewis-Potter",
+            "outPrice": 5.5,
+            "inPrice": 5.6,
+            "club": "BRE",
+            "position": 3,
+            "form": 6.4,
+            "outgoingForm": 2.4,
+            "upgrade": 4,
+            "globalOwner": 3.5,
+            "fixture": "BRE H v NEW",
+            "score": 21.88,
             "threat": false
           },
           {
@@ -4120,7 +4120,7 @@
             "upgrade": 2.2,
             "globalOwner": 37.1,
             "fixture": "BOU H v COV",
-            "score": 18.71,
+            "score": 18.74,
             "threat": true
           },
           {
@@ -4133,9 +4133,9 @@
             "form": 4.4,
             "outgoingForm": 2.4,
             "upgrade": 2,
-            "globalOwner": 48.8,
+            "globalOwner": 48.9,
             "fixture": "BHA H v IPS",
-            "score": 18.6,
+            "score": 18.64,
             "threat": true
           }
         ],
@@ -4155,7 +4155,7 @@
             "price": 11.7,
             "maxPrice": 9.4,
             "out": "Rogers",
-            "globalOwner": 20.6,
+            "globalOwner": 20.5,
             "reason": "ราคาเกินงบของ transfer เดียว"
           }
         ],
@@ -4659,25 +4659,10 @@
             "form": 7,
             "outgoingForm": 1,
             "upgrade": 6,
-            "globalOwner": 11.5,
+            "globalOwner": 11.7,
             "fixture": "BOU H v COV",
-            "score": 29.87,
+            "score": 29.94,
             "threat": false
-          },
-          {
-            "out": "Cherif",
-            "in": "Calvert-Lewin",
-            "outPrice": 5,
-            "inPrice": 6.4,
-            "club": "LEE",
-            "position": 4,
-            "form": 6.6,
-            "outgoingForm": 1.2,
-            "upgrade": 5.4,
-            "globalOwner": 27.1,
-            "fixture": "LEE H v FUL",
-            "score": 28.9,
-            "threat": true
           },
           {
             "out": "Cherif",
@@ -4689,24 +4674,9 @@
             "form": 6.6,
             "outgoingForm": 1.2,
             "upgrade": 5.4,
-            "globalOwner": 3.2,
+            "globalOwner": 3.3,
             "fixture": "CRY A v SUN",
-            "score": 25.31,
-            "threat": false
-          },
-          {
-            "out": "Pickford",
-            "in": "Kelleher",
-            "outPrice": 5.5,
-            "inPrice": 5,
-            "club": "BRE",
-            "position": 1,
-            "form": 6.4,
-            "outgoingForm": 1.6,
-            "upgrade": 4.8,
-            "globalOwner": 6.4,
-            "fixture": "BRE H v NEW",
-            "score": 24.47,
+            "score": 25.34,
             "threat": false
           },
           {
@@ -4721,8 +4691,23 @@
             "upgrade": 3.6,
             "globalOwner": 78.1,
             "fixture": "MCI H v HUL",
-            "score": 24.46,
+            "score": 24.48,
             "threat": true
+          },
+          {
+            "out": "Pickford",
+            "in": "Kelleher",
+            "outPrice": 5.5,
+            "inPrice": 5,
+            "club": "BRE",
+            "position": 1,
+            "form": 6.4,
+            "outgoingForm": 1.6,
+            "upgrade": 4.8,
+            "globalOwner": 6.5,
+            "fixture": "BRE H v NEW",
+            "score": 24.48,
+            "threat": false
           },
           {
             "out": "Konsa",
@@ -4736,7 +4721,22 @@
             "upgrade": 4.6,
             "globalOwner": 2.8,
             "fixture": "SUN H v CRY",
-            "score": 23.91,
+            "score": 23.92,
+            "threat": false
+          },
+          {
+            "out": "Pickford",
+            "in": "Tzolakis",
+            "outPrice": 5.5,
+            "inPrice": 4.7,
+            "club": "HUL",
+            "position": 1,
+            "form": 7,
+            "outgoingForm": 1.6,
+            "upgrade": 5.4,
+            "globalOwner": 14.4,
+            "fixture": "HUL A v MCI",
+            "score": 23.64,
             "threat": false
           },
           {
@@ -4749,9 +4749,9 @@
             "form": 7.2,
             "outgoingForm": 2.6,
             "upgrade": 4.6,
-            "globalOwner": 24,
+            "globalOwner": 23.9,
             "fixture": "NEW A v BRE",
-            "score": 23.43,
+            "score": 23.44,
             "threat": true
           },
           {
@@ -4764,16 +4764,16 @@
             "form": 7.2,
             "outgoingForm": 4.4,
             "upgrade": 2.8,
-            "globalOwner": 24,
+            "globalOwner": 23.9,
             "fixture": "NEW A v BRE",
-            "score": 20.19,
+            "score": 20.2,
             "threat": true
           }
         ],
         "blockedTargets": [],
         "captain": "Wirtz",
         "captainConfidence": "last_revealed",
-        "reason": "อัตราใช้ FT จากอดีต 67%"
+        "reason": "มีผู้เล่น status ไม่พร้อม 1 คน"
       },
       "learning": {
         "forecastVsActual": [
@@ -5169,9 +5169,9 @@
             "form": 7,
             "outgoingForm": 1.6,
             "upgrade": 5.4,
-            "globalOwner": 11.5,
+            "globalOwner": 11.7,
             "fixture": "BOU H v COV",
-            "score": 28.79,
+            "score": 28.86,
             "threat": false
           },
           {
@@ -5186,23 +5186,8 @@
             "upgrade": 4.6,
             "globalOwner": 2.5,
             "fixture": "BRE H v NEW",
-            "score": 23.79,
+            "score": 23.81,
             "threat": false
-          },
-          {
-            "out": "Evanilson",
-            "in": "Calvert-Lewin",
-            "outPrice": 6.7,
-            "inPrice": 6.4,
-            "club": "LEE",
-            "position": 4,
-            "form": 6.6,
-            "outgoingForm": 3.8,
-            "upgrade": 2.8,
-            "globalOwner": 27.1,
-            "fixture": "LEE H v FUL",
-            "score": 23.02,
-            "threat": true
           },
           {
             "out": "Calafiori",
@@ -5216,7 +5201,7 @@
             "upgrade": 4,
             "globalOwner": 2.8,
             "fixture": "SUN H v CRY",
-            "score": 22.83,
+            "score": 22.84,
             "threat": false
           },
           {
@@ -5229,9 +5214,9 @@
             "form": 5.4,
             "outgoingForm": 1.6,
             "upgrade": 3.8,
-            "globalOwner": 2,
+            "globalOwner": 2.1,
             "fixture": "SUN H v CRY",
-            "score": 22.08,
+            "score": 22.09,
             "threat": false
           },
           {
@@ -5246,7 +5231,22 @@
             "upgrade": 3.8,
             "globalOwner": 0.5,
             "fixture": "LEE H v FUL",
-            "score": 21.99,
+            "score": 22,
+            "threat": false
+          },
+          {
+            "out": "McGinn",
+            "in": "Lewis-Potter",
+            "outPrice": 5.4,
+            "inPrice": 5.6,
+            "club": "BRE",
+            "position": 3,
+            "form": 6.4,
+            "outgoingForm": 2.4,
+            "upgrade": 4,
+            "globalOwner": 3.5,
+            "fixture": "BRE H v NEW",
+            "score": 21.88,
             "threat": false
           },
           {
@@ -5261,7 +5261,7 @@
             "upgrade": 2.2,
             "globalOwner": 37.1,
             "fixture": "BOU H v COV",
-            "score": 18.71,
+            "score": 18.74,
             "threat": true
           },
           {
@@ -5274,9 +5274,9 @@
             "form": 5,
             "outgoingForm": 3.8,
             "upgrade": 1.2,
-            "globalOwner": 27.7,
+            "globalOwner": 27.8,
             "fixture": "BHA H v IPS",
-            "score": 18.16,
+            "score": 18.18,
             "threat": true
           }
         ],
@@ -5287,7 +5287,7 @@
             "price": 11.7,
             "maxPrice": 11,
             "out": "Wirtz",
-            "globalOwner": 20.6,
+            "globalOwner": 20.5,
             "reason": "ราคาเกินงบของ transfer เดียว"
           }
         ],
@@ -5702,7 +5702,7 @@
       "simulated": {
         "action": "likely_transfer",
         "confidence": "medium",
-        "transferPressure": 80,
+        "transferPressure": 94,
         "candidates": [
           {
             "out": "Calafiori",
@@ -5714,9 +5714,9 @@
             "form": 7,
             "outgoingForm": 1.6,
             "upgrade": 5.4,
-            "globalOwner": 11.5,
+            "globalOwner": 11.7,
             "fixture": "BOU H v COV",
-            "score": 27.59,
+            "score": 27.66,
             "threat": false
           },
           {
@@ -5731,7 +5731,7 @@
             "upgrade": 4.6,
             "globalOwner": 2.8,
             "fixture": "SUN H v CRY",
-            "score": 23.91,
+            "score": 23.92,
             "threat": false
           },
           {
@@ -5744,9 +5744,9 @@
             "form": 6.4,
             "outgoingForm": 2,
             "upgrade": 4.4,
-            "globalOwner": 6.4,
+            "globalOwner": 6.5,
             "fixture": "BRE H v NEW",
-            "score": 23.75,
+            "score": 23.76,
             "threat": false
           },
           {
@@ -5759,9 +5759,9 @@
             "form": 5.4,
             "outgoingForm": 1,
             "upgrade": 4.4,
-            "globalOwner": 2,
+            "globalOwner": 2.1,
             "fixture": "SUN H v CRY",
-            "score": 23.16,
+            "score": 23.17,
             "threat": false
           },
           {
@@ -5776,7 +5776,7 @@
             "upgrade": 4.4,
             "globalOwner": 0.5,
             "fixture": "LEE H v FUL",
-            "score": 23.07,
+            "score": 23.08,
             "threat": false
           },
           {
@@ -5791,7 +5791,7 @@
             "upgrade": 5,
             "globalOwner": 14.4,
             "fixture": "HUL A v MCI",
-            "score": 22.91,
+            "score": 22.92,
             "threat": false
           },
           {
@@ -5804,9 +5804,9 @@
             "form": 5,
             "outgoingForm": 2,
             "upgrade": 3,
-            "globalOwner": 27.7,
+            "globalOwner": 27.8,
             "fixture": "BHA H v IPS",
-            "score": 21.4,
+            "score": 21.42,
             "threat": true
           },
           {
@@ -5819,9 +5819,9 @@
             "form": 5,
             "outgoingForm": 4.4,
             "upgrade": 0.6,
-            "globalOwner": 27.7,
+            "globalOwner": 27.8,
             "fixture": "BHA H v IPS",
-            "score": 15.88,
+            "score": 15.9,
             "threat": true
           }
         ],
@@ -5847,7 +5847,7 @@
         ],
         "captain": "Barnes",
         "captainConfidence": "last_revealed",
-        "reason": "มีผู้เล่น status ไม่พร้อม 1 คน"
+        "reason": "มีผู้เล่น status ไม่พร้อม 2 คน"
       },
       "learning": {
         "forecastVsActual": [
@@ -6387,9 +6387,9 @@
             "form": 7,
             "outgoingForm": 1.6,
             "upgrade": 5.4,
-            "globalOwner": 11.5,
+            "globalOwner": 11.7,
             "fixture": "BOU H v COV",
-            "score": 27.59,
+            "score": 27.66,
             "threat": false
           },
           {
@@ -6404,7 +6404,7 @@
             "upgrade": 4,
             "globalOwner": 2.8,
             "fixture": "SUN H v CRY",
-            "score": 21.63,
+            "score": 21.64,
             "threat": false
           },
           {
@@ -6419,7 +6419,7 @@
             "upgrade": 2.6,
             "globalOwner": 2.5,
             "fixture": "BRE H v NEW",
-            "score": 21.39,
+            "score": 21.41,
             "threat": false
           },
           {
@@ -6432,9 +6432,9 @@
             "form": 5.4,
             "outgoingForm": 1.6,
             "upgrade": 3.8,
-            "globalOwner": 2,
+            "globalOwner": 2.1,
             "fixture": "SUN H v CRY",
-            "score": 20.88,
+            "score": 20.89,
             "threat": false
           },
           {
@@ -6462,9 +6462,9 @@
             "form": 6.4,
             "outgoingForm": 4.4,
             "upgrade": 2,
-            "globalOwner": 3.4,
+            "globalOwner": 3.5,
             "fixture": "BRE H v NEW",
-            "score": 19.46,
+            "score": 19.48,
             "threat": false
           },
           {
@@ -6477,9 +6477,9 @@
             "form": 4.4,
             "outgoingForm": 4.4,
             "upgrade": 0,
-            "globalOwner": 48.8,
+            "globalOwner": 48.9,
             "fixture": "BHA H v IPS",
-            "score": 16.2,
+            "score": 16.24,
             "threat": true
           },
           {
@@ -6492,9 +6492,9 @@
             "form": 5.4,
             "outgoingForm": 3.8,
             "upgrade": 1.6,
-            "globalOwner": 31.6,
+            "globalOwner": 31.5,
             "fixture": "AVL A v CHE",
-            "score": 15.61,
+            "score": 15.64,
             "threat": true
           }
         ],
@@ -6520,7 +6520,7 @@
         ],
         "captain": "B.Fernandes",
         "captainConfidence": "last_revealed",
-        "reason": "มีผู้เล่น status ไม่พร้อม 1 คน"
+        "reason": "มีผู้เล่น status ไม่พร้อม 2 คน"
       },
       "learning": {
         "forecastVsActual": [
@@ -6906,9 +6906,9 @@
             "form": 7,
             "outgoingForm": 1.6,
             "upgrade": 5.4,
-            "globalOwner": 11.5,
+            "globalOwner": 11.7,
             "fixture": "BOU H v COV",
-            "score": 27.59,
+            "score": 27.66,
             "threat": false
           },
           {
@@ -6921,9 +6921,9 @@
             "form": 7.2,
             "outgoingForm": 2.6,
             "upgrade": 4.6,
-            "globalOwner": 36.5,
+            "globalOwner": 36.6,
             "fixture": "LIV H v TOT",
-            "score": 26.04,
+            "score": 26.08,
             "threat": true
           },
           {
@@ -6938,7 +6938,7 @@
             "upgrade": 5,
             "globalOwner": 2.8,
             "fixture": "SUN H v CRY",
-            "score": 24.63,
+            "score": 24.64,
             "threat": false
           },
           {
@@ -6951,9 +6951,9 @@
             "form": 5.4,
             "outgoingForm": 0.6,
             "upgrade": 4.8,
-            "globalOwner": 2,
+            "globalOwner": 2.1,
             "fixture": "SUN H v CRY",
-            "score": 23.88,
+            "score": 23.89,
             "threat": false
           },
           {
@@ -6968,7 +6968,7 @@
             "upgrade": 4.8,
             "globalOwner": 0.5,
             "fixture": "LEE H v FUL",
-            "score": 23.79,
+            "score": 23.8,
             "threat": false
           },
           {
@@ -6983,37 +6983,37 @@
             "upgrade": 4.4,
             "globalOwner": 2.5,
             "fixture": "BRE H v NEW",
-            "score": 23.43,
+            "score": 23.45,
             "threat": false
           },
           {
-            "out": "Barry",
-            "in": "Calvert-Lewin",
-            "outPrice": 5.7,
-            "inPrice": 6.4,
-            "club": "LEE",
-            "position": 4,
-            "form": 6.6,
-            "outgoingForm": 3.8,
-            "upgrade": 2.8,
-            "globalOwner": 27.1,
-            "fixture": "LEE H v FUL",
-            "score": 23.02,
+            "out": "Rice",
+            "in": "Tavernier",
+            "outPrice": 7.4,
+            "inPrice": 6.9,
+            "club": "BOU",
+            "position": 3,
+            "form": 4.6,
+            "outgoingForm": 2.6,
+            "upgrade": 2,
+            "globalOwner": 37.1,
+            "fixture": "BOU H v COV",
+            "score": 18.38,
             "threat": true
           },
           {
-            "out": "N.Jackson",
-            "in": "Calvert-Lewin",
-            "outPrice": 7.1,
-            "inPrice": 6.4,
-            "club": "LEE",
-            "position": 4,
-            "form": 6.6,
-            "outgoingForm": 5.4,
+            "out": "Cunha",
+            "in": "Tavernier",
+            "outPrice": 7.8,
+            "inPrice": 6.9,
+            "club": "BOU",
+            "position": 3,
+            "form": 4.6,
+            "outgoingForm": 3.4,
             "upgrade": 1.2,
-            "globalOwner": 27.1,
-            "fixture": "LEE H v FUL",
-            "score": 20.14,
+            "globalOwner": 37.1,
+            "fixture": "BOU H v COV",
+            "score": 18.14,
             "threat": true
           }
         ],
@@ -7033,7 +7033,7 @@
             "price": 11.7,
             "maxPrice": 9.5,
             "out": "Rogers",
-            "globalOwner": 20.6,
+            "globalOwner": 20.5,
             "reason": "ราคาเกินงบของ transfer เดียว"
           }
         ],
@@ -7591,25 +7591,10 @@
             "form": 7,
             "outgoingForm": 3.2,
             "upgrade": 3.8,
-            "globalOwner": 11.5,
+            "globalOwner": 11.7,
             "fixture": "BOU H v COV",
-            "score": 24.71,
+            "score": 24.78,
             "threat": false
-          },
-          {
-            "out": "Evanilson",
-            "in": "Calvert-Lewin",
-            "outPrice": 6.7,
-            "inPrice": 6.4,
-            "club": "LEE",
-            "position": 4,
-            "form": 6.6,
-            "outgoingForm": 3.8,
-            "upgrade": 2.8,
-            "globalOwner": 27.1,
-            "fixture": "LEE H v FUL",
-            "score": 23.02,
-            "threat": true
           },
           {
             "out": "Raya",
@@ -7621,9 +7606,9 @@
             "form": 6.4,
             "outgoingForm": 2,
             "upgrade": 4.4,
-            "globalOwner": 6.4,
+            "globalOwner": 6.5,
             "fixture": "BRE H v NEW",
-            "score": 22.55,
+            "score": 22.56,
             "threat": false
           },
           {
@@ -7638,7 +7623,7 @@
             "upgrade": 5,
             "globalOwner": 14.4,
             "fixture": "HUL A v MCI",
-            "score": 21.71,
+            "score": 21.72,
             "threat": false
           },
           {
@@ -7653,7 +7638,7 @@
             "upgrade": 2.6,
             "globalOwner": 2.5,
             "fixture": "BRE H v NEW",
-            "score": 21.39,
+            "score": 21.41,
             "threat": false
           },
           {
@@ -7668,7 +7653,22 @@
             "upgrade": 3,
             "globalOwner": 2.8,
             "fixture": "SUN H v CRY",
-            "score": 21.03,
+            "score": 21.04,
+            "threat": false
+          },
+          {
+            "out": "Davis",
+            "in": "Hume",
+            "outPrice": 4,
+            "inPrice": 4.1,
+            "club": "SUN",
+            "position": 2,
+            "form": 5.4,
+            "outgoingForm": 2.6,
+            "upgrade": 2.8,
+            "globalOwner": 2.1,
+            "fixture": "SUN H v CRY",
+            "score": 20.29,
             "threat": false
           },
           {
@@ -7683,7 +7683,7 @@
             "upgrade": 0.2,
             "globalOwner": 37.1,
             "fixture": "BOU H v COV",
-            "score": 16.31,
+            "score": 16.34,
             "threat": true
           }
         ],
@@ -7703,7 +7703,7 @@
             "price": 9.3,
             "maxPrice": 7.3,
             "out": "N.Jackson",
-            "globalOwner": 26.3,
+            "globalOwner": 26.1,
             "reason": "ราคาเกินงบของ transfer เดียว"
           },
           {
@@ -7712,7 +7712,7 @@
             "price": 11.7,
             "maxPrice": 8.3,
             "out": "Wirtz",
-            "globalOwner": 20.6,
+            "globalOwner": 20.5,
             "reason": "ราคาเกินงบของ transfer เดียว"
           }
         ],
@@ -8056,9 +8056,9 @@
             "form": 7,
             "outgoingForm": 1.6,
             "upgrade": 5.4,
-            "globalOwner": 11.5,
+            "globalOwner": 11.7,
             "fixture": "BOU H v COV",
-            "score": 27.59,
+            "score": 27.66,
             "threat": false
           },
           {
@@ -8071,9 +8071,9 @@
             "form": 7.2,
             "outgoingForm": 2,
             "upgrade": 5.2,
-            "globalOwner": 36.5,
+            "globalOwner": 36.6,
             "fixture": "LIV H v TOT",
-            "score": 27.12,
+            "score": 27.16,
             "threat": true
           },
           {
@@ -8086,9 +8086,9 @@
             "form": 6.6,
             "outgoingForm": 0.2,
             "upgrade": 6.4,
-            "globalOwner": 3.2,
+            "globalOwner": 3.3,
             "fixture": "CRY A v SUN",
-            "score": 27.11,
+            "score": 27.14,
             "threat": false
           },
           {
@@ -8103,7 +8103,7 @@
             "upgrade": 5,
             "globalOwner": 2.5,
             "fixture": "BRE H v NEW",
-            "score": 24.51,
+            "score": 24.53,
             "threat": false
           },
           {
@@ -8116,9 +8116,9 @@
             "form": 7.2,
             "outgoingForm": 2,
             "upgrade": 5.2,
-            "globalOwner": 24,
+            "globalOwner": 23.9,
             "fixture": "NEW A v BRE",
-            "score": 24.51,
+            "score": 24.52,
             "threat": true
           },
           {
@@ -8131,9 +8131,9 @@
             "form": 5.4,
             "outgoingForm": 0.2,
             "upgrade": 5.2,
-            "globalOwner": 31.6,
+            "globalOwner": 31.5,
             "fixture": "AVL A v CHE",
-            "score": 23.29,
+            "score": 23.32,
             "threat": true
           },
           {
@@ -8146,9 +8146,9 @@
             "form": 3.8,
             "outgoingForm": 0.2,
             "upgrade": 3.6,
-            "globalOwner": 31.5,
+            "globalOwner": 31.7,
             "fixture": "BOU H v COV",
-            "score": 21.01,
+            "score": 21.09,
             "threat": true
           },
           {
@@ -8163,14 +8163,14 @@
             "upgrade": 2.6,
             "globalOwner": 37.1,
             "fixture": "BOU H v COV",
-            "score": 19.43,
+            "score": 19.46,
             "threat": true
           }
         ],
         "blockedTargets": [],
         "captain": "Haaland",
         "captainConfidence": "last_revealed",
-        "reason": "อัตราใช้ FT จากอดีต 20%"
+        "reason": "มีผู้เล่น status ไม่พร้อม 1 คน"
       },
       "learning": {
         "forecastVsActual": [
@@ -8523,21 +8523,6 @@
         "transferPressure": 100,
         "candidates": [
           {
-            "out": "J.Angulo",
-            "in": "Calvert-Lewin",
-            "outPrice": 4.4,
-            "inPrice": 6.4,
-            "club": "LEE",
-            "position": 4,
-            "form": 6.6,
-            "outgoingForm": 0,
-            "upgrade": 6.6,
-            "globalOwner": 27.1,
-            "fixture": "LEE H v FUL",
-            "score": 31.06,
-            "threat": true
-          },
-          {
             "out": "Calafiori",
             "in": "Hill",
             "outPrice": 5.6,
@@ -8547,9 +8532,9 @@
             "form": 7,
             "outgoingForm": 1.6,
             "upgrade": 5.4,
-            "globalOwner": 11.5,
+            "globalOwner": 11.7,
             "fixture": "BOU H v COV",
-            "score": 27.59,
+            "score": 27.66,
             "threat": false
           },
           {
@@ -8562,9 +8547,9 @@
             "form": 6.6,
             "outgoingForm": 0,
             "upgrade": 6.6,
-            "globalOwner": 3.2,
+            "globalOwner": 3.3,
             "fixture": "CRY A v SUN",
-            "score": 27.47,
+            "score": 27.5,
             "threat": false
           },
           {
@@ -8579,7 +8564,7 @@
             "upgrade": 6.4,
             "globalOwner": 2.5,
             "fixture": "BRE H v NEW",
-            "score": 27.03,
+            "score": 27.05,
             "threat": false
           },
           {
@@ -8592,9 +8577,9 @@
             "form": 7.2,
             "outgoingForm": 0.6,
             "upgrade": 6.6,
-            "globalOwner": 24,
+            "globalOwner": 23.9,
             "fixture": "NEW A v BRE",
-            "score": 27.03,
+            "score": 27.04,
             "threat": true
           },
           {
@@ -8607,9 +8592,24 @@
             "form": 6.4,
             "outgoingForm": 0.6,
             "upgrade": 5.8,
-            "globalOwner": 3.4,
+            "globalOwner": 3.5,
             "fixture": "BRE H v NEW",
-            "score": 25.1,
+            "score": 25.12,
+            "threat": false
+          },
+          {
+            "out": "Cherki",
+            "in": "Rudoni",
+            "outPrice": 7.5,
+            "inPrice": 5.1,
+            "club": "COV",
+            "position": 3,
+            "form": 6.4,
+            "outgoingForm": 0.6,
+            "upgrade": 5.8,
+            "globalOwner": 4.5,
+            "fixture": "COV A v BOU",
+            "score": 24.4,
             "threat": false
           },
           {
@@ -8624,7 +8624,7 @@
             "upgrade": 4,
             "globalOwner": 37.1,
             "fixture": "BOU H v COV",
-            "score": 21.95,
+            "score": 21.98,
             "threat": true
           },
           {
@@ -8637,9 +8637,9 @@
             "form": 4.4,
             "outgoingForm": 0.6,
             "upgrade": 3.8,
-            "globalOwner": 48.8,
+            "globalOwner": 48.9,
             "fixture": "BHA H v IPS",
-            "score": 21.84,
+            "score": 21.88,
             "threat": true
           }
         ],
@@ -8659,7 +8659,7 @@
             "price": 11.7,
             "maxPrice": 10.2,
             "out": "Wirtz",
-            "globalOwner": 20.6,
+            "globalOwner": 20.5,
             "reason": "ราคาเกินงบของ transfer เดียว"
           }
         ],
@@ -9348,9 +9348,9 @@
             "form": 7,
             "outgoingForm": 1.6,
             "upgrade": 5.4,
-            "globalOwner": 11.5,
+            "globalOwner": 11.7,
             "fixture": "BOU H v COV",
-            "score": 27.59,
+            "score": 27.66,
             "threat": false
           },
           {
@@ -9365,7 +9365,7 @@
             "upgrade": 4.6,
             "globalOwner": 2.5,
             "fixture": "BRE H v NEW",
-            "score": 24.99,
+            "score": 25.01,
             "threat": false
           },
           {
@@ -9378,9 +9378,9 @@
             "form": 6.4,
             "outgoingForm": 2.4,
             "upgrade": 4,
-            "globalOwner": 3.4,
+            "globalOwner": 3.5,
             "fixture": "BRE H v NEW",
-            "score": 23.06,
+            "score": 23.08,
             "threat": false
           },
           {
@@ -9393,9 +9393,9 @@
             "form": 6.4,
             "outgoingForm": 2,
             "upgrade": 4.4,
-            "globalOwner": 6.4,
+            "globalOwner": 6.5,
             "fixture": "BRE H v NEW",
-            "score": 22.55,
+            "score": 22.56,
             "threat": false
           },
           {
@@ -9423,9 +9423,9 @@
             "form": 6,
             "outgoingForm": 2.4,
             "upgrade": 3.6,
-            "globalOwner": 4.6,
+            "globalOwner": 4.7,
             "fixture": "CHE H v AVL",
-            "score": 21.7,
+            "score": 21.73,
             "threat": false
           },
           {
@@ -9438,9 +9438,9 @@
             "form": 4.4,
             "outgoingForm": 2.4,
             "upgrade": 2,
-            "globalOwner": 41.2,
+            "globalOwner": 41.3,
             "fixture": "CHE H v AVL",
-            "score": 18.08,
+            "score": 18.11,
             "threat": true
           },
           {
@@ -9453,9 +9453,9 @@
             "form": 5.4,
             "outgoingForm": 3.8,
             "upgrade": 1.6,
-            "globalOwner": 31.6,
+            "globalOwner": 31.5,
             "fixture": "AVL A v CHE",
-            "score": 16.81,
+            "score": 16.84,
             "threat": true
           }
         ],
@@ -9466,13 +9466,13 @@
             "price": 11.7,
             "maxPrice": 10.4,
             "out": "Wirtz",
-            "globalOwner": 20.6,
+            "globalOwner": 20.5,
             "reason": "ราคาเกินงบของ transfer เดียว"
           }
         ],
         "captain": "Barnes",
         "captainConfidence": "last_revealed",
-        "reason": "มีผู้เล่น status ไม่พร้อม 1 คน"
+        "reason": "มีผู้เล่น status ไม่พร้อม 2 คน"
       },
       "learning": {
         "forecastVsActual": [
@@ -10068,25 +10068,10 @@
             "form": 7,
             "outgoingForm": 3.2,
             "upgrade": 3.8,
-            "globalOwner": 11.5,
+            "globalOwner": 11.7,
             "fixture": "BOU H v COV",
-            "score": 24.71,
+            "score": 24.78,
             "threat": false
-          },
-          {
-            "out": "Evanilson",
-            "in": "Calvert-Lewin",
-            "outPrice": 6.7,
-            "inPrice": 6.4,
-            "club": "LEE",
-            "position": 4,
-            "form": 6.6,
-            "outgoingForm": 3.8,
-            "upgrade": 2.8,
-            "globalOwner": 27.1,
-            "fixture": "LEE H v FUL",
-            "score": 24.22,
-            "threat": true
           },
           {
             "out": "Raya",
@@ -10098,9 +10083,9 @@
             "form": 6.4,
             "outgoingForm": 2,
             "upgrade": 4.4,
-            "globalOwner": 6.4,
+            "globalOwner": 6.5,
             "fixture": "BRE H v NEW",
-            "score": 23.75,
+            "score": 23.76,
             "threat": false
           },
           {
@@ -10115,7 +10100,7 @@
             "upgrade": 3.8,
             "globalOwner": 2.5,
             "fixture": "BRE H v NEW",
-            "score": 23.55,
+            "score": 23.57,
             "threat": false
           },
           {
@@ -10128,9 +10113,9 @@
             "form": 7.2,
             "outgoingForm": 3.2,
             "upgrade": 4,
-            "globalOwner": 24,
+            "globalOwner": 23.9,
             "fixture": "NEW A v BRE",
-            "score": 23.55,
+            "score": 23.56,
             "threat": true
           },
           {
@@ -10143,9 +10128,9 @@
             "form": 6.4,
             "outgoingForm": 3.2,
             "upgrade": 3.2,
-            "globalOwner": 3.4,
+            "globalOwner": 3.5,
             "fixture": "BRE H v NEW",
-            "score": 21.62,
+            "score": 21.64,
             "threat": false
           },
           {
@@ -10158,9 +10143,9 @@
             "form": 5,
             "outgoingForm": 2,
             "upgrade": 3,
-            "globalOwner": 27.7,
+            "globalOwner": 27.8,
             "fixture": "BHA H v IPS",
-            "score": 21.4,
+            "score": 21.42,
             "threat": true
           }
         ],
@@ -10171,7 +10156,7 @@
             "price": 7.1,
             "maxPrice": 6.8,
             "out": "Evanilson",
-            "globalOwner": 31.6,
+            "globalOwner": 31.5,
             "reason": "ราคาเกินงบของ transfer เดียว"
           },
           {
@@ -10180,7 +10165,7 @@
             "price": 8,
             "maxPrice": 7.7,
             "out": "Mbeumo",
-            "globalOwner": 41.2,
+            "globalOwner": 41.3,
             "reason": "ราคาเกินงบของ transfer เดียว"
           },
           {
@@ -10189,7 +10174,7 @@
             "price": 8.1,
             "maxPrice": 7.7,
             "out": "Mbeumo",
-            "globalOwner": 36.5,
+            "globalOwner": 36.6,
             "reason": "ราคาเกินงบของ transfer เดียว"
           },
           {
@@ -10198,7 +10183,7 @@
             "price": 9.3,
             "maxPrice": 6.8,
             "out": "Evanilson",
-            "globalOwner": 26.3,
+            "globalOwner": 26.1,
             "reason": "ราคาเกินงบของ transfer เดียว"
           },
           {
@@ -10207,7 +10192,7 @@
             "price": 11.7,
             "maxPrice": 7.7,
             "out": "Mbeumo",
-            "globalOwner": 20.6,
+            "globalOwner": 20.5,
             "reason": "ราคาเกินงบของ transfer เดียว"
           }
         ],
@@ -10418,25 +10403,10 @@
             "form": 7,
             "outgoingForm": 1.6,
             "upgrade": 5.4,
-            "globalOwner": 11.5,
+            "globalOwner": 11.7,
             "fixture": "BOU H v COV",
-            "score": 27.59,
+            "score": 27.66,
             "threat": false
-          },
-          {
-            "out": "Isak",
-            "in": "Calvert-Lewin",
-            "outPrice": 9.3,
-            "inPrice": 6.4,
-            "club": "LEE",
-            "position": 4,
-            "form": 6.6,
-            "outgoingForm": 2.6,
-            "upgrade": 4,
-            "globalOwner": 27.1,
-            "fixture": "LEE H v FUL",
-            "score": 26.38,
-            "threat": true
           },
           {
             "out": "Cunha",
@@ -10448,9 +10418,9 @@
             "form": 7.2,
             "outgoingForm": 3.4,
             "upgrade": 3.8,
-            "globalOwner": 36.5,
+            "globalOwner": 36.6,
             "fixture": "LIV H v TOT",
-            "score": 25.8,
+            "score": 25.84,
             "threat": true
           },
           {
@@ -10465,7 +10435,7 @@
             "upgrade": 3.6,
             "globalOwner": 2.5,
             "fixture": "BRE H v NEW",
-            "score": 23.19,
+            "score": 23.21,
             "threat": false
           },
           {
@@ -10478,9 +10448,9 @@
             "form": 7.2,
             "outgoingForm": 3.4,
             "upgrade": 3.8,
-            "globalOwner": 24,
+            "globalOwner": 23.9,
             "fixture": "NEW A v BRE",
-            "score": 23.19,
+            "score": 23.2,
             "threat": true
           },
           {
@@ -10493,9 +10463,24 @@
             "form": 6.6,
             "outgoingForm": 2.6,
             "upgrade": 4,
-            "globalOwner": 3.2,
+            "globalOwner": 3.3,
             "fixture": "CRY A v SUN",
-            "score": 22.79,
+            "score": 22.82,
+            "threat": false
+          },
+          {
+            "out": "Donnarumma",
+            "in": "Kelleher",
+            "outPrice": 5.4,
+            "inPrice": 5,
+            "club": "BRE",
+            "position": 1,
+            "form": 6.4,
+            "outgoingForm": 2.6,
+            "upgrade": 3.8,
+            "globalOwner": 6.5,
+            "fixture": "BRE H v NEW",
+            "score": 22.68,
             "threat": false
           },
           {
@@ -10508,9 +10493,9 @@
             "form": 5.4,
             "outgoingForm": 2.6,
             "upgrade": 2.8,
-            "globalOwner": 31.6,
+            "globalOwner": 31.5,
             "fixture": "AVL A v CHE",
-            "score": 18.97,
+            "score": 19,
             "threat": true
           },
           {
@@ -10523,9 +10508,9 @@
             "form": 5.4,
             "outgoingForm": 2.2,
             "upgrade": 3.2,
-            "globalOwner": 31.6,
+            "globalOwner": 31.5,
             "fixture": "AVL A v CHE",
-            "score": 18.49,
+            "score": 18.52,
             "threat": true
           }
         ],
@@ -10554,7 +10539,7 @@
             "price": 11.7,
             "maxPrice": 10.6,
             "out": "Palmer",
-            "globalOwner": 20.6,
+            "globalOwner": 20.5,
             "reason": "ราคาเกินงบของ transfer เดียว"
           }
         ],
