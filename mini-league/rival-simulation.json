@@ -1,5 +1,5 @@
 {
-  "generatedAt": "19/12/2569 12:04:08",
+  "generatedAt": "19/12/2569 18:57:41",
   "modelVersion": "v1.2",
   "league": {
     "admin_entry": 2164081,
@@ -16,63 +16,63 @@
     "scoring": "c",
     "start_event": 1
   },
-  "currentEvent": 15,
-  "nextEvent": 16,
+  "currentEvent": 16,
+  "nextEvent": 17,
   "currentStatus": {
-    "finished": true,
-    "dataChecked": true,
-    "deadline": "2026-12-12T13:30:00Z"
+    "finished": false,
+    "dataChecked": false,
+    "deadline": "2026-12-19T11:00:00Z"
   },
   "fixtures": [
     {
-      "kickoff": "2026-12-19T12:30:00Z",
-      "home": "BRE",
-      "away": "NEW"
+      "kickoff": "2026-12-26T12:30:00Z",
+      "home": "AVL",
+      "away": "LEE"
     },
     {
-      "kickoff": "2026-12-19T15:00:00Z",
-      "home": "BOU",
-      "away": "COV"
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "EVE",
+      "away": "SUN"
     },
     {
-      "kickoff": "2026-12-19T15:00:00Z",
-      "home": "LEE",
-      "away": "FUL"
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "FUL",
+      "away": "BHA"
     },
     {
-      "kickoff": "2026-12-19T15:00:00Z",
-      "home": "MCI",
-      "away": "HUL"
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "IPS",
+      "away": "BRE"
     },
     {
-      "kickoff": "2026-12-19T17:30:00Z",
-      "home": "LIV",
-      "away": "TOT"
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "TOT",
+      "away": "BOU"
     },
     {
-      "kickoff": "2026-12-20T14:00:00Z",
-      "home": "BHA",
-      "away": "IPS"
+      "kickoff": "2026-12-26T17:30:00Z",
+      "home": "HUL",
+      "away": "LIV"
     },
     {
-      "kickoff": "2026-12-20T14:00:00Z",
-      "home": "NFO",
-      "away": "EVE"
+      "kickoff": "2026-12-26T20:00:00Z",
+      "home": "NEW",
+      "away": "MCI"
     },
     {
-      "kickoff": "2026-12-20T14:00:00Z",
-      "home": "SUN",
-      "away": "CRY"
+      "kickoff": "2026-12-27T14:00:00Z",
+      "home": "COV",
+      "away": "CHE"
     },
     {
-      "kickoff": "2026-12-20T16:30:00Z",
-      "home": "ARS",
-      "away": "MUN"
+      "kickoff": "2026-12-27T16:30:00Z",
+      "home": "MUN",
+      "away": "NFO"
     },
     {
-      "kickoff": "2026-12-21T20:00:00Z",
-      "home": "CHE",
-      "away": "AVL"
+      "kickoff": "2026-12-27T19:00:00Z",
+      "home": "CRY",
+      "away": "ARS"
     }
   ],
   "rivals": [
@@ -83,8 +83,8 @@
       "team": "ช่วยใจดีกับลุงหน่อย",
       "total": 951,
       "current": {
-        "event": 15,
-        "points": 48,
+        "event": 16,
+        "points": 0,
         "captain": "Haaland",
         "captainMultiplier": 2,
         "picks": [
@@ -99,23 +99,18 @@
             "flag": "XI"
           },
           {
-            "name": "Muharemović",
-            "club": "LEE",
-            "flag": "XI"
-          },
-          {
             "name": "De Cuyper",
             "club": "BHA",
             "flag": "XI"
           },
           {
-            "name": "Rudoni",
-            "club": "COV",
+            "name": "Muharemović",
+            "club": "LEE",
             "flag": "XI"
           },
           {
-            "name": "Wirtz",
-            "club": "LIV",
+            "name": "Groß",
+            "club": "BHA",
             "flag": "VC"
           },
           {
@@ -124,13 +119,23 @@
             "flag": "XI"
           },
           {
-            "name": "Groß",
-            "club": "BHA",
+            "name": "Wirtz",
+            "club": "LIV",
             "flag": "XI"
           },
           {
-            "name": "Barnes",
-            "club": "NEW",
+            "name": "Ødegaard",
+            "club": "ARS",
+            "flag": "XI"
+          },
+          {
+            "name": "N.Jackson",
+            "club": "AVL",
+            "flag": "XI"
+          },
+          {
+            "name": "Thiago",
+            "club": "BRE",
             "flag": "XI"
           },
           {
@@ -139,18 +144,13 @@
             "flag": "C"
           },
           {
-            "name": "Isak",
-            "club": "LIV",
-            "flag": "XI"
-          },
-          {
             "name": "Dubravka",
             "club": "TOT",
             "flag": "B"
           },
           {
-            "name": "N.Jackson",
-            "club": "AVL",
+            "name": "Barnes",
+            "club": "NEW",
             "flag": "B"
           },
           {
@@ -285,9 +285,29 @@
           "transfers": 2,
           "hit": 0,
           "bench": 20
+        },
+        {
+          "event": 16,
+          "points": 0,
+          "rank": null,
+          "transfers": 2,
+          "hit": 0,
+          "bench": 0
         }
       ],
       "transfers": [
+        {
+          "event": 16,
+          "out": "Isak",
+          "in": "Thiago",
+          "time": "2026-12-19T10:32:10.350707Z"
+        },
+        {
+          "event": 16,
+          "out": "Rudoni",
+          "in": "Ødegaard",
+          "time": "2026-12-19T10:32:10.346628Z"
+        },
         {
           "event": 15,
           "out": "Rogers",
@@ -451,31 +471,31 @@
         }
       ],
       "profile": {
-        "transferRate": 67,
-        "avgMoves": 2.4,
+        "transferRate": 69,
+        "avgMoves": 2.36,
         "hitRate": 13,
-        "captainHaalandRate": 53,
+        "captainHaalandRate": 56,
         "chipCountRecent": 0,
-        "sampleGWs": 15
+        "sampleGWs": 16
       },
       "simulated": {
         "action": "likely_transfer",
         "confidence": "medium",
-        "transferPressure": 85,
+        "transferPressure": 84,
         "candidates": [
           {
             "out": "Dubravka",
-            "in": "Kelleher",
+            "in": "Tzolakis",
             "outPrice": 3.8,
-            "inPrice": 5,
-            "club": "BRE",
+            "inPrice": 4.7,
+            "club": "HUL",
             "position": 1,
-            "form": 6.4,
+            "form": 5.8,
             "outgoingForm": 0,
-            "upgrade": 6.4,
-            "globalOwner": 6.6,
-            "fixture": "BRE H v NEW",
-            "score": 27.43,
+            "upgrade": 5.8,
+            "globalOwner": 14.5,
+            "fixture": "HUL H v LIV",
+            "score": 24.13,
             "threat": false
           },
           {
@@ -485,27 +505,42 @@
             "inPrice": 5.9,
             "club": "BOU",
             "position": 2,
-            "form": 7,
-            "outgoingForm": 3,
-            "upgrade": 4,
-            "globalOwner": 12.8,
-            "fixture": "BOU H v COV",
-            "score": 26.76,
+            "form": 5.8,
+            "outgoingForm": 2.5,
+            "upgrade": 3.3,
+            "globalOwner": 13.5,
+            "fixture": "BOU A v TOT",
+            "score": 20.48,
             "threat": false
           },
           {
-            "out": "Dubravka",
-            "in": "Tzolakis",
-            "outPrice": 3.8,
-            "inPrice": 4.7,
+            "out": "Konsa",
+            "in": "Ajayi",
+            "outPrice": 4.6,
+            "inPrice": 4.2,
             "club": "HUL",
-            "position": 1,
-            "form": 7,
-            "outgoingForm": 0,
-            "upgrade": 7,
-            "globalOwner": 14.5,
-            "fixture": "HUL A v MCI",
-            "score": 26.57,
+            "position": 2,
+            "form": 5,
+            "outgoingForm": 0.8,
+            "upgrade": 4.2,
+            "globalOwner": 12.1,
+            "fixture": "HUL H v LIV",
+            "score": 19.77,
+            "threat": false
+          },
+          {
+            "out": "Konsa",
+            "in": "Thiaw",
+            "outPrice": 4.6,
+            "inPrice": 4.9,
+            "club": "NEW",
+            "position": 2,
+            "form": 5,
+            "outgoingForm": 0.8,
+            "upgrade": 4.2,
+            "globalOwner": 2.2,
+            "fixture": "NEW H v MCI",
+            "score": 19.27,
             "threat": false
           },
           {
@@ -515,57 +550,42 @@
             "inPrice": 3.9,
             "club": "SUN",
             "position": 2,
-            "form": 5.6,
-            "outgoingForm": 1,
-            "upgrade": 4.6,
-            "globalOwner": 3,
-            "fixture": "SUN H v CRY",
-            "score": 23.97,
+            "form": 4.7,
+            "outgoingForm": 0.8,
+            "upgrade": 3.9,
+            "globalOwner": 3.1,
+            "fixture": "SUN A v EVE",
+            "score": 19.17,
             "threat": false
           },
           {
             "out": "Konsa",
-            "in": "Hume",
-            "outPrice": 4.6,
-            "inPrice": 4.1,
-            "club": "SUN",
-            "position": 2,
-            "form": 5.4,
-            "outgoingForm": 1,
-            "upgrade": 4.4,
-            "globalOwner": 2.2,
-            "fixture": "SUN H v CRY",
-            "score": 23.21,
-            "threat": false
-          },
-          {
-            "out": "Konsa",
-            "in": "Elvedi",
+            "in": "Kayode",
             "outPrice": 4.6,
             "inPrice": 4.5,
-            "club": "LEE",
+            "club": "BRE",
             "position": 2,
-            "form": 5.4,
-            "outgoingForm": 1,
-            "upgrade": 4.4,
-            "globalOwner": 0.6,
-            "fixture": "LEE H v FUL",
-            "score": 23.11,
+            "form": 4.2,
+            "outgoingForm": 0.8,
+            "upgrade": 3.4,
+            "globalOwner": 7.1,
+            "fixture": "BRE A v IPS",
+            "score": 19.02,
             "threat": false
           },
           {
-            "out": "Isak",
+            "out": "Thiago",
             "in": "Evanilson",
-            "outPrice": 9.3,
+            "outPrice": 7.8,
             "inPrice": 6.8,
             "club": "BOU",
             "position": 4,
-            "form": 3.8,
-            "outgoingForm": 2.6,
-            "upgrade": 1.2,
-            "globalOwner": 33,
-            "fixture": "BOU H v COV",
-            "score": 16.11,
+            "form": 3.2,
+            "outgoingForm": 1.8,
+            "upgrade": 1.4,
+            "globalOwner": 33.9,
+            "fixture": "BOU A v TOT",
+            "score": 12.46,
             "threat": true
           },
           {
@@ -575,40 +595,49 @@
             "inPrice": 5.6,
             "club": "ARS",
             "position": 2,
-            "form": 1.6,
-            "outgoingForm": 1,
-            "upgrade": 0.6,
-            "globalOwner": 40.1,
-            "fixture": "ARS H v MUN",
-            "score": 11.88,
+            "form": 1.3,
+            "outgoingForm": 0.8,
+            "upgrade": 0.5,
+            "globalOwner": 39.9,
+            "fixture": "ARS A v CRY",
+            "score": 10.51,
             "threat": true
           }
         ],
         "blockedTargets": [
           {
-            "in": "B.Fernandes",
-            "position": 3,
-            "price": 11.7,
-            "maxPrice": 9.4,
-            "out": "Wirtz",
-            "globalOwner": 20,
+            "in": "Raya",
+            "position": 1,
+            "price": 6.2,
+            "maxPrice": 6,
+            "out": "Verbruggen",
+            "globalOwner": 42.4,
+            "reason": "ราคาเกินงบของ transfer เดียว"
+          },
+          {
+            "in": "Isak",
+            "position": 4,
+            "price": 9.3,
+            "maxPrice": 8.9,
+            "out": "Thiago",
+            "globalOwner": 24.5,
             "reason": "ราคาเกินงบของ transfer เดียว"
           }
         ],
         "captain": "Haaland",
         "captainConfidence": "last_revealed",
-        "reason": "อัตราใช้ FT จากอดีต 67%"
+        "reason": "อัตราใช้ FT จากอดีต 69%"
       },
       "learning": {
         "forecastVsActual": [
           {
-            "targetEvent": 15,
+            "targetEvent": 16,
             "predictedAction": "likely_transfer",
             "actualAction": "likely_transfer",
             "actionCorrect": true,
-            "predictedCaptain": "Barnes",
+            "predictedCaptain": "Haaland",
             "actualCaptain": "Haaland",
-            "captainCorrect": false
+            "captainCorrect": true
           }
         ],
         "modelVersion": "v1.2"
@@ -621,8 +650,8 @@
       "team": "Yedtsuna",
       "total": 926,
       "current": {
-        "event": 15,
-        "points": 61,
+        "event": 16,
+        "points": 0,
         "captain": "Haaland",
         "captainMultiplier": 2,
         "picks": [
@@ -642,8 +671,13 @@
             "flag": "XI"
           },
           {
-            "name": "Jacquet",
-            "club": "LIV",
+            "name": "Muharemović",
+            "club": "LEE",
+            "flag": "XI"
+          },
+          {
+            "name": "Hill",
+            "club": "BOU",
             "flag": "XI"
           },
           {
@@ -654,21 +688,16 @@
           {
             "name": "Groß",
             "club": "BHA",
-            "flag": "XI"
+            "flag": "VC"
           },
           {
             "name": "Szoboszlai",
             "club": "LIV",
-            "flag": "VC"
+            "flag": "XI"
           },
           {
             "name": "Ødegaard",
             "club": "ARS",
-            "flag": "XI"
-          },
-          {
-            "name": "Barnes",
-            "club": "NEW",
             "flag": "XI"
           },
           {
@@ -684,22 +713,22 @@
           {
             "name": "Verbruggen",
             "club": "BHA",
-            "flag": "B"
+            "flag": "XI"
+          },
+          {
+            "name": "Barnes",
+            "club": "NEW",
+            "flag": "XI"
+          },
+          {
+            "name": "Jacquet",
+            "club": "LIV",
+            "flag": "XI"
           },
           {
             "name": "Barry",
             "club": "EVE",
-            "flag": "B"
-          },
-          {
-            "name": "Hill",
-            "club": "BOU",
-            "flag": "B"
-          },
-          {
-            "name": "Muharemović",
-            "club": "LEE",
-            "flag": "B"
+            "flag": "XI"
           }
         ]
       },
@@ -823,6 +852,14 @@
           "transfers": 0,
           "hit": 0,
           "bench": 20
+        },
+        {
+          "event": 16,
+          "points": 0,
+          "rank": null,
+          "transfers": 0,
+          "hit": 0,
+          "bench": 0
         }
       ],
       "transfers": [
@@ -969,15 +1006,20 @@
           "name": "wildcard",
           "time": "2026-12-10T08:24:47.385839Z",
           "event": 15
+        },
+        {
+          "name": "bboost",
+          "time": "2026-12-19T06:28:31.715956Z",
+          "event": 16
         }
       ],
       "profile": {
-        "transferRate": 47,
+        "transferRate": 44,
         "avgMoves": 3.14,
         "hitRate": 0,
-        "captainHaalandRate": 93,
-        "chipCountRecent": 1,
-        "sampleGWs": 15
+        "captainHaalandRate": 94,
+        "chipCountRecent": 2,
+        "sampleGWs": 16
       },
       "simulated": {
         "action": "likely_transfer",
@@ -991,12 +1033,12 @@
             "inPrice": 5,
             "club": "BRE",
             "position": 1,
-            "form": 6.4,
-            "outgoingForm": 2,
-            "upgrade": 4.4,
-            "globalOwner": 6.6,
-            "fixture": "BRE H v NEW",
-            "score": 22.63,
+            "form": 5.3,
+            "outgoingForm": 1.7,
+            "upgrade": 3.6,
+            "globalOwner": 6.7,
+            "fixture": "BRE A v IPS",
+            "score": 20.03,
             "threat": false
           },
           {
@@ -1006,27 +1048,12 @@
             "inPrice": 4.7,
             "club": "HUL",
             "position": 1,
-            "form": 7,
-            "outgoingForm": 2,
-            "upgrade": 5,
+            "form": 5.8,
+            "outgoingForm": 1.7,
+            "upgrade": 4.1,
             "globalOwner": 14.5,
-            "fixture": "HUL A v MCI",
-            "score": 21.77,
-            "threat": false
-          },
-          {
-            "out": "N.Williams",
-            "in": "O'Nien",
-            "outPrice": 4.8,
-            "inPrice": 3.9,
-            "club": "SUN",
-            "position": 2,
-            "form": 5.6,
-            "outgoingForm": 2.2,
-            "upgrade": 3.4,
-            "globalOwner": 3,
-            "fixture": "SUN H v CRY",
-            "score": 20.61,
+            "fixture": "HUL H v LIV",
+            "score": 19.87,
             "threat": false
           },
           {
@@ -1036,42 +1063,57 @@
             "inPrice": 6.3,
             "club": "BRE",
             "position": 3,
-            "form": 7,
-            "outgoingForm": 4.4,
-            "upgrade": 2.6,
-            "globalOwner": 2.7,
-            "fixture": "BRE H v NEW",
-            "score": 20.3,
+            "form": 5.8,
+            "outgoingForm": 3.7,
+            "upgrade": 2.1,
+            "globalOwner": 2.9,
+            "fixture": "BRE A v IPS",
+            "score": 17.99,
             "threat": false
           },
           {
             "out": "N.Williams",
-            "in": "Hume",
+            "in": "Ajayi",
             "outPrice": 4.8,
-            "inPrice": 4.1,
-            "club": "SUN",
+            "inPrice": 4.2,
+            "club": "HUL",
             "position": 2,
-            "form": 5.4,
-            "outgoingForm": 2.2,
+            "form": 5,
+            "outgoingForm": 1.8,
+            "upgrade": 3.2,
+            "globalOwner": 12.1,
+            "fixture": "HUL H v LIV",
+            "score": 16.77,
+            "threat": false
+          },
+          {
+            "out": "Groß",
+            "in": "Lewis-Potter",
+            "outPrice": 6.4,
+            "inPrice": 5.6,
+            "club": "BRE",
+            "position": 3,
+            "form": 5.3,
+            "outgoingForm": 3.7,
+            "upgrade": 1.6,
+            "globalOwner": 4,
+            "fixture": "BRE A v IPS",
+            "score": 16.29,
+            "threat": false
+          },
+          {
+            "out": "N.Williams",
+            "in": "Thiaw",
+            "outPrice": 4.8,
+            "inPrice": 4.9,
+            "club": "NEW",
+            "position": 2,
+            "form": 5,
+            "outgoingForm": 1.8,
             "upgrade": 3.2,
             "globalOwner": 2.2,
-            "fixture": "SUN H v CRY",
-            "score": 19.85,
-            "threat": false
-          },
-          {
-            "out": "N.Williams",
-            "in": "Elvedi",
-            "outPrice": 4.8,
-            "inPrice": 4.5,
-            "club": "LEE",
-            "position": 2,
-            "form": 5.4,
-            "outgoingForm": 2.2,
-            "upgrade": 3.2,
-            "globalOwner": 0.6,
-            "fixture": "LEE H v FUL",
-            "score": 19.75,
+            "fixture": "NEW H v MCI",
+            "score": 16.27,
             "threat": false
           },
           {
@@ -1081,12 +1123,27 @@
             "inPrice": 5.7,
             "club": "BHA",
             "position": 2,
-            "form": 3.2,
-            "outgoingForm": 3.2,
+            "form": 2.7,
+            "outgoingForm": 2.7,
             "upgrade": 0,
-            "globalOwner": 54,
-            "fixture": "BHA H v IPS",
-            "score": 13.27,
+            "globalOwner": 54.3,
+            "fixture": "BHA A v FUL",
+            "score": 11.51,
+            "threat": true
+          },
+          {
+            "out": "Gabriel",
+            "in": "Van Hecke",
+            "outPrice": 8.3,
+            "inPrice": 5.2,
+            "club": "TOT",
+            "position": 2,
+            "form": 2.5,
+            "outgoingForm": 2.7,
+            "upgrade": -0.2,
+            "globalOwner": 20.2,
+            "fixture": "TOT H v BOU",
+            "score": 8.2,
             "threat": true
           }
         ],
@@ -1097,7 +1154,7 @@
             "price": 7.1,
             "maxPrice": 6.6,
             "out": "Calvert-Lewin",
-            "globalOwner": 31.1,
+            "globalOwner": 30.8,
             "reason": "ราคาเกินงบของ transfer เดียว"
           },
           {
@@ -1106,7 +1163,7 @@
             "price": 6.8,
             "maxPrice": 6.6,
             "out": "Calvert-Lewin",
-            "globalOwner": 33,
+            "globalOwner": 33.9,
             "reason": "ราคาเกินงบของ transfer เดียว"
           },
           {
@@ -1115,16 +1172,7 @@
             "price": 9.3,
             "maxPrice": 6.6,
             "out": "Calvert-Lewin",
-            "globalOwner": 25.2,
-            "reason": "ราคาเกินงบของ transfer เดียว"
-          },
-          {
-            "in": "B.Fernandes",
-            "position": 3,
-            "price": 11.7,
-            "maxPrice": 8.3,
-            "out": "Wirtz",
-            "globalOwner": 20,
+            "globalOwner": 24.5,
             "reason": "ราคาเกินงบของ transfer เดียว"
           }
         ],
@@ -1135,7 +1183,7 @@
       "learning": {
         "forecastVsActual": [
           {
-            "targetEvent": 15,
+            "targetEvent": 16,
             "predictedAction": "likely_transfer",
             "actualAction": "likely_roll",
             "actionCorrect": false,
@@ -1154,9 +1202,9 @@
       "team": "GrossProfit United",
       "total": 903,
       "current": {
-        "event": 15,
-        "points": 86,
-        "captain": "Haaland",
+        "event": 16,
+        "points": 0,
+        "captain": "De Cuyper",
         "captainMultiplier": 2,
         "picks": [
           {
@@ -1165,14 +1213,9 @@
             "flag": "XI"
           },
           {
-            "name": "Ajayi",
-            "club": "HUL",
-            "flag": "XI"
-          },
-          {
             "name": "De Cuyper",
             "club": "BHA",
-            "flag": "XI"
+            "flag": "C"
           },
           {
             "name": "Muharemović",
@@ -1180,29 +1223,29 @@
             "flag": "XI"
           },
           {
-            "name": "Manzambi",
-            "club": "AVL",
+            "name": "Silva",
+            "club": "BOU",
             "flag": "XI"
+          },
+          {
+            "name": "Tavernier",
+            "club": "BOU",
+            "flag": "XI"
+          },
+          {
+            "name": "Ødegaard",
+            "club": "ARS",
+            "flag": "XI"
+          },
+          {
+            "name": "Groß",
+            "club": "BHA",
+            "flag": "VC"
           },
           {
             "name": "Palmer",
             "club": "CHE",
             "flag": "XI"
-          },
-          {
-            "name": "Barnes",
-            "club": "NEW",
-            "flag": "VC"
-          },
-          {
-            "name": "Groß",
-            "club": "BHA",
-            "flag": "XI"
-          },
-          {
-            "name": "Haaland",
-            "club": "MCI",
-            "flag": "C"
           },
           {
             "name": "N.Jackson",
@@ -1215,13 +1258,13 @@
             "flag": "XI"
           },
           {
-            "name": "Raya",
-            "club": "ARS",
-            "flag": "B"
+            "name": "Haaland",
+            "club": "MCI",
+            "flag": "XI"
           },
           {
-            "name": "Tavernier",
-            "club": "BOU",
+            "name": "Raya",
+            "club": "ARS",
             "flag": "B"
           },
           {
@@ -1230,8 +1273,13 @@
             "flag": "B"
           },
           {
-            "name": "Silva",
-            "club": "BOU",
+            "name": "Ajayi",
+            "club": "HUL",
+            "flag": "B"
+          },
+          {
+            "name": "Manzambi",
+            "club": "AVL",
             "flag": "B"
           }
         ]
@@ -1356,9 +1404,23 @@
           "transfers": 0,
           "hit": 0,
           "bench": 6
+        },
+        {
+          "event": 16,
+          "points": 0,
+          "rank": null,
+          "transfers": 1,
+          "hit": 0,
+          "bench": 0
         }
       ],
       "transfers": [
+        {
+          "event": 16,
+          "out": "Barnes",
+          "in": "Ødegaard",
+          "time": "2026-12-14T14:32:19.354006Z"
+        },
         {
           "event": 14,
           "out": "Belloumi",
@@ -1660,12 +1722,12 @@
         }
       ],
       "profile": {
-        "transferRate": 73,
-        "avgMoves": 4.27,
+        "transferRate": 75,
+        "avgMoves": 4,
         "hitRate": 0,
-        "captainHaalandRate": 27,
+        "captainHaalandRate": 25,
         "chipCountRecent": 0,
-        "sampleGWs": 15
+        "sampleGWs": 16
       },
       "simulated": {
         "action": "likely_transfer",
@@ -1673,48 +1735,18 @@
         "transferPressure": 100,
         "candidates": [
           {
-            "out": "De Cuyper",
-            "in": "Hill",
-            "outPrice": 5.7,
-            "inPrice": 5.9,
-            "club": "BOU",
-            "position": 2,
-            "form": 7,
-            "outgoingForm": 3.2,
-            "upgrade": 3.8,
-            "globalOwner": 12.8,
-            "fixture": "BOU H v COV",
-            "score": 25.2,
-            "threat": false
-          },
-          {
-            "out": "Palmer",
-            "in": "Wirtz",
-            "outPrice": 9.5,
-            "inPrice": 8.1,
-            "club": "LIV",
-            "position": 3,
-            "form": 7.2,
-            "outgoingForm": 3.6,
-            "upgrade": 3.6,
-            "globalOwner": 36.7,
-            "fixture": "LIV H v TOT",
-            "score": 24.43,
-            "threat": true
-          },
-          {
             "out": "Raya",
             "in": "Kelleher",
             "outPrice": 6.2,
             "inPrice": 5,
             "club": "BRE",
             "position": 1,
-            "form": 6.4,
-            "outgoingForm": 2,
-            "upgrade": 4.4,
-            "globalOwner": 6.6,
-            "fixture": "BRE H v NEW",
-            "score": 23.83,
+            "form": 5.3,
+            "outgoingForm": 1.7,
+            "upgrade": 3.6,
+            "globalOwner": 6.7,
+            "fixture": "BRE A v IPS",
+            "score": 21.23,
             "threat": false
           },
           {
@@ -1724,28 +1756,28 @@
             "inPrice": 4.7,
             "club": "HUL",
             "position": 1,
-            "form": 7,
-            "outgoingForm": 2,
-            "upgrade": 5,
+            "form": 5.8,
+            "outgoingForm": 1.7,
+            "upgrade": 4.1,
             "globalOwner": 14.5,
-            "fixture": "HUL A v MCI",
-            "score": 22.97,
+            "fixture": "HUL H v LIV",
+            "score": 21.07,
             "threat": false
           },
           {
-            "out": "Isak",
-            "in": "Mateta",
-            "outPrice": 9.3,
-            "inPrice": 6.4,
-            "club": "CRY",
-            "position": 4,
-            "form": 6.6,
-            "outgoingForm": 2.6,
-            "upgrade": 4,
-            "globalOwner": 3.6,
-            "fixture": "CRY A v SUN",
-            "score": 21.77,
-            "threat": false
+            "out": "Palmer",
+            "in": "Wirtz",
+            "outPrice": 9.5,
+            "inPrice": 8.1,
+            "club": "LIV",
+            "position": 3,
+            "form": 6,
+            "outgoingForm": 3,
+            "upgrade": 3,
+            "globalOwner": 36.8,
+            "fixture": "LIV A v HUL",
+            "score": 20.24,
+            "threat": true
           },
           {
             "out": "Palmer",
@@ -1754,28 +1786,43 @@
             "inPrice": 6.3,
             "club": "BRE",
             "position": 3,
-            "form": 7,
-            "outgoingForm": 3.6,
-            "upgrade": 3.4,
-            "globalOwner": 2.7,
-            "fixture": "BRE H v NEW",
-            "score": 21.74,
+            "form": 5.8,
+            "outgoingForm": 3,
+            "upgrade": 2.8,
+            "globalOwner": 2.9,
+            "fixture": "BRE A v IPS",
+            "score": 19.25,
             "threat": false
           },
           {
-            "out": "Isak",
-            "in": "Evanilson",
-            "outPrice": 9.3,
-            "inPrice": 6.8,
-            "club": "BOU",
-            "position": 4,
-            "form": 3.8,
-            "outgoingForm": 2.6,
-            "upgrade": 1.2,
-            "globalOwner": 33,
-            "fixture": "BOU H v COV",
-            "score": 16.11,
+            "out": "Palmer",
+            "in": "Barnes",
+            "outPrice": 9.5,
+            "inPrice": 6.5,
+            "club": "NEW",
+            "position": 3,
+            "form": 6,
+            "outgoingForm": 3,
+            "upgrade": 3,
+            "globalOwner": 22.6,
+            "fixture": "NEW H v MCI",
+            "score": 18.63,
             "threat": true
+          },
+          {
+            "out": "Palmer",
+            "in": "Lewis-Potter",
+            "outPrice": 9.5,
+            "inPrice": 5.6,
+            "club": "BRE",
+            "position": 3,
+            "form": 5.3,
+            "outgoingForm": 3,
+            "upgrade": 2.3,
+            "globalOwner": 4,
+            "fixture": "BRE A v IPS",
+            "score": 17.55,
+            "threat": false
           },
           {
             "out": "Palmer",
@@ -1784,12 +1831,27 @@
             "inPrice": 8,
             "club": "CHE",
             "position": 3,
-            "form": 4.4,
-            "outgoingForm": 3.6,
-            "upgrade": 0.8,
-            "globalOwner": 41.6,
-            "fixture": "CHE H v AVL",
-            "score": 14.95,
+            "form": 3.7,
+            "outgoingForm": 3,
+            "upgrade": 0.7,
+            "globalOwner": 41.9,
+            "fixture": "CHE A v COV",
+            "score": 13.85,
+            "threat": true
+          },
+          {
+            "out": "Isak",
+            "in": "Evanilson",
+            "outPrice": 9.3,
+            "inPrice": 6.8,
+            "club": "BOU",
+            "position": 4,
+            "form": 3.2,
+            "outgoingForm": 2.2,
+            "upgrade": 1,
+            "globalOwner": 33.9,
+            "fixture": "BOU A v TOT",
+            "score": 11.74,
             "threat": true
           }
         ],
@@ -1798,34 +1860,34 @@
             "in": "Gabriel",
             "position": 2,
             "price": 8.3,
-            "maxPrice": 6.1,
-            "out": "De Cuyper",
-            "globalOwner": 30.2,
+            "maxPrice": 5.5,
+            "out": "Muharemović",
+            "globalOwner": 30.4,
             "reason": "ราคาเกินงบของ transfer เดียว"
           },
           {
-            "in": "B.Fernandes",
-            "position": 3,
-            "price": 11.7,
-            "maxPrice": 9.9,
-            "out": "Palmer",
-            "globalOwner": 20,
+            "in": "Calafiori",
+            "position": 2,
+            "price": 5.6,
+            "maxPrice": 5.5,
+            "out": "Muharemović",
+            "globalOwner": 39.9,
             "reason": "ราคาเกินงบของ transfer เดียว"
           }
         ],
-        "captain": "Haaland",
+        "captain": "De Cuyper",
         "captainConfidence": "last_revealed",
-        "reason": "อัตราใช้ FT จากอดีต 73%"
+        "reason": "อัตราใช้ FT จากอดีต 75%"
       },
       "learning": {
         "forecastVsActual": [
           {
-            "targetEvent": 15,
+            "targetEvent": 16,
             "predictedAction": "likely_transfer",
-            "actualAction": "likely_roll",
-            "actionCorrect": false,
-            "predictedCaptain": "Barnes",
-            "actualCaptain": "Haaland",
+            "actualAction": "likely_transfer",
+            "actionCorrect": true,
+            "predictedCaptain": "Haaland",
+            "actualCaptain": "De Cuyper",
             "captainCorrect": false
           }
         ],
@@ -1839,9 +1901,9 @@
       "team": "tamako-",
       "total": 867,
       "current": {
-        "event": 15,
-        "points": 50,
-        "captain": "Haaland",
+        "event": 16,
+        "points": 0,
+        "captain": "Evanilson",
         "captainMultiplier": 2,
         "picks": [
           {
@@ -1850,23 +1912,23 @@
             "flag": "XI"
           },
           {
-            "name": "Muharemović",
-            "club": "LEE",
-            "flag": "XI"
-          },
-          {
-            "name": "Gabriel",
-            "club": "ARS",
-            "flag": "VC"
-          },
-          {
             "name": "Vuskovic",
             "club": "BHA",
             "flag": "XI"
           },
           {
-            "name": "Szoboszlai",
-            "club": "LIV",
+            "name": "Gabriel",
+            "club": "ARS",
+            "flag": "XI"
+          },
+          {
+            "name": "Muharemović",
+            "club": "LEE",
+            "flag": "XI"
+          },
+          {
+            "name": "Silva",
+            "club": "BOU",
             "flag": "XI"
           },
           {
@@ -1875,23 +1937,18 @@
             "flag": "XI"
           },
           {
-            "name": "Wirtz",
-            "club": "LIV",
-            "flag": "XI"
-          },
-          {
             "name": "Tavernier",
             "club": "BOU",
             "flag": "XI"
           },
           {
-            "name": "Evanilson",
-            "club": "BOU",
+            "name": "Wirtz",
+            "club": "LIV",
             "flag": "XI"
           },
           {
-            "name": "Haaland",
-            "club": "MCI",
+            "name": "Evanilson",
+            "club": "BOU",
             "flag": "C"
           },
           {
@@ -1900,8 +1957,18 @@
             "flag": "XI"
           },
           {
+            "name": "Haaland",
+            "club": "MCI",
+            "flag": "VC"
+          },
+          {
             "name": "Bentley",
             "club": "COV",
+            "flag": "B"
+          },
+          {
+            "name": "Szoboszlai",
+            "club": "LIV",
             "flag": "B"
           },
           {
@@ -1912,11 +1979,6 @@
           {
             "name": "Slater",
             "club": "HUL",
-            "flag": "B"
-          },
-          {
-            "name": "Silva",
-            "club": "BOU",
             "flag": "B"
           }
         ]
@@ -2041,6 +2103,14 @@
           "transfers": 0,
           "hit": 0,
           "bench": 5
+        },
+        {
+          "event": 16,
+          "points": 0,
+          "rank": null,
+          "transfers": 0,
+          "hit": 0,
+          "bench": 0
         }
       ],
       "transfers": [
@@ -2398,12 +2468,12 @@
         }
       ],
       "profile": {
-        "transferRate": 67,
+        "transferRate": 63,
         "avgMoves": 5.5,
-        "hitRate": 27,
-        "captainHaalandRate": 33,
+        "hitRate": 25,
+        "captainHaalandRate": 31,
         "chipCountRecent": 0,
-        "sampleGWs": 15
+        "sampleGWs": 16
       },
       "simulated": {
         "action": "likely_transfer",
@@ -2411,93 +2481,63 @@
         "transferPressure": 100,
         "candidates": [
           {
+            "out": "Szoboszlai",
+            "in": "O.Dango",
+            "outPrice": 6.9,
+            "inPrice": 6.3,
+            "club": "BRE",
+            "position": 3,
+            "form": 5.8,
+            "outgoingForm": 4.3,
+            "upgrade": 1.5,
+            "globalOwner": 2.9,
+            "fixture": "BRE A v IPS",
+            "score": 18.11,
+            "threat": false
+          },
+          {
+            "out": "Szoboszlai",
+            "in": "Barnes",
+            "outPrice": 6.9,
+            "inPrice": 6.5,
+            "club": "NEW",
+            "position": 3,
+            "form": 6,
+            "outgoingForm": 4.3,
+            "upgrade": 1.7,
+            "globalOwner": 22.6,
+            "fixture": "NEW H v MCI",
+            "score": 17.49,
+            "threat": true
+          },
+          {
             "out": "Isak",
             "in": "Mateta",
             "outPrice": 9.3,
             "inPrice": 6.4,
             "club": "CRY",
             "position": 4,
-            "form": 6.6,
-            "outgoingForm": 2.6,
-            "upgrade": 4,
-            "globalOwner": 3.6,
-            "fixture": "CRY A v SUN",
-            "score": 21.77,
+            "form": 5.5,
+            "outgoingForm": 2.2,
+            "upgrade": 3.3,
+            "globalOwner": 3.9,
+            "fixture": "CRY H v ARS",
+            "score": 17.39,
             "threat": false
           },
           {
             "out": "Van Hecke",
-            "in": "O'Nien",
+            "in": "Ajayi",
             "outPrice": 5.2,
-            "inPrice": 3.9,
-            "club": "SUN",
+            "inPrice": 4.2,
+            "club": "HUL",
             "position": 2,
-            "form": 5.6,
-            "outgoingForm": 3,
-            "upgrade": 2.6,
-            "globalOwner": 3,
-            "fixture": "SUN H v CRY",
-            "score": 20.37,
-            "threat": false
-          },
-          {
-            "out": "Groß",
-            "in": "O.Dango",
-            "outPrice": 6.4,
-            "inPrice": 6.3,
-            "club": "BRE",
-            "position": 3,
-            "form": 7,
-            "outgoingForm": 4.4,
-            "upgrade": 2.6,
-            "globalOwner": 2.7,
-            "fixture": "BRE H v NEW",
-            "score": 20.3,
-            "threat": false
-          },
-          {
-            "out": "Groß",
-            "in": "Barnes",
-            "outPrice": 6.4,
-            "inPrice": 6.5,
-            "club": "NEW",
-            "position": 3,
-            "form": 7.2,
-            "outgoingForm": 4.4,
-            "upgrade": 2.8,
-            "globalOwner": 23.2,
-            "fixture": "NEW A v BRE",
-            "score": 20.25,
-            "threat": true
-          },
-          {
-            "out": "Van Hecke",
-            "in": "Hume",
-            "outPrice": 5.2,
-            "inPrice": 4.1,
-            "club": "SUN",
-            "position": 2,
-            "form": 5.4,
-            "outgoingForm": 3,
-            "upgrade": 2.4,
-            "globalOwner": 2.2,
-            "fixture": "SUN H v CRY",
-            "score": 19.61,
-            "threat": false
-          },
-          {
-            "out": "Van Hecke",
-            "in": "Elvedi",
-            "outPrice": 5.2,
-            "inPrice": 4.5,
-            "club": "LEE",
-            "position": 2,
-            "form": 5.4,
-            "outgoingForm": 3,
-            "upgrade": 2.4,
-            "globalOwner": 0.6,
-            "fixture": "LEE H v FUL",
-            "score": 19.51,
+            "form": 5,
+            "outgoingForm": 2.5,
+            "upgrade": 2.5,
+            "globalOwner": 12.1,
+            "fixture": "HUL H v LIV",
+            "score": 16.71,
             "threat": false
           },
           {
@@ -2507,27 +2547,57 @@
             "inPrice": 7.1,
             "club": "AVL",
             "position": 4,
-            "form": 5.4,
-            "outgoingForm": 2.6,
-            "upgrade": 2.8,
-            "globalOwner": 31.1,
-            "fixture": "AVL A v CHE",
-            "score": 17.98,
+            "form": 4.5,
+            "outgoingForm": 2.2,
+            "upgrade": 2.3,
+            "globalOwner": 30.8,
+            "fixture": "AVL H v LEE",
+            "score": 16.63,
             "threat": true
           },
           {
-            "out": "Evanilson",
-            "in": "N.Jackson",
-            "outPrice": 6.8,
-            "inPrice": 7.1,
-            "club": "AVL",
-            "position": 4,
-            "form": 5.4,
-            "outgoingForm": 3.8,
-            "upgrade": 1.6,
-            "globalOwner": 31.1,
-            "fixture": "AVL A v CHE",
-            "score": 15.82,
+            "out": "Szoboszlai",
+            "in": "Lewis-Potter",
+            "outPrice": 6.9,
+            "inPrice": 5.6,
+            "club": "BRE",
+            "position": 3,
+            "form": 5.3,
+            "outgoingForm": 4.3,
+            "upgrade": 1,
+            "globalOwner": 4,
+            "fixture": "BRE A v IPS",
+            "score": 16.41,
+            "threat": false
+          },
+          {
+            "out": "Van Hecke",
+            "in": "Calafiori",
+            "outPrice": 5.2,
+            "inPrice": 5.6,
+            "club": "ARS",
+            "position": 2,
+            "form": 1.3,
+            "outgoingForm": 2.5,
+            "upgrade": -1.2,
+            "globalOwner": 39.9,
+            "fixture": "ARS A v CRY",
+            "score": 7.45,
+            "threat": true
+          },
+          {
+            "out": "Gabriel",
+            "in": "Calafiori",
+            "outPrice": 8.3,
+            "inPrice": 5.6,
+            "club": "ARS",
+            "position": 2,
+            "form": 1.3,
+            "outgoingForm": 2.7,
+            "upgrade": -1.4,
+            "globalOwner": 39.9,
+            "fixture": "ARS A v CRY",
+            "score": 5.89,
             "threat": true
           }
         ],
@@ -2538,32 +2608,23 @@
             "price": 6.2,
             "maxPrice": 5.4,
             "out": "Verbruggen",
-            "globalOwner": 42.5,
-            "reason": "ราคาเกินงบของ transfer เดียว"
-          },
-          {
-            "in": "B.Fernandes",
-            "position": 3,
-            "price": 11.7,
-            "maxPrice": 8.6,
-            "out": "Wirtz",
-            "globalOwner": 20,
+            "globalOwner": 42.4,
             "reason": "ราคาเกินงบของ transfer เดียว"
           }
         ],
-        "captain": "Haaland",
+        "captain": "Evanilson",
         "captainConfidence": "last_revealed",
-        "reason": "อัตราใช้ FT จากอดีต 67%"
+        "reason": "อัตราใช้ FT จากอดีต 63%"
       },
       "learning": {
         "forecastVsActual": [
           {
-            "targetEvent": 15,
+            "targetEvent": 16,
             "predictedAction": "likely_transfer",
             "actualAction": "likely_roll",
             "actionCorrect": false,
-            "predictedCaptain": "Tavernier",
-            "actualCaptain": "Haaland",
+            "predictedCaptain": "Haaland",
+            "actualCaptain": "Evanilson",
             "captainCorrect": false
           }
         ],
@@ -2577,14 +2638,14 @@
       "team": "KC888",
       "total": 863,
       "current": {
-        "event": 15,
-        "points": 75,
-        "captain": "Haaland",
+        "event": 16,
+        "points": 0,
+        "captain": "Evanilson",
         "captainMultiplier": 2,
         "picks": [
           {
-            "name": "Raya",
-            "club": "ARS",
+            "name": "Trafford",
+            "club": "LEE",
             "flag": "XI"
           },
           {
@@ -2598,8 +2659,8 @@
             "flag": "XI"
           },
           {
-            "name": "Thiaw",
-            "club": "NEW",
+            "name": "Van Hecke",
+            "club": "TOT",
             "flag": "XI"
           },
           {
@@ -2608,53 +2669,53 @@
             "flag": "XI"
           },
           {
-            "name": "Wirtz",
-            "club": "LIV",
+            "name": "Rogers",
+            "club": "CHE",
             "flag": "XI"
           },
           {
-            "name": "Manzambi",
-            "club": "AVL",
+            "name": "Neto",
+            "club": "CHE",
             "flag": "XI"
           },
           {
             "name": "Barnes",
             "club": "NEW",
-            "flag": "VC"
+            "flag": "XI"
+          },
+          {
+            "name": "Belloumi",
+            "club": "HUL",
+            "flag": "XI"
           },
           {
             "name": "Haaland",
             "club": "MCI",
+            "flag": "VC"
+          },
+          {
+            "name": "Evanilson",
+            "club": "BOU",
             "flag": "C"
           },
           {
-            "name": "N.Jackson",
-            "club": "AVL",
-            "flag": "XI"
-          },
-          {
-            "name": "Thiago",
-            "club": "BRE",
-            "flag": "XI"
-          },
-          {
-            "name": "Verbruggen",
-            "club": "BHA",
+            "name": "Raya",
+            "club": "ARS",
             "flag": "B"
           },
           {
-            "name": "Van Hecke",
-            "club": "TOT",
+            "name": "Davis",
+            "club": "IPS",
             "flag": "B"
           },
           {
-            "name": "Williams-Barnett",
-            "club": "TOT",
+            "name": "Zirkzee",
+            "club": "MUN",
             "flag": "B"
           },
           {
-            "name": "Ajer",
-            "club": "BRE",
+            "name": "Murillo",
+            "club": "NFO",
             "flag": "B"
           }
         ]
@@ -2779,6 +2840,14 @@
           "transfers": 0,
           "hit": 0,
           "bench": 4
+        },
+        {
+          "event": 16,
+          "points": 0,
+          "rank": null,
+          "transfers": 0,
+          "hit": 0,
+          "bench": 0
         }
       ],
       "transfers": [
@@ -2951,33 +3020,18 @@
         }
       ],
       "profile": {
-        "transferRate": 73,
+        "transferRate": 69,
         "avgMoves": 2.27,
         "hitRate": 0,
-        "captainHaalandRate": 53,
+        "captainHaalandRate": 50,
         "chipCountRecent": 1,
-        "sampleGWs": 15
+        "sampleGWs": 16
       },
       "simulated": {
         "action": "likely_transfer",
         "confidence": "medium",
-        "transferPressure": 78,
+        "transferPressure": 96,
         "candidates": [
-          {
-            "out": "Van Hecke",
-            "in": "Hill",
-            "outPrice": 5.2,
-            "inPrice": 5.9,
-            "club": "BOU",
-            "position": 2,
-            "form": 7,
-            "outgoingForm": 3,
-            "upgrade": 4,
-            "globalOwner": 12.8,
-            "fixture": "BOU H v COV",
-            "score": 26.76,
-            "threat": false
-          },
           {
             "out": "Raya",
             "in": "Kelleher",
@@ -2985,42 +3039,12 @@
             "inPrice": 5,
             "club": "BRE",
             "position": 1,
-            "form": 6.4,
-            "outgoingForm": 2,
-            "upgrade": 4.4,
-            "globalOwner": 6.6,
-            "fixture": "BRE H v NEW",
-            "score": 22.63,
-            "threat": false
-          },
-          {
-            "out": "Thiago",
-            "in": "Mateta",
-            "outPrice": 7.8,
-            "inPrice": 6.4,
-            "club": "CRY",
-            "position": 4,
-            "form": 6.6,
-            "outgoingForm": 2.2,
-            "upgrade": 4.4,
-            "globalOwner": 3.6,
-            "fixture": "CRY A v SUN",
-            "score": 22.49,
-            "threat": false
-          },
-          {
-            "out": "Williams-Barnett",
-            "in": "O.Dango",
-            "outPrice": 4.4,
-            "inPrice": 6.3,
-            "club": "BRE",
-            "position": 3,
-            "form": 7,
-            "outgoingForm": 4,
-            "upgrade": 3,
-            "globalOwner": 2.7,
-            "fixture": "BRE H v NEW",
-            "score": 22.22,
+            "form": 5.3,
+            "outgoingForm": 1.7,
+            "upgrade": 3.6,
+            "globalOwner": 6.7,
+            "fixture": "BRE A v IPS",
+            "score": 21.23,
             "threat": false
           },
           {
@@ -3030,84 +3054,119 @@
             "inPrice": 4.7,
             "club": "HUL",
             "position": 1,
-            "form": 7,
-            "outgoingForm": 2,
-            "upgrade": 5,
+            "form": 5.8,
+            "outgoingForm": 1.7,
+            "upgrade": 4.1,
             "globalOwner": 14.5,
-            "fixture": "HUL A v MCI",
-            "score": 21.77,
+            "fixture": "HUL H v LIV",
+            "score": 21.07,
             "threat": false
           },
           {
-            "out": "Van Hecke",
-            "in": "O'Nien",
-            "outPrice": 5.2,
-            "inPrice": 3.9,
-            "club": "SUN",
-            "position": 2,
-            "form": 5.6,
-            "outgoingForm": 3,
-            "upgrade": 2.6,
-            "globalOwner": 3,
-            "fixture": "SUN H v CRY",
-            "score": 20.37,
-            "threat": false
-          },
-          {
-            "out": "Thiago",
-            "in": "Evanilson",
-            "outPrice": 7.8,
-            "inPrice": 6.8,
+            "out": "Davis",
+            "in": "Hill",
+            "outPrice": 3.9,
+            "inPrice": 5.9,
             "club": "BOU",
-            "position": 4,
-            "form": 3.8,
+            "position": 2,
+            "form": 5.8,
             "outgoingForm": 2.2,
-            "upgrade": 1.6,
-            "globalOwner": 33,
-            "fixture": "BOU H v COV",
-            "score": 16.83,
+            "upgrade": 3.6,
+            "globalOwner": 13.5,
+            "fixture": "BOU A v TOT",
+            "score": 21.02,
+            "threat": false
+          },
+          {
+            "out": "Zirkzee",
+            "in": "Mateta",
+            "outPrice": 5.3,
+            "inPrice": 6.4,
+            "club": "CRY",
+            "position": 4,
+            "form": 5.5,
+            "outgoingForm": 1.3,
+            "upgrade": 4.2,
+            "globalOwner": 3.9,
+            "fixture": "CRY H v ARS",
+            "score": 20.21,
+            "threat": false
+          },
+          {
+            "out": "Zirkzee",
+            "in": "N.Jackson",
+            "outPrice": 5.3,
+            "inPrice": 7.1,
+            "club": "AVL",
+            "position": 4,
+            "form": 4.5,
+            "outgoingForm": 1.3,
+            "upgrade": 3.2,
+            "globalOwner": 30.8,
+            "fixture": "AVL H v LEE",
+            "score": 19.45,
             "threat": true
           },
           {
             "out": "Groß",
-            "in": "Tavernier",
+            "in": "Wirtz",
             "outPrice": 6.4,
-            "inPrice": 6.9,
-            "club": "BOU",
+            "inPrice": 8.1,
+            "club": "LIV",
             "position": 3,
-            "form": 4.6,
-            "outgoingForm": 4.4,
-            "upgrade": 0.2,
-            "globalOwner": 37.7,
-            "fixture": "BOU H v COV",
-            "score": 15.41,
+            "form": 6,
+            "outgoingForm": 3.7,
+            "upgrade": 2.3,
+            "globalOwner": 36.8,
+            "fixture": "LIV A v HUL",
+            "score": 18.98,
+            "threat": true
+          },
+          {
+            "out": "Raya",
+            "in": "Verbruggen",
+            "outPrice": 6.2,
+            "inPrice": 4.9,
+            "club": "BHA",
+            "position": 1,
+            "form": 4.2,
+            "outgoingForm": 1.7,
+            "upgrade": 2.5,
+            "globalOwner": 28.1,
+            "fixture": "BHA A v FUL",
+            "score": 18.45,
+            "threat": true
+          },
+          {
+            "out": "Trafford",
+            "in": "Verbruggen",
+            "outPrice": 5.2,
+            "inPrice": 4.9,
+            "club": "BHA",
+            "position": 1,
+            "form": 4.2,
+            "outgoingForm": 3.8,
+            "upgrade": 0.4,
+            "globalOwner": 28.1,
+            "fixture": "BHA A v FUL",
+            "score": 13.47,
             "threat": true
           }
         ],
-        "blockedTargets": [
-          {
-            "in": "B.Fernandes",
-            "position": 3,
-            "price": 11.7,
-            "maxPrice": 10.2,
-            "out": "Wirtz",
-            "globalOwner": 20,
-            "reason": "ราคาเกินงบของ transfer เดียว"
-          }
-        ],
-        "captain": "Haaland",
+        "blockedTargets": [],
+        "captain": "Evanilson",
         "captainConfidence": "last_revealed",
         "reason": "มีผู้เล่น status ไม่พร้อม 1 คน"
       },
       "learning": {
         "forecastVsActual": [
           {
-            "targetEvent": 15,
+            "targetEvent": 16,
             "predictedAction": "likely_transfer",
             "actualAction": "likely_roll",
             "actionCorrect": false,
-            "predictedCaptain": "Zirkzee",
-            "actualCaptain": "Haaland",
+            "predictedCaptain": "Haaland",
+            "actualCaptain": "Evanilson",
             "captainCorrect": false
           }
         ],
@@ -3121,18 +3180,13 @@
       "team": "Runner Up FC",
       "total": 862,
       "current": {
-        "event": 15,
-        "points": 56,
-        "captain": "B.Fernandes",
+        "event": 16,
+        "points": 0,
+        "captain": "Groß",
         "captainMultiplier": 2,
         "picks": [
           {
             "name": "Verbruggen",
-            "club": "BHA",
-            "flag": "XI"
-          },
-          {
-            "name": "De Cuyper",
             "club": "BHA",
             "flag": "XI"
           },
@@ -3142,19 +3196,24 @@
             "flag": "XI"
           },
           {
+            "name": "De Cuyper",
+            "club": "BHA",
+            "flag": "VC"
+          },
+          {
             "name": "Silva",
             "club": "BOU",
             "flag": "XI"
           },
           {
-            "name": "Manzambi",
-            "club": "AVL",
-            "flag": "XI"
+            "name": "Groß",
+            "club": "BHA",
+            "flag": "C"
           },
           {
-            "name": "B.Fernandes",
-            "club": "MUN",
-            "flag": "C"
+            "name": "Wirtz",
+            "club": "LIV",
+            "flag": "XI"
           },
           {
             "name": "Barnes",
@@ -3162,13 +3221,8 @@
             "flag": "XI"
           },
           {
-            "name": "Groß",
-            "club": "BHA",
-            "flag": "XI"
-          },
-          {
-            "name": "Wirtz",
-            "club": "LIV",
+            "name": "B.Fernandes",
+            "club": "MUN",
             "flag": "XI"
           },
           {
@@ -3179,11 +3233,21 @@
           {
             "name": "Haaland",
             "club": "MCI",
-            "flag": "VC"
+            "flag": "XI"
+          },
+          {
+            "name": "Evanilson",
+            "club": "BOU",
+            "flag": "XI"
           },
           {
             "name": "Kinsky",
             "club": "TOT",
+            "flag": "B"
+          },
+          {
+            "name": "Manzambi",
+            "club": "AVL",
             "flag": "B"
           },
           {
@@ -3194,11 +3258,6 @@
           {
             "name": "Konsa",
             "club": "ARS",
-            "flag": "B"
-          },
-          {
-            "name": "Evanilson",
-            "club": "BOU",
             "flag": "B"
           }
         ]
@@ -3323,6 +3382,14 @@
           "transfers": 2,
           "hit": 0,
           "bench": 2
+        },
+        {
+          "event": 16,
+          "points": 0,
+          "rank": null,
+          "transfers": 0,
+          "hit": 0,
+          "bench": 0
         }
       ],
       "transfers": [
@@ -3554,12 +3621,12 @@
         }
       ],
       "profile": {
-        "transferRate": 73,
+        "transferRate": 69,
         "avgMoves": 3.09,
         "hitRate": 0,
-        "captainHaalandRate": 27,
+        "captainHaalandRate": 25,
         "chipCountRecent": 0,
-        "sampleGWs": 15
+        "sampleGWs": 16
       },
       "simulated": {
         "action": "likely_transfer",
@@ -3567,18 +3634,18 @@
         "transferPressure": 100,
         "candidates": [
           {
-            "out": "De Cuyper",
-            "in": "Hill",
-            "outPrice": 5.7,
-            "inPrice": 5.9,
-            "club": "BOU",
+            "out": "Konsa",
+            "in": "Ajayi",
+            "outPrice": 4.6,
+            "inPrice": 4.2,
+            "club": "HUL",
             "position": 2,
-            "form": 7,
-            "outgoingForm": 3.2,
-            "upgrade": 3.8,
-            "globalOwner": 12.8,
-            "fixture": "BOU H v COV",
-            "score": 25.2,
+            "form": 5,
+            "outgoingForm": 0.8,
+            "upgrade": 4.2,
+            "globalOwner": 12.1,
+            "fixture": "HUL H v LIV",
+            "score": 19.77,
             "threat": false
           },
           {
@@ -3588,12 +3655,57 @@
             "inPrice": 3.9,
             "club": "SUN",
             "position": 2,
-            "form": 5.6,
-            "outgoingForm": 1,
-            "upgrade": 4.6,
-            "globalOwner": 3,
-            "fixture": "SUN H v CRY",
-            "score": 23.97,
+            "form": 4.7,
+            "outgoingForm": 0.8,
+            "upgrade": 3.9,
+            "globalOwner": 3.1,
+            "fixture": "SUN A v EVE",
+            "score": 19.17,
+            "threat": false
+          },
+          {
+            "out": "Konsa",
+            "in": "Kayode",
+            "outPrice": 4.6,
+            "inPrice": 4.5,
+            "club": "BRE",
+            "position": 2,
+            "form": 4.2,
+            "outgoingForm": 0.8,
+            "upgrade": 3.4,
+            "globalOwner": 7.1,
+            "fixture": "BRE A v IPS",
+            "score": 19.02,
+            "threat": false
+          },
+          {
+            "out": "De Cuyper",
+            "in": "Hill",
+            "outPrice": 5.7,
+            "inPrice": 5.9,
+            "club": "BOU",
+            "position": 2,
+            "form": 5.8,
+            "outgoingForm": 2.7,
+            "upgrade": 3.1,
+            "globalOwner": 13.5,
+            "fixture": "BOU A v TOT",
+            "score": 18.92,
+            "threat": false
+          },
+          {
+            "out": "Manzambi",
+            "in": "O.Dango",
+            "outPrice": 6.2,
+            "inPrice": 6.3,
+            "club": "BRE",
+            "position": 3,
+            "form": 5.8,
+            "outgoingForm": 4,
+            "upgrade": 1.8,
+            "globalOwner": 2.9,
+            "fixture": "BRE A v IPS",
+            "score": 18.65,
             "threat": false
           },
           {
@@ -3603,57 +3715,12 @@
             "inPrice": 4.1,
             "club": "SUN",
             "position": 2,
-            "form": 5.4,
-            "outgoingForm": 1,
-            "upgrade": 4.4,
+            "form": 4.5,
+            "outgoingForm": 0.8,
+            "upgrade": 3.7,
             "globalOwner": 2.2,
-            "fixture": "SUN H v CRY",
-            "score": 23.21,
-            "threat": false
-          },
-          {
-            "out": "Konsa",
-            "in": "Elvedi",
-            "outPrice": 4.6,
-            "inPrice": 4.5,
-            "club": "LEE",
-            "position": 2,
-            "form": 5.4,
-            "outgoingForm": 1,
-            "upgrade": 4.4,
-            "globalOwner": 0.6,
-            "fixture": "LEE H v FUL",
-            "score": 23.11,
-            "threat": false
-          },
-          {
-            "out": "Konsa",
-            "in": "Ajayi",
-            "outPrice": 4.6,
-            "inPrice": 4.2,
-            "club": "HUL",
-            "position": 2,
-            "form": 6,
-            "outgoingForm": 1,
-            "upgrade": 5,
-            "globalOwner": 12.1,
-            "fixture": "HUL A v MCI",
-            "score": 21.19,
-            "threat": false
-          },
-          {
-            "out": "Evanilson",
-            "in": "Mateta",
-            "outPrice": 6.8,
-            "inPrice": 6.4,
-            "club": "CRY",
-            "position": 4,
-            "form": 6.6,
-            "outgoingForm": 3.8,
-            "upgrade": 2.8,
-            "globalOwner": 3.6,
-            "fixture": "CRY A v SUN",
-            "score": 20.81,
+            "fixture": "SUN A v EVE",
+            "score": 18.42,
             "threat": false
           },
           {
@@ -3663,12 +3730,27 @@
             "inPrice": 7.1,
             "club": "AVL",
             "position": 4,
-            "form": 5.4,
-            "outgoingForm": 3.8,
-            "upgrade": 1.6,
-            "globalOwner": 31.1,
-            "fixture": "AVL A v CHE",
-            "score": 17.02,
+            "form": 4.5,
+            "outgoingForm": 3.2,
+            "upgrade": 1.3,
+            "globalOwner": 30.8,
+            "fixture": "AVL H v LEE",
+            "score": 14.83,
+            "threat": true
+          },
+          {
+            "out": "De Cuyper",
+            "in": "Calafiori",
+            "outPrice": 5.7,
+            "inPrice": 5.6,
+            "club": "ARS",
+            "position": 2,
+            "form": 1.3,
+            "outgoingForm": 2.7,
+            "upgrade": -1.4,
+            "globalOwner": 39.9,
+            "fixture": "ARS A v CRY",
+            "score": 5.89,
             "threat": true
           }
         ],
@@ -3679,7 +3761,7 @@
             "price": 6.2,
             "maxPrice": 5.2,
             "out": "Verbruggen",
-            "globalOwner": 42.5,
+            "globalOwner": 42.4,
             "reason": "ราคาเกินงบของ transfer เดียว"
           },
           {
@@ -3688,23 +3770,23 @@
             "price": 8.3,
             "maxPrice": 6,
             "out": "De Cuyper",
-            "globalOwner": 30.2,
+            "globalOwner": 30.4,
             "reason": "ราคาเกินงบของ transfer เดียว"
           }
         ],
-        "captain": "B.Fernandes",
+        "captain": "Groß",
         "captainConfidence": "last_revealed",
         "reason": "มีผู้เล่น status ไม่พร้อม 1 คน"
       },
       "learning": {
         "forecastVsActual": [
           {
-            "targetEvent": 15,
+            "targetEvent": 16,
             "predictedAction": "likely_transfer",
-            "actualAction": "likely_transfer",
-            "actionCorrect": true,
-            "predictedCaptain": "Barnes",
-            "actualCaptain": "B.Fernandes",
+            "actualAction": "likely_roll",
+            "actionCorrect": false,
+            "predictedCaptain": "B.Fernandes",
+            "actualCaptain": "Groß",
             "captainCorrect": false
           }
         ],
@@ -3718,10 +3800,10 @@
       "team": "RelegationBattle",
       "total": 834,
       "current": {
-        "event": 15,
-        "points": 53,
-        "captain": "Barnes",
-        "captainMultiplier": 3,
+        "event": 16,
+        "points": 0,
+        "captain": "Gomez",
+        "captainMultiplier": 2,
         "picks": [
           {
             "name": "Verbruggen",
@@ -3729,33 +3811,28 @@
             "flag": "XI"
           },
           {
-            "name": "Araujo",
-            "club": "LIV",
-            "flag": "XI"
-          },
-          {
-            "name": "De Cuyper",
-            "club": "BHA",
-            "flag": "XI"
-          },
-          {
-            "name": "Calafiori",
+            "name": "Gabriel",
             "club": "ARS",
             "flag": "XI"
           },
           {
-            "name": "Barnes",
-            "club": "NEW",
-            "flag": "C"
+            "name": "Hill",
+            "club": "BOU",
+            "flag": "XI"
           },
           {
-            "name": "Rogers",
-            "club": "CHE",
-            "flag": "VC"
+            "name": "Vuskovic",
+            "club": "BHA",
+            "flag": "XI"
           },
           {
-            "name": "Mainoo",
-            "club": "MUN",
+            "name": "Gibbs-White",
+            "club": "NFO",
+            "flag": "XI"
+          },
+          {
+            "name": "Tavernier",
+            "club": "BOU",
             "flag": "XI"
           },
           {
@@ -3764,9 +3841,19 @@
             "flag": "XI"
           },
           {
-            "name": "McGinn",
-            "club": "AVL",
+            "name": "Ødegaard",
+            "club": "ARS",
             "flag": "XI"
+          },
+          {
+            "name": "Gomez",
+            "club": "BHA",
+            "flag": "C"
+          },
+          {
+            "name": "Mateta",
+            "club": "CRY",
+            "flag": "VC"
           },
           {
             "name": "Haaland",
@@ -3774,13 +3861,8 @@
             "flag": "XI"
           },
           {
-            "name": "Isak",
-            "club": "LIV",
-            "flag": "XI"
-          },
-          {
-            "name": "Lammens",
-            "club": "MUN",
+            "name": "Kinsky",
+            "club": "TOT",
             "flag": "B"
           },
           {
@@ -3789,13 +3871,13 @@
             "flag": "B"
           },
           {
-            "name": "Van Hecke",
-            "club": "TOT",
+            "name": "Araujo",
+            "club": "LIV",
             "flag": "B"
           },
           {
-            "name": "Pedro Porro",
-            "club": "TOT",
+            "name": "Ajayi",
+            "club": "HUL",
             "flag": "B"
           }
         ]
@@ -3920,9 +4002,83 @@
           "transfers": 0,
           "hit": 0,
           "bench": 3
+        },
+        {
+          "event": 16,
+          "points": 0,
+          "rank": null,
+          "transfers": 0,
+          "hit": 0,
+          "bench": 0
         }
       ],
       "transfers": [
+        {
+          "event": 16,
+          "out": "Calvert-Lewin",
+          "in": "Mateta",
+          "time": "2026-12-19T01:10:37.547821Z"
+        },
+        {
+          "event": 16,
+          "out": "Isak",
+          "in": "Calvert-Lewin",
+          "time": "2026-12-16T07:24:25.810575Z"
+        },
+        {
+          "event": 16,
+          "out": "Barnes",
+          "in": "Gibbs-White",
+          "time": "2026-12-16T07:24:25.810477Z"
+        },
+        {
+          "event": 16,
+          "out": "Mainoo",
+          "in": "Ødegaard",
+          "time": "2026-12-16T07:24:25.810374Z"
+        },
+        {
+          "event": 16,
+          "out": "McGinn",
+          "in": "Tavernier",
+          "time": "2026-12-16T07:24:25.810269Z"
+        },
+        {
+          "event": 16,
+          "out": "Rogers",
+          "in": "Gomez",
+          "time": "2026-12-16T07:24:25.810146Z"
+        },
+        {
+          "event": 16,
+          "out": "Pedro Porro",
+          "in": "Hill",
+          "time": "2026-12-16T07:24:25.810039Z"
+        },
+        {
+          "event": 16,
+          "out": "De Cuyper",
+          "in": "Gabriel",
+          "time": "2026-12-16T07:24:25.809935Z"
+        },
+        {
+          "event": 16,
+          "out": "Van Hecke",
+          "in": "Vuskovic",
+          "time": "2026-12-16T07:24:25.809827Z"
+        },
+        {
+          "event": 16,
+          "out": "Calafiori",
+          "in": "Ajayi",
+          "time": "2026-12-16T07:24:25.809711Z"
+        },
+        {
+          "event": 16,
+          "out": "Lammens",
+          "in": "Kinsky",
+          "time": "2026-12-16T07:24:25.809542Z"
+        },
         {
           "event": 12,
           "out": "Tarkowski",
@@ -4018,36 +4174,26 @@
           "name": "3xc",
           "time": "2026-12-11T12:56:34.572471Z",
           "event": 15
+        },
+        {
+          "name": "freehit",
+          "time": "2026-12-16T07:04:36.216441Z",
+          "event": 16
         }
       ],
       "profile": {
-        "transferRate": 60,
-        "avgMoves": 1.56,
-        "hitRate": 20,
-        "captainHaalandRate": 53,
+        "transferRate": 63,
+        "avgMoves": 2.5,
+        "hitRate": 19,
+        "captainHaalandRate": 50,
         "chipCountRecent": 2,
-        "sampleGWs": 15
+        "sampleGWs": 16
       },
       "simulated": {
         "action": "likely_transfer",
-        "confidence": "low",
-        "transferPressure": 44,
+        "confidence": "medium",
+        "transferPressure": 88,
         "candidates": [
-          {
-            "out": "Calafiori",
-            "in": "Hill",
-            "outPrice": 5.6,
-            "inPrice": 5.9,
-            "club": "BOU",
-            "position": 2,
-            "form": 7,
-            "outgoingForm": 1.6,
-            "upgrade": 5.4,
-            "globalOwner": 12.8,
-            "fixture": "BOU H v COV",
-            "score": 28.08,
-            "threat": false
-          },
           {
             "out": "Rice",
             "in": "Wirtz",
@@ -4055,138 +4201,134 @@
             "inPrice": 8.1,
             "club": "LIV",
             "position": 3,
-            "form": 7.2,
-            "outgoingForm": 2.6,
-            "upgrade": 4.6,
-            "globalOwner": 36.7,
-            "fixture": "LIV H v TOT",
-            "score": 26.23,
+            "form": 6,
+            "outgoingForm": 2.2,
+            "upgrade": 3.8,
+            "globalOwner": 36.8,
+            "fixture": "LIV A v HUL",
+            "score": 21.68,
             "threat": true
           },
           {
-            "out": "Lammens",
-            "in": "Kelleher",
-            "outPrice": 4.7,
-            "inPrice": 5,
-            "club": "BRE",
-            "position": 1,
-            "form": 6.4,
-            "outgoingForm": 1.6,
-            "upgrade": 4.8,
-            "globalOwner": 6.6,
-            "fixture": "BRE H v NEW",
-            "score": 24.55,
-            "threat": false
-          },
-          {
-            "out": "Mainoo",
+            "out": "Rice",
             "in": "O.Dango",
-            "outPrice": 5.5,
+            "outPrice": 7.4,
             "inPrice": 6.3,
             "club": "BRE",
             "position": 3,
-            "form": 7,
-            "outgoingForm": 2.4,
-            "upgrade": 4.6,
-            "globalOwner": 2.7,
-            "fixture": "BRE H v NEW",
-            "score": 23.9,
+            "form": 5.8,
+            "outgoingForm": 2.2,
+            "upgrade": 3.6,
+            "globalOwner": 2.9,
+            "fixture": "BRE A v IPS",
+            "score": 20.69,
             "threat": false
           },
           {
-            "out": "Lammens",
-            "in": "Tzolakis",
-            "outPrice": 4.7,
-            "inPrice": 4.7,
-            "club": "HUL",
-            "position": 1,
-            "form": 7,
-            "outgoingForm": 1.6,
-            "upgrade": 5.4,
-            "globalOwner": 14.5,
-            "fixture": "HUL A v MCI",
-            "score": 23.69,
-            "threat": false
+            "out": "Rice",
+            "in": "Barnes",
+            "outPrice": 7.4,
+            "inPrice": 6.5,
+            "club": "NEW",
+            "position": 3,
+            "form": 6,
+            "outgoingForm": 2.2,
+            "upgrade": 3.8,
+            "globalOwner": 22.6,
+            "fixture": "NEW H v MCI",
+            "score": 20.07,
+            "threat": true
           },
           {
-            "out": "Mainoo",
+            "out": "Rice",
             "in": "Lewis-Potter",
-            "outPrice": 5.5,
+            "outPrice": 7.4,
             "inPrice": 5.6,
             "club": "BRE",
             "position": 3,
-            "form": 6.4,
-            "outgoingForm": 2.4,
-            "upgrade": 4,
-            "globalOwner": 3.8,
-            "fixture": "BRE H v NEW",
-            "score": 22.02,
+            "form": 5.3,
+            "outgoingForm": 2.2,
+            "upgrade": 3.1,
+            "globalOwner": 4,
+            "fixture": "BRE A v IPS",
+            "score": 18.99,
             "threat": false
           },
           {
-            "out": "Mainoo",
-            "in": "Tavernier",
-            "outPrice": 5.5,
-            "inPrice": 6.9,
-            "club": "BOU",
-            "position": 3,
-            "form": 4.6,
-            "outgoingForm": 2.4,
-            "upgrade": 2.2,
-            "globalOwner": 37.7,
-            "fixture": "BOU H v COV",
-            "score": 19.01,
+            "out": "Kinsky",
+            "in": "Kelleher",
+            "outPrice": 4.5,
+            "inPrice": 5,
+            "club": "BRE",
+            "position": 1,
+            "form": 5.3,
+            "outgoingForm": 3.2,
+            "upgrade": 2.1,
+            "globalOwner": 6.7,
+            "fixture": "BRE A v IPS",
+            "score": 18.53,
+            "threat": false
+          },
+          {
+            "out": "Kinsky",
+            "in": "Tzolakis",
+            "outPrice": 4.5,
+            "inPrice": 4.7,
+            "club": "HUL",
+            "position": 1,
+            "form": 5.8,
+            "outgoingForm": 3.2,
+            "upgrade": 2.6,
+            "globalOwner": 14.5,
+            "fixture": "HUL H v LIV",
+            "score": 18.37,
+            "threat": false
+          },
+          {
+            "out": "Evanilson",
+            "in": "N.Jackson",
+            "outPrice": 6.8,
+            "inPrice": 7.1,
+            "club": "AVL",
+            "position": 4,
+            "form": 4.5,
+            "outgoingForm": 3.2,
+            "upgrade": 1.3,
+            "globalOwner": 30.8,
+            "fixture": "AVL H v LEE",
+            "score": 16.03,
             "threat": true
           },
           {
-            "out": "Mainoo",
-            "in": "Groß",
-            "outPrice": 5.5,
-            "inPrice": 6.4,
-            "club": "BHA",
+            "out": "Rice",
+            "in": "Rogers",
+            "outPrice": 7.4,
+            "inPrice": 8,
+            "club": "CHE",
             "position": 3,
-            "form": 4.4,
-            "outgoingForm": 2.4,
-            "upgrade": 2,
-            "globalOwner": 49.5,
-            "fixture": "BHA H v IPS",
-            "score": 18.9,
+            "form": 3.7,
+            "outgoingForm": 2.2,
+            "upgrade": 1.5,
+            "globalOwner": 41.9,
+            "fixture": "CHE A v COV",
+            "score": 15.29,
             "threat": true
           }
         ],
-        "blockedTargets": [
-          {
-            "in": "Gabriel",
-            "position": 2,
-            "price": 8.3,
-            "maxPrice": 7.1,
-            "out": "De Cuyper",
-            "globalOwner": 30.2,
-            "reason": "ราคาเกินงบของ transfer เดียว"
-          },
-          {
-            "in": "B.Fernandes",
-            "position": 3,
-            "price": 11.7,
-            "maxPrice": 9.4,
-            "out": "Rogers",
-            "globalOwner": 20,
-            "reason": "ราคาเกินงบของ transfer เดียว"
-          }
-        ],
-        "captain": "Barnes",
+        "blockedTargets": [],
+        "captain": "Gomez",
         "captainConfidence": "last_revealed",
-        "reason": "อัตราใช้ FT จากอดีต 60%"
+        "reason": "อัตราใช้ FT จากอดีต 63%"
       },
       "learning": {
         "forecastVsActual": [
           {
-            "targetEvent": 15,
+            "targetEvent": 16,
             "predictedAction": "likely_transfer",
             "actualAction": "likely_roll",
             "actionCorrect": false,
-            "predictedCaptain": "Isak",
-            "actualCaptain": "Barnes",
+            "predictedCaptain": "Barnes",
+            "actualCaptain": "Gomez",
             "captainCorrect": false
           }
         ],
@@ -4200,9 +4342,9 @@
       "team": "Bombadoo FC.",
       "total": 830,
       "current": {
-        "event": 15,
-        "points": 68,
-        "captain": "Wirtz",
+        "event": 16,
+        "points": 0,
+        "captain": "Evanilson",
         "captainMultiplier": 2,
         "picks": [
           {
@@ -4216,23 +4358,18 @@
             "flag": "XI"
           },
           {
-            "name": "Calafiori",
-            "club": "ARS",
-            "flag": "XI"
-          },
-          {
             "name": "Jacquet",
             "club": "LIV",
             "flag": "XI"
           },
           {
-            "name": "Lewis-Potter",
-            "club": "BRE",
+            "name": "Justin",
+            "club": "LEE",
             "flag": "XI"
           },
           {
-            "name": "Tavernier",
-            "club": "BOU",
+            "name": "Groß",
+            "club": "BHA",
             "flag": "XI"
           },
           {
@@ -4241,13 +4378,23 @@
             "flag": "XI"
           },
           {
-            "name": "Rice",
-            "club": "ARS",
+            "name": "Tavernier",
+            "club": "BOU",
             "flag": "XI"
           },
           {
             "name": "Wirtz",
             "club": "LIV",
+            "flag": "VC"
+          },
+          {
+            "name": "Lewis-Potter",
+            "club": "BRE",
+            "flag": "XI"
+          },
+          {
+            "name": "Evanilson",
+            "club": "BOU",
             "flag": "C"
           },
           {
@@ -4256,23 +4403,18 @@
             "flag": "XI"
           },
           {
-            "name": "Isak",
-            "club": "LIV",
-            "flag": "VC"
-          },
-          {
             "name": "Pickford",
             "club": "EVE",
             "flag": "B"
           },
           {
-            "name": "Konsa",
+            "name": "Calafiori",
             "club": "ARS",
             "flag": "B"
           },
           {
-            "name": "Justin",
-            "club": "LEE",
+            "name": "Konsa",
+            "club": "ARS",
             "flag": "B"
           },
           {
@@ -4402,9 +4544,29 @@
           "transfers": 0,
           "hit": 0,
           "bench": 9
+        },
+        {
+          "event": 16,
+          "points": 0,
+          "rank": null,
+          "transfers": 2,
+          "hit": 0,
+          "bench": 0
         }
       ],
       "transfers": [
+        {
+          "event": 16,
+          "out": "Rice",
+          "in": "Groß",
+          "time": "2026-12-15T02:14:46.098351Z"
+        },
+        {
+          "event": 16,
+          "out": "Isak",
+          "in": "Evanilson",
+          "time": "2026-12-14T23:59:01.457856Z"
+        },
         {
           "event": 14,
           "out": "Mendy",
@@ -4652,12 +4814,12 @@
         }
       ],
       "profile": {
-        "transferRate": 67,
-        "avgMoves": 3.8,
+        "transferRate": 69,
+        "avgMoves": 3.64,
         "hitRate": 0,
-        "captainHaalandRate": 7,
+        "captainHaalandRate": 6,
         "chipCountRecent": 0,
-        "sampleGWs": 15
+        "sampleGWs": 16
       },
       "simulated": {
         "action": "likely_transfer",
@@ -4665,49 +4827,34 @@
         "transferPressure": 100,
         "candidates": [
           {
+            "out": "Cherif",
+            "in": "Haaland",
+            "outPrice": 5,
+            "inPrice": 15.8,
+            "club": "MCI",
+            "position": 4,
+            "form": 5.2,
+            "outgoingForm": 1,
+            "upgrade": 4.2,
+            "globalOwner": 78.6,
+            "fixture": "MCI A v NEW",
+            "score": 24.33,
+            "threat": true
+          },
+          {
             "out": "Konsa",
             "in": "Hill",
             "outPrice": 4.6,
             "inPrice": 5.9,
             "club": "BOU",
             "position": 2,
-            "form": 7,
-            "outgoingForm": 1,
-            "upgrade": 6,
-            "globalOwner": 12.8,
-            "fixture": "BOU H v COV",
-            "score": 30.36,
+            "form": 5.8,
+            "outgoingForm": 0.8,
+            "upgrade": 5,
+            "globalOwner": 13.5,
+            "fixture": "BOU A v TOT",
+            "score": 23.54,
             "threat": false
-          },
-          {
-            "out": "Cherif",
-            "in": "Mateta",
-            "outPrice": 5,
-            "inPrice": 6.4,
-            "club": "CRY",
-            "position": 4,
-            "form": 6.6,
-            "outgoingForm": 1.2,
-            "upgrade": 5.4,
-            "globalOwner": 3.6,
-            "fixture": "CRY A v SUN",
-            "score": 25.49,
-            "threat": false
-          },
-          {
-            "out": "Isak",
-            "in": "Haaland",
-            "outPrice": 9.3,
-            "inPrice": 15.8,
-            "club": "MCI",
-            "position": 4,
-            "form": 6.2,
-            "outgoingForm": 2.6,
-            "upgrade": 3.6,
-            "globalOwner": 78.4,
-            "fixture": "MCI H v HUL",
-            "score": 24.6,
-            "threat": true
           },
           {
             "out": "Pickford",
@@ -4716,27 +4863,12 @@
             "inPrice": 5,
             "club": "BRE",
             "position": 1,
-            "form": 6.4,
-            "outgoingForm": 1.6,
-            "upgrade": 4.8,
-            "globalOwner": 6.6,
-            "fixture": "BRE H v NEW",
-            "score": 24.55,
-            "threat": false
-          },
-          {
-            "out": "Konsa",
-            "in": "O'Nien",
-            "outPrice": 4.6,
-            "inPrice": 3.9,
-            "club": "SUN",
-            "position": 2,
-            "form": 5.6,
-            "outgoingForm": 1,
-            "upgrade": 4.6,
-            "globalOwner": 3,
-            "fixture": "SUN H v CRY",
-            "score": 23.97,
+            "form": 5.3,
+            "outgoingForm": 1.3,
+            "upgrade": 4,
+            "globalOwner": 6.7,
+            "fixture": "BRE A v IPS",
+            "score": 21.95,
             "threat": false
           },
           {
@@ -4746,27 +4878,57 @@
             "inPrice": 4.7,
             "club": "HUL",
             "position": 1,
-            "form": 7,
-            "outgoingForm": 1.6,
-            "upgrade": 5.4,
+            "form": 5.8,
+            "outgoingForm": 1.3,
+            "upgrade": 4.5,
             "globalOwner": 14.5,
-            "fixture": "HUL A v MCI",
-            "score": 23.69,
+            "fixture": "HUL H v LIV",
+            "score": 21.79,
             "threat": false
           },
           {
-            "out": "Rice",
+            "out": "Cherif",
+            "in": "Mateta",
+            "outPrice": 5,
+            "inPrice": 6.4,
+            "club": "CRY",
+            "position": 4,
+            "form": 5.5,
+            "outgoingForm": 1,
+            "upgrade": 4.5,
+            "globalOwner": 3.9,
+            "fixture": "CRY H v ARS",
+            "score": 20.75,
+            "threat": false
+          },
+          {
+            "out": "Konsa",
+            "in": "Ajayi",
+            "outPrice": 4.6,
+            "inPrice": 4.2,
+            "club": "HUL",
+            "position": 2,
+            "form": 5,
+            "outgoingForm": 0.8,
+            "upgrade": 4.2,
+            "globalOwner": 12.1,
+            "fixture": "HUL H v LIV",
+            "score": 19.77,
+            "threat": false
+          },
+          {
+            "out": "Groß",
             "in": "Barnes",
-            "outPrice": 7.4,
+            "outPrice": 6.4,
             "inPrice": 6.5,
             "club": "NEW",
             "position": 3,
-            "form": 7.2,
-            "outgoingForm": 2.6,
-            "upgrade": 4.6,
-            "globalOwner": 23.2,
-            "fixture": "NEW A v BRE",
-            "score": 23.49,
+            "form": 6,
+            "outgoingForm": 3.7,
+            "upgrade": 2.3,
+            "globalOwner": 22.6,
+            "fixture": "NEW H v MCI",
+            "score": 17.37,
             "threat": true
           },
           {
@@ -4776,29 +4938,29 @@
             "inPrice": 6.5,
             "club": "NEW",
             "position": 3,
-            "form": 7.2,
-            "outgoingForm": 4.4,
-            "upgrade": 2.8,
-            "globalOwner": 23.2,
-            "fixture": "NEW A v BRE",
-            "score": 20.25,
+            "form": 6,
+            "outgoingForm": 3.7,
+            "upgrade": 2.3,
+            "globalOwner": 22.6,
+            "fixture": "NEW H v MCI",
+            "score": 17.37,
             "threat": true
           }
         ],
         "blockedTargets": [],
-        "captain": "Wirtz",
+        "captain": "Evanilson",
         "captainConfidence": "last_revealed",
         "reason": "มีผู้เล่น status ไม่พร้อม 1 คน"
       },
       "learning": {
         "forecastVsActual": [
           {
-            "targetEvent": 15,
+            "targetEvent": 16,
             "predictedAction": "likely_transfer",
-            "actualAction": "likely_roll",
-            "actionCorrect": false,
-            "predictedCaptain": "N.Jackson",
-            "actualCaptain": "Wirtz",
+            "actualAction": "likely_transfer",
+            "actionCorrect": true,
+            "predictedCaptain": "Wirtz",
+            "actualCaptain": "Evanilson",
             "captainCorrect": false
           }
         ],
@@ -4812,9 +4974,9 @@
       "team": "SilverBank",
       "total": 830,
       "current": {
-        "event": 15,
-        "points": 62,
-        "captain": "Isak",
+        "event": 16,
+        "points": 0,
+        "captain": "Haaland",
         "captainMultiplier": 2,
         "picks": [
           {
@@ -4833,23 +4995,8 @@
             "flag": "XI"
           },
           {
-            "name": "Hall",
-            "club": "NEW",
-            "flag": "XI"
-          },
-          {
-            "name": "McGinn",
-            "club": "AVL",
-            "flag": "XI"
-          },
-          {
-            "name": "Groß",
-            "club": "BHA",
-            "flag": "XI"
-          },
-          {
-            "name": "Barnes",
-            "club": "NEW",
+            "name": "Calafiori",
+            "club": "ARS",
             "flag": "XI"
           },
           {
@@ -4858,19 +5005,34 @@
             "flag": "XI"
           },
           {
+            "name": "Rogers",
+            "club": "CHE",
+            "flag": "XI"
+          },
+          {
+            "name": "Groß",
+            "club": "BHA",
+            "flag": "XI"
+          },
+          {
+            "name": "Lewis-Potter",
+            "club": "BRE",
+            "flag": "XI"
+          },
+          {
             "name": "Isak",
             "club": "LIV",
-            "flag": "C"
+            "flag": "XI"
           },
           {
             "name": "Evanilson",
             "club": "BOU",
-            "flag": "XI"
+            "flag": "VC"
           },
           {
             "name": "Haaland",
             "club": "MCI",
-            "flag": "VC"
+            "flag": "C"
           },
           {
             "name": "Kinsky",
@@ -4878,18 +5040,18 @@
             "flag": "B"
           },
           {
+            "name": "Barnes",
+            "club": "NEW",
+            "flag": "B"
+          },
+          {
+            "name": "Hall",
+            "club": "NEW",
+            "flag": "B"
+          },
+          {
             "name": "Van Hecke",
             "club": "TOT",
-            "flag": "B"
-          },
-          {
-            "name": "Okafor",
-            "club": "LEE",
-            "flag": "B"
-          },
-          {
-            "name": "Calafiori",
-            "club": "ARS",
             "flag": "B"
           }
         ]
@@ -5014,9 +5176,29 @@
           "transfers": 0,
           "hit": 0,
           "bench": 5
+        },
+        {
+          "event": 16,
+          "points": 0,
+          "rank": null,
+          "transfers": 2,
+          "hit": 0,
+          "bench": 0
         }
       ],
       "transfers": [
+        {
+          "event": 16,
+          "out": "Okafor",
+          "in": "Lewis-Potter",
+          "time": "2026-12-14T05:42:40.508535Z"
+        },
+        {
+          "event": 16,
+          "out": "McGinn",
+          "in": "Rogers",
+          "time": "2026-12-14T05:42:40.503492Z"
+        },
         {
           "event": 14,
           "out": "King",
@@ -5162,17 +5344,17 @@
         }
       ],
       "profile": {
-        "transferRate": 60,
-        "avgMoves": 2.33,
+        "transferRate": 63,
+        "avgMoves": 2.3,
         "hitRate": 0,
-        "captainHaalandRate": 33,
+        "captainHaalandRate": 38,
         "chipCountRecent": 0,
-        "sampleGWs": 15
+        "sampleGWs": 16
       },
       "simulated": {
         "action": "likely_transfer",
         "confidence": "medium",
-        "transferPressure": 79,
+        "transferPressure": 82,
         "candidates": [
           {
             "out": "Calafiori",
@@ -5181,102 +5363,102 @@
             "inPrice": 5.9,
             "club": "BOU",
             "position": 2,
-            "form": 7,
-            "outgoingForm": 1.6,
-            "upgrade": 5.4,
-            "globalOwner": 12.8,
-            "fixture": "BOU H v COV",
-            "score": 29.28,
+            "form": 5.8,
+            "outgoingForm": 1.3,
+            "upgrade": 4.5,
+            "globalOwner": 13.5,
+            "fixture": "BOU A v TOT",
+            "score": 21.44,
             "threat": false
           },
           {
-            "out": "McGinn",
+            "out": "Kinsky",
+            "in": "Tzolakis",
+            "outPrice": 4.5,
+            "inPrice": 4.7,
+            "club": "HUL",
+            "position": 1,
+            "form": 5.8,
+            "outgoingForm": 3.2,
+            "upgrade": 2.6,
+            "globalOwner": 14.5,
+            "fixture": "HUL H v LIV",
+            "score": 18.37,
+            "threat": false
+          },
+          {
+            "out": "Rogers",
             "in": "O.Dango",
-            "outPrice": 5.4,
+            "outPrice": 8,
             "inPrice": 6.3,
             "club": "BRE",
             "position": 3,
-            "form": 7,
-            "outgoingForm": 2.4,
-            "upgrade": 4.6,
-            "globalOwner": 2.7,
-            "fixture": "BRE H v NEW",
-            "score": 23.9,
+            "form": 5.8,
+            "outgoingForm": 3.7,
+            "upgrade": 2.1,
+            "globalOwner": 2.9,
+            "fixture": "BRE A v IPS",
+            "score": 17.99,
             "threat": false
           },
           {
             "out": "Calafiori",
-            "in": "O'Nien",
+            "in": "Ajayi",
             "outPrice": 5.6,
-            "inPrice": 3.9,
-            "club": "SUN",
+            "inPrice": 4.2,
+            "club": "HUL",
             "position": 2,
-            "form": 5.6,
-            "outgoingForm": 1.6,
-            "upgrade": 4,
-            "globalOwner": 3,
-            "fixture": "SUN H v CRY",
-            "score": 22.89,
+            "form": 5,
+            "outgoingForm": 1.3,
+            "upgrade": 3.7,
+            "globalOwner": 12.1,
+            "fixture": "HUL H v LIV",
+            "score": 17.67,
+            "threat": false
+          },
+          {
+            "out": "Isak",
+            "in": "Mateta",
+            "outPrice": 9.3,
+            "inPrice": 6.4,
+            "club": "CRY",
+            "position": 4,
+            "form": 5.5,
+            "outgoingForm": 2.2,
+            "upgrade": 3.3,
+            "globalOwner": 3.9,
+            "fixture": "CRY H v ARS",
+            "score": 17.39,
             "threat": false
           },
           {
             "out": "Calafiori",
-            "in": "Hume",
+            "in": "Thiaw",
             "outPrice": 5.6,
-            "inPrice": 4.1,
-            "club": "SUN",
+            "inPrice": 4.9,
+            "club": "NEW",
             "position": 2,
-            "form": 5.4,
-            "outgoingForm": 1.6,
-            "upgrade": 3.8,
+            "form": 5,
+            "outgoingForm": 1.3,
+            "upgrade": 3.7,
             "globalOwner": 2.2,
-            "fixture": "SUN H v CRY",
-            "score": 22.13,
+            "fixture": "NEW H v MCI",
+            "score": 17.17,
             "threat": false
           },
           {
-            "out": "Calafiori",
-            "in": "Elvedi",
-            "outPrice": 5.6,
-            "inPrice": 4.5,
-            "club": "LEE",
-            "position": 2,
-            "form": 5.4,
-            "outgoingForm": 1.6,
-            "upgrade": 3.8,
-            "globalOwner": 0.6,
-            "fixture": "LEE H v FUL",
-            "score": 22.03,
-            "threat": false
-          },
-          {
-            "out": "McGinn",
-            "in": "Lewis-Potter",
-            "outPrice": 5.4,
-            "inPrice": 5.6,
-            "club": "BRE",
-            "position": 3,
-            "form": 6.4,
-            "outgoingForm": 2.4,
-            "upgrade": 4,
-            "globalOwner": 3.8,
-            "fixture": "BRE H v NEW",
-            "score": 22.02,
-            "threat": false
-          },
-          {
-            "out": "McGinn",
-            "in": "Tavernier",
-            "outPrice": 5.4,
-            "inPrice": 6.9,
-            "club": "BOU",
-            "position": 3,
-            "form": 4.6,
-            "outgoingForm": 2.4,
-            "upgrade": 2.2,
-            "globalOwner": 37.7,
-            "fixture": "BOU H v COV",
-            "score": 19.01,
+            "out": "Isak",
+            "in": "N.Jackson",
+            "outPrice": 9.3,
+            "inPrice": 7.1,
+            "club": "AVL",
+            "position": 4,
+            "form": 4.5,
+            "outgoingForm": 2.2,
+            "upgrade": 2.3,
+            "globalOwner": 30.8,
+            "fixture": "AVL H v LEE",
+            "score": 16.63,
             "threat": true
           },
           {
@@ -5286,39 +5468,48 @@
             "inPrice": 4.9,
             "club": "BHA",
             "position": 1,
-            "form": 5,
-            "outgoingForm": 3.8,
-            "upgrade": 1.2,
-            "globalOwner": 28,
-            "fixture": "BHA H v IPS",
-            "score": 18.3,
+            "form": 4.2,
+            "outgoingForm": 3.2,
+            "upgrade": 1,
+            "globalOwner": 28.1,
+            "fixture": "BHA A v FUL",
+            "score": 15.75,
             "threat": true
           }
         ],
         "blockedTargets": [
           {
-            "in": "B.Fernandes",
-            "position": 3,
-            "price": 11.7,
-            "maxPrice": 11,
-            "out": "Wirtz",
-            "globalOwner": 20,
+            "in": "Raya",
+            "position": 1,
+            "price": 6.2,
+            "maxPrice": 5.4,
+            "out": "Kelleher",
+            "globalOwner": 42.4,
+            "reason": "ราคาเกินงบของ transfer เดียว"
+          },
+          {
+            "in": "Gabriel",
+            "position": 2,
+            "price": 8.3,
+            "maxPrice": 6.1,
+            "out": "De Cuyper",
+            "globalOwner": 30.4,
             "reason": "ราคาเกินงบของ transfer เดียว"
           }
         ],
-        "captain": "Isak",
+        "captain": "Haaland",
         "captainConfidence": "last_revealed",
-        "reason": "มีผู้เล่น status ไม่พร้อม 1 คน"
+        "reason": "อัตราใช้ FT จากอดีต 63%"
       },
       "learning": {
         "forecastVsActual": [
           {
-            "targetEvent": 15,
+            "targetEvent": 16,
             "predictedAction": "likely_transfer",
-            "actualAction": "likely_roll",
-            "actionCorrect": false,
-            "predictedCaptain": "Haaland",
-            "actualCaptain": "Isak",
+            "actualAction": "likely_transfer",
+            "actionCorrect": true,
+            "predictedCaptain": "Isak",
+            "actualCaptain": "Haaland",
             "captainCorrect": false
           }
         ],
@@ -5332,23 +5523,13 @@
       "team": "JedYubZ_WCC",
       "total": 825,
       "current": {
-        "event": 15,
-        "points": 68,
-        "captain": "Barnes",
+        "event": 16,
+        "points": 0,
+        "captain": "Groß",
         "captainMultiplier": 2,
         "picks": [
           {
-            "name": "Horníček",
-            "club": "NEW",
-            "flag": "XI"
-          },
-          {
-            "name": "Hall",
-            "club": "NEW",
-            "flag": "XI"
-          },
-          {
-            "name": "De Cuyper",
+            "name": "Verbruggen",
             "club": "BHA",
             "flag": "XI"
           },
@@ -5358,8 +5539,28 @@
             "flag": "XI"
           },
           {
+            "name": "De Cuyper",
+            "club": "BHA",
+            "flag": "XI"
+          },
+          {
+            "name": "Hill",
+            "club": "BOU",
+            "flag": "XI"
+          },
+          {
+            "name": "Ødegaard",
+            "club": "ARS",
+            "flag": "XI"
+          },
+          {
             "name": "Groß",
             "club": "BHA",
+            "flag": "C"
+          },
+          {
+            "name": "Tavernier",
+            "club": "BOU",
             "flag": "XI"
           },
           {
@@ -5368,48 +5569,38 @@
             "flag": "XI"
           },
           {
-            "name": "Barnes",
-            "club": "NEW",
-            "flag": "C"
-          },
-          {
-            "name": "Gibbs-White",
-            "club": "NFO",
-            "flag": "XI"
-          },
-          {
-            "name": "B.Fernandes",
-            "club": "MUN",
-            "flag": "XI"
-          },
-          {
-            "name": "Isak",
-            "club": "LIV",
+            "name": "Rogers",
+            "club": "CHE",
             "flag": "VC"
           },
           {
-            "name": "N.Jackson",
-            "club": "AVL",
+            "name": "Evanilson",
+            "club": "BOU",
             "flag": "XI"
           },
           {
-            "name": "Raya",
-            "club": "ARS",
+            "name": "Haaland",
+            "club": "MCI",
+            "flag": "XI"
+          },
+          {
+            "name": "Kelleher",
+            "club": "BRE",
             "flag": "B"
           },
           {
-            "name": "Calvert-Lewin",
-            "club": "LEE",
+            "name": "Barry",
+            "club": "EVE",
             "flag": "B"
           },
           {
-            "name": "Konsa",
-            "club": "ARS",
+            "name": "Tarkowski",
+            "club": "EVE",
             "flag": "B"
           },
           {
-            "name": "Van Hecke",
-            "club": "TOT",
+            "name": "Kayode",
+            "club": "BRE",
             "flag": "B"
           }
         ]
@@ -5534,9 +5725,65 @@
           "transfers": 0,
           "hit": 0,
           "bench": 4
+        },
+        {
+          "event": 16,
+          "points": 0,
+          "rank": null,
+          "transfers": 0,
+          "hit": 0,
+          "bench": 0
         }
       ],
       "transfers": [
+        {
+          "event": 16,
+          "out": "N.Jackson",
+          "in": "Barry",
+          "time": "2026-12-16T02:41:22.731014Z"
+        },
+        {
+          "event": 16,
+          "out": "Barnes",
+          "in": "Groß",
+          "time": "2026-12-16T02:41:22.730916Z"
+        },
+        {
+          "event": 16,
+          "out": "Manzambi",
+          "in": "Ødegaard",
+          "time": "2026-12-16T02:41:22.730813Z"
+        },
+        {
+          "event": 16,
+          "out": "Hall",
+          "in": "Kayode",
+          "time": "2026-12-16T02:41:22.730711Z"
+        },
+        {
+          "event": 16,
+          "out": "Van Hecke",
+          "in": "Tarkowski",
+          "time": "2026-12-16T02:41:22.730608Z"
+        },
+        {
+          "event": 16,
+          "out": "Konsa",
+          "in": "Calafiori",
+          "time": "2026-12-16T02:41:22.730503Z"
+        },
+        {
+          "event": 16,
+          "out": "Dubravka",
+          "in": "Verbruggen",
+          "time": "2026-12-16T02:41:22.730394Z"
+        },
+        {
+          "event": 16,
+          "out": "Raya",
+          "in": "Kelleher",
+          "time": "2026-12-16T02:41:22.730249Z"
+        },
         {
           "event": 15,
           "out": "Haaland",
@@ -5704,176 +5951,181 @@
           "name": "freehit",
           "time": "2026-12-12T11:25:16.829697Z",
           "event": 15
+        },
+        {
+          "name": "wildcard",
+          "time": "2026-12-16T01:52:56.380157Z",
+          "event": 16
         }
       ],
       "profile": {
-        "transferRate": 73,
-        "avgMoves": 2.36,
-        "hitRate": 40,
-        "captainHaalandRate": 33,
-        "chipCountRecent": 1,
-        "sampleGWs": 15
+        "transferRate": 75,
+        "avgMoves": 2.83,
+        "hitRate": 38,
+        "captainHaalandRate": 31,
+        "chipCountRecent": 2,
+        "sampleGWs": 16
       },
       "simulated": {
         "action": "likely_transfer",
         "confidence": "medium",
-        "transferPressure": 80,
+        "transferPressure": 97,
         "candidates": [
           {
-            "out": "Calafiori",
-            "in": "Hill",
-            "outPrice": 5.6,
-            "inPrice": 5.9,
-            "club": "BOU",
+            "out": "Tarkowski",
+            "in": "Ajayi",
+            "outPrice": 6.1,
+            "inPrice": 4.2,
+            "club": "HUL",
             "position": 2,
-            "form": 7,
-            "outgoingForm": 1.6,
-            "upgrade": 5.4,
-            "globalOwner": 12.8,
-            "fixture": "BOU H v COV",
-            "score": 28.08,
+            "form": 5,
+            "outgoingForm": -0.2,
+            "upgrade": 5.2,
+            "globalOwner": 12.1,
+            "fixture": "HUL H v LIV",
+            "score": 21.57,
             "threat": false
           },
           {
-            "out": "Konsa",
+            "out": "Tarkowski",
+            "in": "Thiaw",
+            "outPrice": 6.1,
+            "inPrice": 4.9,
+            "club": "NEW",
+            "position": 2,
+            "form": 5,
+            "outgoingForm": -0.2,
+            "upgrade": 5.2,
+            "globalOwner": 2.2,
+            "fixture": "NEW H v MCI",
+            "score": 21.07,
+            "threat": false
+          },
+          {
+            "out": "Tarkowski",
             "in": "O'Nien",
-            "outPrice": 4.6,
+            "outPrice": 6.1,
             "inPrice": 3.9,
             "club": "SUN",
             "position": 2,
-            "form": 5.6,
-            "outgoingForm": 1,
-            "upgrade": 4.6,
-            "globalOwner": 3,
-            "fixture": "SUN H v CRY",
-            "score": 23.97,
+            "form": 4.7,
+            "outgoingForm": -0.2,
+            "upgrade": 4.9,
+            "globalOwner": 3.1,
+            "fixture": "SUN A v EVE",
+            "score": 20.97,
             "threat": false
           },
           {
-            "out": "Raya",
-            "in": "Kelleher",
-            "outPrice": 6.2,
-            "inPrice": 5,
+            "out": "Tarkowski",
+            "in": "Van den Berg",
+            "outPrice": 6.1,
+            "inPrice": 4.9,
             "club": "BRE",
-            "position": 1,
-            "form": 6.4,
-            "outgoingForm": 2,
+            "position": 2,
+            "form": 4.2,
+            "outgoingForm": -0.2,
             "upgrade": 4.4,
-            "globalOwner": 6.6,
-            "fixture": "BRE H v NEW",
-            "score": 23.83,
+            "globalOwner": 0.4,
+            "fixture": "BRE A v IPS",
+            "score": 20.48,
             "threat": false
           },
           {
-            "out": "Konsa",
+            "out": "Tarkowski",
             "in": "Hume",
-            "outPrice": 4.6,
+            "outPrice": 6.1,
             "inPrice": 4.1,
             "club": "SUN",
             "position": 2,
-            "form": 5.4,
-            "outgoingForm": 1,
-            "upgrade": 4.4,
+            "form": 4.5,
+            "outgoingForm": -0.2,
+            "upgrade": 4.7,
             "globalOwner": 2.2,
-            "fixture": "SUN H v CRY",
-            "score": 23.21,
+            "fixture": "SUN A v EVE",
+            "score": 20.22,
             "threat": false
           },
           {
-            "out": "Konsa",
+            "out": "Tarkowski",
             "in": "Elvedi",
-            "outPrice": 4.6,
+            "outPrice": 6.1,
             "inPrice": 4.5,
             "club": "LEE",
             "position": 2,
-            "form": 5.4,
-            "outgoingForm": 1,
-            "upgrade": 4.4,
-            "globalOwner": 0.6,
-            "fixture": "LEE H v FUL",
-            "score": 23.11,
+            "form": 4.5,
+            "outgoingForm": -0.2,
+            "upgrade": 4.7,
+            "globalOwner": 0.7,
+            "fixture": "LEE A v AVL",
+            "score": 20.15,
             "threat": false
           },
           {
-            "out": "Raya",
-            "in": "Tzolakis",
-            "outPrice": 6.2,
-            "inPrice": 4.7,
-            "club": "HUL",
-            "position": 1,
-            "form": 7,
-            "outgoingForm": 2,
-            "upgrade": 5,
-            "globalOwner": 14.5,
-            "fixture": "HUL A v MCI",
-            "score": 22.97,
-            "threat": false
-          },
-          {
-            "out": "Raya",
-            "in": "Verbruggen",
-            "outPrice": 6.2,
-            "inPrice": 4.9,
-            "club": "BHA",
-            "position": 1,
-            "form": 5,
-            "outgoingForm": 2,
-            "upgrade": 3,
-            "globalOwner": 28,
-            "fixture": "BHA H v IPS",
-            "score": 21.54,
+            "out": "Rogers",
+            "in": "Barnes",
+            "outPrice": 8,
+            "inPrice": 6.5,
+            "club": "NEW",
+            "position": 3,
+            "form": 6,
+            "outgoingForm": 3.7,
+            "upgrade": 2.3,
+            "globalOwner": 22.6,
+            "fixture": "NEW H v MCI",
+            "score": 17.37,
             "threat": true
           },
           {
-            "out": "Isak",
-            "in": "Evanilson",
-            "outPrice": 9.3,
-            "inPrice": 6.8,
-            "club": "BOU",
-            "position": 4,
-            "form": 3.8,
-            "outgoingForm": 2.6,
-            "upgrade": 1.2,
-            "globalOwner": 33,
-            "fixture": "BOU H v COV",
-            "score": 16.11,
+            "out": "Tavernier",
+            "in": "Barnes",
+            "outPrice": 6.9,
+            "inPrice": 6.5,
+            "club": "NEW",
+            "position": 3,
+            "form": 6,
+            "outgoingForm": 3.8,
+            "upgrade": 2.2,
+            "globalOwner": 22.6,
+            "fixture": "NEW H v MCI",
+            "score": 17.19,
             "threat": true
           }
         ],
         "blockedTargets": [
           {
-            "in": "Gabriel",
-            "position": 2,
-            "price": 8.3,
-            "maxPrice": 6.2,
-            "out": "De Cuyper",
-            "globalOwner": 30.2,
+            "in": "Raya",
+            "position": 1,
+            "price": 6.2,
+            "maxPrice": 5.3,
+            "out": "Kelleher",
+            "globalOwner": 42.4,
             "reason": "ราคาเกินงบของ transfer เดียว"
           },
           {
-            "in": "Haaland",
-            "position": 4,
-            "price": 15.8,
-            "maxPrice": 9.8,
-            "out": "Isak",
-            "globalOwner": 78.4,
+            "in": "Gabriel",
+            "position": 2,
+            "price": 8.3,
+            "maxPrice": 6.4,
+            "out": "Tarkowski",
+            "globalOwner": 30.4,
             "reason": "ราคาเกินงบของ transfer เดียว"
           }
         ],
-        "captain": "Barnes",
+        "captain": "Groß",
         "captainConfidence": "last_revealed",
-        "reason": "มีผู้เล่น status ไม่พร้อม 1 คน"
+        "reason": "อัตราใช้ FT จากอดีต 75%"
       },
       "learning": {
         "forecastVsActual": [
           {
-            "targetEvent": 15,
+            "targetEvent": 16,
             "predictedAction": "likely_transfer",
             "actualAction": "likely_roll",
             "actionCorrect": false,
             "predictedCaptain": "Barnes",
-            "actualCaptain": "Barnes",
-            "captainCorrect": true
+            "actualCaptain": "Groß",
+            "captainCorrect": false
           }
         ],
         "modelVersion": "v1.2"
@@ -5884,11 +6136,11 @@
       "rank": 11,
       "name": "Jetsadakorn Maungkum",
       "team": "Sarumann",
-      "total": 820,
+      "total": 816,
       "current": {
-        "event": 15,
-        "points": 43,
-        "captain": "B.Fernandes",
+        "event": 16,
+        "points": 0,
+        "captain": "Evanilson",
         "captainMultiplier": 2,
         "picks": [
           {
@@ -5907,14 +6159,14 @@
             "flag": "XI"
           },
           {
-            "name": "Muñoz",
-            "club": "NFO",
+            "name": "Bogle",
+            "club": "LEE",
             "flag": "XI"
           },
           {
             "name": "B.Fernandes",
             "club": "MUN",
-            "flag": "C"
+            "flag": "XI"
           },
           {
             "name": "Wirtz",
@@ -5922,8 +6174,8 @@
             "flag": "XI"
           },
           {
-            "name": "Barnes",
-            "club": "NEW",
+            "name": "Groß",
+            "club": "BHA",
             "flag": "XI"
           },
           {
@@ -5932,14 +6184,14 @@
             "flag": "XI"
           },
           {
-            "name": "Evanilson",
-            "club": "BOU",
+            "name": "Ødegaard",
+            "club": "ARS",
             "flag": "XI"
           },
           {
-            "name": "Calvert-Lewin",
-            "club": "LEE",
-            "flag": "XI"
+            "name": "Evanilson",
+            "club": "BOU",
+            "flag": "C"
           },
           {
             "name": "Haaland",
@@ -5952,8 +6204,8 @@
             "flag": "B"
           },
           {
-            "name": "Maddison",
-            "club": "TOT",
+            "name": "Calvert-Lewin",
+            "club": "LEE",
             "flag": "B"
           },
           {
@@ -5962,8 +6214,8 @@
             "flag": "B"
           },
           {
-            "name": "Bogle",
-            "club": "LEE",
+            "name": "Muñoz",
+            "club": "NFO",
             "flag": "B"
           }
         ]
@@ -6088,9 +6340,29 @@
           "transfers": 1,
           "hit": 0,
           "bench": 8
+        },
+        {
+          "event": 16,
+          "points": 0,
+          "rank": null,
+          "transfers": 2,
+          "hit": 4,
+          "bench": 0
         }
       ],
       "transfers": [
+        {
+          "event": 16,
+          "out": "Barnes",
+          "in": "Groß",
+          "time": "2026-12-19T04:20:52.164107Z"
+        },
+        {
+          "event": 16,
+          "out": "Maddison",
+          "in": "Ødegaard",
+          "time": "2026-12-19T04:20:52.162068Z"
+        },
         {
           "event": 15,
           "out": "Schade",
@@ -6380,12 +6652,12 @@
         }
       ],
       "profile": {
-        "transferRate": 80,
-        "avgMoves": 3.75,
-        "hitRate": 27,
-        "captainHaalandRate": 40,
+        "transferRate": 81,
+        "avgMoves": 3.62,
+        "hitRate": 31,
+        "captainHaalandRate": 38,
         "chipCountRecent": 0,
-        "sampleGWs": 15
+        "sampleGWs": 16
       },
       "simulated": {
         "action": "likely_transfer",
@@ -6393,18 +6665,63 @@
         "transferPressure": 100,
         "candidates": [
           {
+            "out": "Groß",
+            "in": "O.Dango",
+            "outPrice": 6.4,
+            "inPrice": 6.3,
+            "club": "BRE",
+            "position": 3,
+            "form": 5.8,
+            "outgoingForm": 3.7,
+            "upgrade": 2.1,
+            "globalOwner": 2.9,
+            "fixture": "BRE A v IPS",
+            "score": 17.99,
+            "threat": false
+          },
+          {
             "out": "Calafiori",
-            "in": "Hill",
+            "in": "Ajayi",
             "outPrice": 5.6,
-            "inPrice": 5.9,
-            "club": "BOU",
+            "inPrice": 4.2,
+            "club": "HUL",
             "position": 2,
-            "form": 7,
-            "outgoingForm": 1.6,
-            "upgrade": 5.4,
-            "globalOwner": 12.8,
-            "fixture": "BOU H v COV",
-            "score": 28.08,
+            "form": 5,
+            "outgoingForm": 1.3,
+            "upgrade": 3.7,
+            "globalOwner": 12.1,
+            "fixture": "HUL H v LIV",
+            "score": 17.67,
+            "threat": false
+          },
+          {
+            "out": "Tavernier",
+            "in": "Barnes",
+            "outPrice": 6.9,
+            "inPrice": 6.5,
+            "club": "NEW",
+            "position": 3,
+            "form": 6,
+            "outgoingForm": 3.8,
+            "upgrade": 2.2,
+            "globalOwner": 22.6,
+            "fixture": "NEW H v MCI",
+            "score": 17.19,
+            "threat": true
+          },
+          {
+            "out": "Calafiori",
+            "in": "Thiaw",
+            "outPrice": 5.6,
+            "inPrice": 4.9,
+            "club": "NEW",
+            "position": 2,
+            "form": 5,
+            "outgoingForm": 1.3,
+            "upgrade": 3.7,
+            "globalOwner": 2.2,
+            "fixture": "NEW H v MCI",
+            "score": 17.17,
             "threat": false
           },
           {
@@ -6414,102 +6731,42 @@
             "inPrice": 3.9,
             "club": "SUN",
             "position": 2,
-            "form": 5.6,
-            "outgoingForm": 1.6,
-            "upgrade": 4,
-            "globalOwner": 3,
-            "fixture": "SUN H v CRY",
-            "score": 21.69,
+            "form": 4.7,
+            "outgoingForm": 1.3,
+            "upgrade": 3.4,
+            "globalOwner": 3.1,
+            "fixture": "SUN A v EVE",
+            "score": 17.07,
             "threat": false
           },
           {
-            "out": "Maddison",
-            "in": "O.Dango",
-            "outPrice": 6.2,
-            "inPrice": 6.3,
+            "out": "Calafiori",
+            "in": "Kayode",
+            "outPrice": 5.6,
+            "inPrice": 4.5,
             "club": "BRE",
-            "position": 3,
-            "form": 7,
-            "outgoingForm": 4.4,
-            "upgrade": 2.6,
-            "globalOwner": 2.7,
-            "fixture": "BRE H v NEW",
-            "score": 21.5,
-            "threat": false
-          },
-          {
-            "out": "Calafiori",
-            "in": "Hume",
-            "outPrice": 5.6,
-            "inPrice": 4.1,
-            "club": "SUN",
             "position": 2,
-            "form": 5.4,
-            "outgoingForm": 1.6,
-            "upgrade": 3.8,
-            "globalOwner": 2.2,
-            "fixture": "SUN H v CRY",
-            "score": 20.93,
+            "form": 4.2,
+            "outgoingForm": 1.3,
+            "upgrade": 2.9,
+            "globalOwner": 7.1,
+            "fixture": "BRE A v IPS",
+            "score": 16.92,
             "threat": false
           },
           {
-            "out": "Calafiori",
-            "in": "Thiaw",
-            "outPrice": 5.6,
+            "out": "Trafford",
+            "in": "Verbruggen",
+            "outPrice": 5.2,
             "inPrice": 4.9,
-            "club": "NEW",
-            "position": 2,
-            "form": 6,
-            "outgoingForm": 1.6,
-            "upgrade": 4.4,
-            "globalOwner": 2.2,
-            "fixture": "NEW A v BRE",
-            "score": 19.71,
-            "threat": false
-          },
-          {
-            "out": "Maddison",
-            "in": "Lewis-Potter",
-            "outPrice": 6.2,
-            "inPrice": 5.6,
-            "club": "BRE",
-            "position": 3,
-            "form": 6.4,
-            "outgoingForm": 4.4,
-            "upgrade": 2,
-            "globalOwner": 3.8,
-            "fixture": "BRE H v NEW",
-            "score": 19.62,
-            "threat": false
-          },
-          {
-            "out": "Maddison",
-            "in": "Groß",
-            "outPrice": 6.2,
-            "inPrice": 6.4,
             "club": "BHA",
-            "position": 3,
-            "form": 4.4,
-            "outgoingForm": 4.4,
-            "upgrade": 0,
-            "globalOwner": 49.5,
-            "fixture": "BHA H v IPS",
-            "score": 16.5,
-            "threat": true
-          },
-          {
-            "out": "Evanilson",
-            "in": "N.Jackson",
-            "outPrice": 6.8,
-            "inPrice": 7.1,
-            "club": "AVL",
-            "position": 4,
-            "form": 5.4,
+            "position": 1,
+            "form": 4.2,
             "outgoingForm": 3.8,
-            "upgrade": 1.6,
-            "globalOwner": 31.1,
-            "fixture": "AVL A v CHE",
-            "score": 15.82,
+            "upgrade": 0.4,
+            "globalOwner": 28.1,
+            "fixture": "BHA A v FUL",
+            "score": 13.47,
             "threat": true
           }
         ],
@@ -6518,34 +6775,34 @@
             "in": "Raya",
             "position": 1,
             "price": 6.2,
-            "maxPrice": 5.8,
+            "maxPrice": 5.2,
             "out": "Trafford",
-            "globalOwner": 42.5,
+            "globalOwner": 42.4,
             "reason": "ราคาเกินงบของ transfer เดียว"
           },
           {
             "in": "Gabriel",
             "position": 2,
             "price": 8.3,
-            "maxPrice": 6.3,
+            "maxPrice": 5.7,
             "out": "De Cuyper",
-            "globalOwner": 30.2,
+            "globalOwner": 30.4,
             "reason": "ราคาเกินงบของ transfer เดียว"
           }
         ],
-        "captain": "B.Fernandes",
+        "captain": "Evanilson",
         "captainConfidence": "last_revealed",
         "reason": "มีผู้เล่น status ไม่พร้อม 1 คน"
       },
       "learning": {
         "forecastVsActual": [
           {
-            "targetEvent": 15,
+            "targetEvent": 16,
             "predictedAction": "likely_transfer",
             "actualAction": "likely_transfer",
             "actionCorrect": true,
-            "predictedCaptain": "Calvert-Lewin",
-            "actualCaptain": "B.Fernandes",
+            "predictedCaptain": "B.Fernandes",
+            "actualCaptain": "Evanilson",
             "captainCorrect": false
           }
         ],
@@ -6559,9 +6816,9 @@
       "team": "On",
       "total": 813,
       "current": {
-        "event": 15,
-        "points": 71,
-        "captain": "Barnes",
+        "event": 16,
+        "points": 0,
+        "captain": "Groß",
         "captainMultiplier": 2,
         "picks": [
           {
@@ -6570,8 +6827,8 @@
             "flag": "XI"
           },
           {
-            "name": "Calafiori",
-            "club": "ARS",
+            "name": "Hill",
+            "club": "BOU",
             "flag": "XI"
           },
           {
@@ -6585,28 +6842,33 @@
             "flag": "XI"
           },
           {
+            "name": "Groß",
+            "club": "BHA",
+            "flag": "C"
+          },
+          {
             "name": "Rice",
             "club": "ARS",
             "flag": "XI"
           },
           {
-            "name": "Groß",
-            "club": "BHA",
+            "name": "Ødegaard",
+            "club": "ARS",
             "flag": "XI"
           },
           {
-            "name": "Barnes",
-            "club": "NEW",
-            "flag": "C"
-          },
-          {
-            "name": "Rogers",
-            "club": "CHE",
+            "name": "Ampadu",
+            "club": "LEE",
             "flag": "XI"
           },
           {
-            "name": "Barry",
-            "club": "EVE",
+            "name": "Tavernier",
+            "club": "BOU",
+            "flag": "XI"
+          },
+          {
+            "name": "Evanilson",
+            "club": "BOU",
             "flag": "XI"
           },
           {
@@ -6615,28 +6877,23 @@
             "flag": "VC"
           },
           {
-            "name": "N.Jackson",
-            "club": "AVL",
-            "flag": "XI"
-          },
-          {
             "name": "Trafford",
             "club": "LEE",
             "flag": "B"
           },
           {
-            "name": "Cunha",
-            "club": "MUN",
+            "name": "Barry",
+            "club": "EVE",
+            "flag": "B"
+          },
+          {
+            "name": "Calafiori",
+            "club": "ARS",
             "flag": "B"
           },
           {
             "name": "Van Hecke",
             "club": "TOT",
-            "flag": "B"
-          },
-          {
-            "name": "Mitchell",
-            "club": "CRY",
             "flag": "B"
           }
         ]
@@ -6761,9 +7018,47 @@
           "transfers": 2,
           "hit": 0,
           "bench": 11
+        },
+        {
+          "event": 16,
+          "points": 0,
+          "rank": null,
+          "transfers": 0,
+          "hit": 0,
+          "bench": 0
         }
       ],
       "transfers": [
+        {
+          "event": 16,
+          "out": "N.Jackson",
+          "in": "Evanilson",
+          "time": "2026-12-19T05:57:48.896558Z"
+        },
+        {
+          "event": 16,
+          "out": "Barnes",
+          "in": "Ødegaard",
+          "time": "2026-12-19T05:57:48.896404Z"
+        },
+        {
+          "event": 16,
+          "out": "Cunha",
+          "in": "Ampadu",
+          "time": "2026-12-19T05:57:48.896240Z"
+        },
+        {
+          "event": 16,
+          "out": "Rogers",
+          "in": "Tavernier",
+          "time": "2026-12-19T05:57:48.896054Z"
+        },
+        {
+          "event": 16,
+          "out": "Mitchell",
+          "in": "Hill",
+          "time": "2026-12-19T05:57:48.895827Z"
+        },
         {
           "event": 15,
           "out": "Evanilson",
@@ -6896,15 +7191,20 @@
           "name": "wildcard",
           "time": "2026-09-10T05:12:33.090350Z",
           "event": 4
+        },
+        {
+          "name": "freehit",
+          "time": "2026-12-19T05:56:58.222831Z",
+          "event": 16
         }
       ],
       "profile": {
-        "transferRate": 47,
-        "avgMoves": 3,
+        "transferRate": 50,
+        "avgMoves": 3.25,
         "hitRate": 0,
-        "captainHaalandRate": 47,
-        "chipCountRecent": 0,
-        "sampleGWs": 15
+        "captainHaalandRate": 44,
+        "chipCountRecent": 1,
+        "sampleGWs": 16
       },
       "simulated": {
         "action": "likely_transfer",
@@ -6912,79 +7212,19 @@
         "transferPressure": 100,
         "candidates": [
           {
-            "out": "Calafiori",
-            "in": "Hill",
-            "outPrice": 5.6,
-            "inPrice": 5.9,
-            "club": "BOU",
-            "position": 2,
-            "form": 7,
-            "outgoingForm": 1.6,
-            "upgrade": 5.4,
-            "globalOwner": 12.8,
-            "fixture": "BOU H v COV",
-            "score": 28.08,
-            "threat": false
-          },
-          {
             "out": "Rice",
             "in": "Wirtz",
             "outPrice": 7.4,
             "inPrice": 8.1,
             "club": "LIV",
             "position": 3,
-            "form": 7.2,
-            "outgoingForm": 2.6,
-            "upgrade": 4.6,
-            "globalOwner": 36.7,
-            "fixture": "LIV H v TOT",
-            "score": 26.23,
+            "form": 6,
+            "outgoingForm": 2.2,
+            "upgrade": 3.8,
+            "globalOwner": 36.8,
+            "fixture": "LIV A v HUL",
+            "score": 21.68,
             "threat": true
-          },
-          {
-            "out": "Mitchell",
-            "in": "O'Nien",
-            "outPrice": 4.2,
-            "inPrice": 3.9,
-            "club": "SUN",
-            "position": 2,
-            "form": 5.6,
-            "outgoingForm": 0.6,
-            "upgrade": 5,
-            "globalOwner": 3,
-            "fixture": "SUN H v CRY",
-            "score": 24.69,
-            "threat": false
-          },
-          {
-            "out": "Mitchell",
-            "in": "Hume",
-            "outPrice": 4.2,
-            "inPrice": 4.1,
-            "club": "SUN",
-            "position": 2,
-            "form": 5.4,
-            "outgoingForm": 0.6,
-            "upgrade": 4.8,
-            "globalOwner": 2.2,
-            "fixture": "SUN H v CRY",
-            "score": 23.93,
-            "threat": false
-          },
-          {
-            "out": "Mitchell",
-            "in": "Elvedi",
-            "outPrice": 4.2,
-            "inPrice": 4.5,
-            "club": "LEE",
-            "position": 2,
-            "form": 5.4,
-            "outgoingForm": 0.6,
-            "upgrade": 4.8,
-            "globalOwner": 0.6,
-            "fixture": "LEE H v FUL",
-            "score": 23.83,
-            "threat": false
           },
           {
             "out": "Rice",
@@ -6993,42 +7233,102 @@
             "inPrice": 6.3,
             "club": "BRE",
             "position": 3,
-            "form": 7,
-            "outgoingForm": 2.6,
-            "upgrade": 4.4,
-            "globalOwner": 2.7,
-            "fixture": "BRE H v NEW",
-            "score": 23.54,
+            "form": 5.8,
+            "outgoingForm": 2.2,
+            "upgrade": 3.6,
+            "globalOwner": 2.9,
+            "fixture": "BRE A v IPS",
+            "score": 20.69,
             "threat": false
           },
           {
             "out": "Rice",
-            "in": "Tavernier",
+            "in": "Barnes",
             "outPrice": 7.4,
-            "inPrice": 6.9,
-            "club": "BOU",
+            "inPrice": 6.5,
+            "club": "NEW",
             "position": 3,
-            "form": 4.6,
-            "outgoingForm": 2.6,
-            "upgrade": 2,
-            "globalOwner": 37.7,
-            "fixture": "BOU H v COV",
-            "score": 18.65,
+            "form": 6,
+            "outgoingForm": 2.2,
+            "upgrade": 3.8,
+            "globalOwner": 22.6,
+            "fixture": "NEW H v MCI",
+            "score": 20.07,
             "threat": true
           },
           {
-            "out": "Cunha",
-            "in": "Tavernier",
-            "outPrice": 7.8,
-            "inPrice": 6.9,
-            "club": "BOU",
+            "out": "Rice",
+            "in": "Lewis-Potter",
+            "outPrice": 7.4,
+            "inPrice": 5.6,
+            "club": "BRE",
             "position": 3,
-            "form": 4.6,
-            "outgoingForm": 3.4,
-            "upgrade": 1.2,
-            "globalOwner": 37.7,
-            "fixture": "BOU H v COV",
-            "score": 18.41,
+            "form": 5.3,
+            "outgoingForm": 2.2,
+            "upgrade": 3.1,
+            "globalOwner": 4,
+            "fixture": "BRE A v IPS",
+            "score": 18.99,
+            "threat": false
+          },
+          {
+            "out": "Calafiori",
+            "in": "Ajayi",
+            "outPrice": 5.6,
+            "inPrice": 4.2,
+            "club": "HUL",
+            "position": 2,
+            "form": 5,
+            "outgoingForm": 1.3,
+            "upgrade": 3.7,
+            "globalOwner": 12.1,
+            "fixture": "HUL H v LIV",
+            "score": 18.87,
+            "threat": false
+          },
+          {
+            "out": "Calafiori",
+            "in": "Thiaw",
+            "outPrice": 5.6,
+            "inPrice": 4.9,
+            "club": "NEW",
+            "position": 2,
+            "form": 5,
+            "outgoingForm": 1.3,
+            "upgrade": 3.7,
+            "globalOwner": 2.2,
+            "fixture": "NEW H v MCI",
+            "score": 18.37,
+            "threat": false
+          },
+          {
+            "out": "Barry",
+            "in": "N.Jackson",
+            "outPrice": 5.7,
+            "inPrice": 7.1,
+            "club": "AVL",
+            "position": 4,
+            "form": 4.5,
+            "outgoingForm": 3.2,
+            "upgrade": 1.3,
+            "globalOwner": 30.8,
+            "fixture": "AVL H v LEE",
+            "score": 16.03,
+            "threat": true
+          },
+          {
+            "out": "Rice",
+            "in": "Rogers",
+            "outPrice": 7.4,
+            "inPrice": 8,
+            "club": "CHE",
+            "position": 3,
+            "form": 3.7,
+            "outgoingForm": 2.2,
+            "upgrade": 1.5,
+            "globalOwner": 41.9,
+            "fixture": "CHE A v COV",
+            "score": 15.29,
             "threat": true
           }
         ],
@@ -7037,35 +7337,26 @@
             "in": "Gabriel",
             "position": 2,
             "price": 8.3,
-            "maxPrice": 7.2,
-            "out": "De Cuyper",
-            "globalOwner": 30.2,
-            "reason": "ราคาเกินงบของ transfer เดียว"
-          },
-          {
-            "in": "B.Fernandes",
-            "position": 3,
-            "price": 11.7,
-            "maxPrice": 9.5,
-            "out": "Rogers",
-            "globalOwner": 20,
+            "maxPrice": 7.4,
+            "out": "Hill",
+            "globalOwner": 30.4,
             "reason": "ราคาเกินงบของ transfer เดียว"
           }
         ],
-        "captain": "Barnes",
+        "captain": "Groß",
         "captainConfidence": "last_revealed",
-        "reason": "มีผู้เล่น status ไม่พร้อม 2 คน"
+        "reason": "อัตราใช้ FT จากอดีต 50%"
       },
       "learning": {
         "forecastVsActual": [
           {
-            "targetEvent": 15,
+            "targetEvent": 16,
             "predictedAction": "likely_transfer",
-            "actualAction": "likely_transfer",
-            "actionCorrect": true,
+            "actualAction": "likely_roll",
+            "actionCorrect": false,
             "predictedCaptain": "Barnes",
-            "actualCaptain": "Barnes",
-            "captainCorrect": true
+            "actualCaptain": "Groß",
+            "captainCorrect": false
           }
         ],
         "modelVersion": "v1.2"
@@ -7078,8 +7369,8 @@
       "team": "Dek Dek FC",
       "total": 806,
       "current": {
-        "event": 15,
-        "points": 66,
+        "event": 16,
+        "points": 0,
         "captain": "Haaland",
         "captainMultiplier": 2,
         "picks": [
@@ -7089,13 +7380,13 @@
             "flag": "XI"
           },
           {
-            "name": "De Cuyper",
-            "club": "BHA",
+            "name": "Van Hecke",
+            "club": "TOT",
             "flag": "XI"
           },
           {
-            "name": "Silva",
-            "club": "BOU",
+            "name": "De Cuyper",
+            "club": "BHA",
             "flag": "XI"
           },
           {
@@ -7124,11 +7415,6 @@
             "flag": "XI"
           },
           {
-            "name": "Haaland",
-            "club": "MCI",
-            "flag": "C"
-          },
-          {
             "name": "N.Jackson",
             "club": "AVL",
             "flag": "VC"
@@ -7139,13 +7425,18 @@
             "flag": "XI"
           },
           {
+            "name": "Haaland",
+            "club": "MCI",
+            "flag": "C"
+          },
+          {
             "name": "Steele",
             "club": "BHA",
             "flag": "B"
           },
           {
-            "name": "Van Hecke",
-            "club": "TOT",
+            "name": "Silva",
+            "club": "BOU",
             "flag": "B"
           },
           {
@@ -7280,6 +7571,14 @@
           "transfers": 1,
           "hit": 0,
           "bench": 11
+        },
+        {
+          "event": 16,
+          "points": 0,
+          "rank": null,
+          "transfers": 0,
+          "hit": 0,
+          "bench": 0
         }
       ],
       "transfers": [
@@ -7584,12 +7883,12 @@
         }
       ],
       "profile": {
-        "transferRate": 53,
+        "transferRate": 50,
         "avgMoves": 5.88,
-        "hitRate": 7,
-        "captainHaalandRate": 47,
+        "hitRate": 6,
+        "captainHaalandRate": 50,
         "chipCountRecent": 0,
-        "sampleGWs": 15
+        "sampleGWs": 16
       },
       "simulated": {
         "action": "likely_transfer",
@@ -7597,33 +7896,18 @@
         "transferPressure": 100,
         "candidates": [
           {
-            "out": "De Cuyper",
-            "in": "Hill",
-            "outPrice": 5.7,
-            "inPrice": 5.9,
-            "club": "BOU",
-            "position": 2,
-            "form": 7,
-            "outgoingForm": 3.2,
-            "upgrade": 3.8,
-            "globalOwner": 12.8,
-            "fixture": "BOU H v COV",
-            "score": 25.2,
-            "threat": false
-          },
-          {
             "out": "Raya",
             "in": "Kelleher",
             "outPrice": 6.2,
             "inPrice": 5,
             "club": "BRE",
             "position": 1,
-            "form": 6.4,
-            "outgoingForm": 2,
-            "upgrade": 4.4,
-            "globalOwner": 6.6,
-            "fixture": "BRE H v NEW",
-            "score": 22.63,
+            "form": 5.3,
+            "outgoingForm": 1.7,
+            "upgrade": 3.6,
+            "globalOwner": 6.7,
+            "fixture": "BRE A v IPS",
+            "score": 20.03,
             "threat": false
           },
           {
@@ -7633,12 +7917,12 @@
             "inPrice": 4.7,
             "club": "HUL",
             "position": 1,
-            "form": 7,
-            "outgoingForm": 2,
-            "upgrade": 5,
+            "form": 5.8,
+            "outgoingForm": 1.7,
+            "upgrade": 4.1,
             "globalOwner": 14.5,
-            "fixture": "HUL A v MCI",
-            "score": 21.77,
+            "fixture": "HUL H v LIV",
+            "score": 19.87,
             "threat": false
           },
           {
@@ -7648,12 +7932,42 @@
             "inPrice": 6.3,
             "club": "BRE",
             "position": 3,
-            "form": 7,
-            "outgoingForm": 4.4,
-            "upgrade": 2.6,
-            "globalOwner": 2.7,
-            "fixture": "BRE H v NEW",
-            "score": 21.5,
+            "form": 5.8,
+            "outgoingForm": 3.7,
+            "upgrade": 2.1,
+            "globalOwner": 2.9,
+            "fixture": "BRE A v IPS",
+            "score": 19.19,
+            "threat": false
+          },
+          {
+            "out": "De Cuyper",
+            "in": "Hill",
+            "outPrice": 5.7,
+            "inPrice": 5.9,
+            "club": "BOU",
+            "position": 2,
+            "form": 5.8,
+            "outgoingForm": 2.7,
+            "upgrade": 3.1,
+            "globalOwner": 13.5,
+            "fixture": "BOU A v TOT",
+            "score": 18.92,
+            "threat": false
+          },
+          {
+            "out": "Rogers",
+            "in": "Lewis-Potter",
+            "outPrice": 8,
+            "inPrice": 5.6,
+            "club": "BRE",
+            "position": 3,
+            "form": 5.3,
+            "outgoingForm": 3.7,
+            "upgrade": 1.6,
+            "globalOwner": 4,
+            "fixture": "BRE A v IPS",
+            "score": 17.49,
             "threat": false
           },
           {
@@ -7663,27 +7977,12 @@
             "inPrice": 3.9,
             "club": "SUN",
             "position": 2,
-            "form": 5.6,
-            "outgoingForm": 2.6,
-            "upgrade": 3,
-            "globalOwner": 3,
-            "fixture": "SUN H v CRY",
-            "score": 21.09,
-            "threat": false
-          },
-          {
-            "out": "Davis",
-            "in": "Hume",
-            "outPrice": 3.9,
-            "inPrice": 4.1,
-            "club": "SUN",
-            "position": 2,
-            "form": 5.4,
-            "outgoingForm": 2.6,
-            "upgrade": 2.8,
-            "globalOwner": 2.2,
-            "fixture": "SUN H v CRY",
-            "score": 20.33,
+            "form": 4.7,
+            "outgoingForm": 2.2,
+            "upgrade": 2.5,
+            "globalOwner": 3.1,
+            "fixture": "SUN A v EVE",
+            "score": 16.65,
             "threat": false
           },
           {
@@ -7693,12 +7992,27 @@
             "inPrice": 6.9,
             "club": "BOU",
             "position": 3,
-            "form": 4.6,
-            "outgoingForm": 4.4,
-            "upgrade": 0.2,
-            "globalOwner": 37.7,
-            "fixture": "BOU H v COV",
-            "score": 16.61,
+            "form": 3.8,
+            "outgoingForm": 3.7,
+            "upgrade": 0.1,
+            "globalOwner": 38.1,
+            "fixture": "BOU A v TOT",
+            "score": 12.55,
+            "threat": true
+          },
+          {
+            "out": "De Cuyper",
+            "in": "Calafiori",
+            "outPrice": 5.7,
+            "inPrice": 5.6,
+            "club": "ARS",
+            "position": 2,
+            "form": 1.3,
+            "outgoingForm": 2.7,
+            "upgrade": -1.4,
+            "globalOwner": 39.9,
+            "fixture": "ARS A v CRY",
+            "score": 5.89,
             "threat": true
           }
         ],
@@ -7709,7 +8023,7 @@
             "price": 8.3,
             "maxPrice": 5.9,
             "out": "De Cuyper",
-            "globalOwner": 30.2,
+            "globalOwner": 30.4,
             "reason": "ราคาเกินงบของ transfer เดียว"
           },
           {
@@ -7718,33 +8032,24 @@
             "price": 9.3,
             "maxPrice": 7.3,
             "out": "N.Jackson",
-            "globalOwner": 25.2,
-            "reason": "ราคาเกินงบของ transfer เดียว"
-          },
-          {
-            "in": "B.Fernandes",
-            "position": 3,
-            "price": 11.7,
-            "maxPrice": 8.3,
-            "out": "Wirtz",
-            "globalOwner": 20,
+            "globalOwner": 24.5,
             "reason": "ราคาเกินงบของ transfer เดียว"
           }
         ],
         "captain": "Haaland",
         "captainConfidence": "last_revealed",
-        "reason": "อัตราใช้ FT จากอดีต 53%"
+        "reason": "อัตราใช้ FT จากอดีต 50%"
       },
       "learning": {
         "forecastVsActual": [
           {
-            "targetEvent": 15,
+            "targetEvent": 16,
             "predictedAction": "likely_transfer",
-            "actualAction": "likely_transfer",
-            "actionCorrect": true,
-            "predictedCaptain": "Barnes",
+            "actualAction": "likely_roll",
+            "actionCorrect": false,
+            "predictedCaptain": "Haaland",
             "actualCaptain": "Haaland",
-            "captainCorrect": false
+            "captainCorrect": true
           }
         ],
         "modelVersion": "v1.2"
@@ -7757,8 +8062,8 @@
       "team": "Long_Darkz",
       "total": 791,
       "current": {
-        "event": 15,
-        "points": 68,
+        "event": 16,
+        "points": 0,
         "captain": "Haaland",
         "captainMultiplier": 2,
         "picks": [
@@ -7959,6 +8264,14 @@
           "transfers": 0,
           "hit": 0,
           "bench": 17
+        },
+        {
+          "event": 16,
+          "points": 0,
+          "rank": null,
+          "transfers": 0,
+          "hit": 0,
+          "bench": 0
         }
       ],
       "transfers": [
@@ -8049,12 +8362,12 @@
         }
       ],
       "profile": {
-        "transferRate": 20,
+        "transferRate": 19,
         "avgMoves": 4.33,
-        "hitRate": 7,
-        "captainHaalandRate": 87,
+        "hitRate": 6,
+        "captainHaalandRate": 88,
         "chipCountRecent": 0,
-        "sampleGWs": 15
+        "sampleGWs": 16
       },
       "simulated": {
         "action": "likely_transfer",
@@ -8062,33 +8375,18 @@
         "transferPressure": 100,
         "candidates": [
           {
-            "out": "Calafiori",
-            "in": "Hill",
-            "outPrice": 5.6,
-            "inPrice": 5.9,
-            "club": "BOU",
-            "position": 2,
-            "form": 7,
-            "outgoingForm": 1.6,
-            "upgrade": 5.4,
-            "globalOwner": 12.8,
-            "fixture": "BOU H v COV",
-            "score": 28.08,
-            "threat": false
-          },
-          {
             "out": "Schade",
             "in": "Wirtz",
             "outPrice": 5.8,
             "inPrice": 8.1,
             "club": "LIV",
             "position": 3,
-            "form": 7.2,
-            "outgoingForm": 2,
-            "upgrade": 5.2,
-            "globalOwner": 36.7,
-            "fixture": "LIV H v TOT",
-            "score": 27.31,
+            "form": 6,
+            "outgoingForm": 1.7,
+            "upgrade": 4.3,
+            "globalOwner": 36.8,
+            "fixture": "LIV A v HUL",
+            "score": 22.58,
             "threat": true
           },
           {
@@ -8098,12 +8396,12 @@
             "inPrice": 6.4,
             "club": "CRY",
             "position": 4,
-            "form": 6.6,
+            "form": 5.5,
             "outgoingForm": 0.2,
-            "upgrade": 6.4,
-            "globalOwner": 3.6,
-            "fixture": "CRY A v SUN",
-            "score": 27.29,
+            "upgrade": 5.3,
+            "globalOwner": 3.9,
+            "fixture": "CRY H v ARS",
+            "score": 22.19,
             "threat": false
           },
           {
@@ -8113,28 +8411,28 @@
             "inPrice": 6.3,
             "club": "BRE",
             "position": 3,
-            "form": 7,
-            "outgoingForm": 2,
-            "upgrade": 5,
-            "globalOwner": 2.7,
-            "fixture": "BRE H v NEW",
-            "score": 24.62,
+            "form": 5.8,
+            "outgoingForm": 1.7,
+            "upgrade": 4.1,
+            "globalOwner": 2.9,
+            "fixture": "BRE A v IPS",
+            "score": 21.59,
             "threat": false
           },
           {
-            "out": "Schade",
-            "in": "Barnes",
-            "outPrice": 5.8,
-            "inPrice": 6.5,
-            "club": "NEW",
-            "position": 3,
-            "form": 7.2,
-            "outgoingForm": 2,
-            "upgrade": 5.2,
-            "globalOwner": 23.2,
-            "fixture": "NEW A v BRE",
-            "score": 24.57,
-            "threat": true
+            "out": "Calafiori",
+            "in": "Hill",
+            "outPrice": 5.6,
+            "inPrice": 5.9,
+            "club": "BOU",
+            "position": 2,
+            "form": 5.8,
+            "outgoingForm": 1.3,
+            "upgrade": 4.5,
+            "globalOwner": 13.5,
+            "fixture": "BOU A v TOT",
+            "score": 21.44,
+            "threat": false
           },
           {
             "out": "Brobbey",
@@ -8143,12 +8441,27 @@
             "inPrice": 7.1,
             "club": "AVL",
             "position": 4,
-            "form": 5.4,
+            "form": 4.5,
             "outgoingForm": 0.2,
-            "upgrade": 5.2,
-            "globalOwner": 31.1,
-            "fixture": "AVL A v CHE",
-            "score": 23.5,
+            "upgrade": 4.3,
+            "globalOwner": 30.8,
+            "fixture": "AVL H v LEE",
+            "score": 21.43,
+            "threat": true
+          },
+          {
+            "out": "Schade",
+            "in": "Barnes",
+            "outPrice": 5.8,
+            "inPrice": 6.5,
+            "club": "NEW",
+            "position": 3,
+            "form": 6,
+            "outgoingForm": 1.7,
+            "upgrade": 4.3,
+            "globalOwner": 22.6,
+            "fixture": "NEW H v MCI",
+            "score": 20.97,
             "threat": true
           },
           {
@@ -8158,27 +8471,27 @@
             "inPrice": 6.8,
             "club": "BOU",
             "position": 4,
-            "form": 3.8,
+            "form": 3.2,
             "outgoingForm": 0.2,
-            "upgrade": 3.6,
-            "globalOwner": 33,
-            "fixture": "BOU H v COV",
-            "score": 21.63,
+            "upgrade": 3,
+            "globalOwner": 33.9,
+            "fixture": "BOU A v TOT",
+            "score": 16.54,
             "threat": true
           },
           {
             "out": "Schade",
-            "in": "Tavernier",
+            "in": "Rogers",
             "outPrice": 5.8,
-            "inPrice": 6.9,
-            "club": "BOU",
+            "inPrice": 8,
+            "club": "CHE",
             "position": 3,
-            "form": 4.6,
-            "outgoingForm": 2,
-            "upgrade": 2.6,
-            "globalOwner": 37.7,
-            "fixture": "BOU H v COV",
-            "score": 19.73,
+            "form": 3.7,
+            "outgoingForm": 1.7,
+            "upgrade": 2,
+            "globalOwner": 41.9,
+            "fixture": "CHE A v COV",
+            "score": 16.19,
             "threat": true
           }
         ],
@@ -8190,7 +8503,7 @@
       "learning": {
         "forecastVsActual": [
           {
-            "targetEvent": 15,
+            "targetEvent": 16,
             "predictedAction": "likely_transfer",
             "actualAction": "likely_roll",
             "actionCorrect": false,
@@ -8209,8 +8522,8 @@
       "team": "Goal888",
       "total": 728,
       "current": {
-        "event": 15,
-        "points": 28,
+        "event": 16,
+        "points": 0,
         "captain": "Isak",
         "captainMultiplier": 2,
         "picks": [
@@ -8220,23 +8533,23 @@
             "flag": "XI"
           },
           {
-            "name": "Calafiori",
-            "club": "ARS",
-            "flag": "XI"
-          },
-          {
             "name": "Gabriel",
             "club": "ARS",
             "flag": "XI"
           },
           {
-            "name": "Guéhi",
-            "club": "MCI",
+            "name": "Calafiori",
+            "club": "ARS",
             "flag": "XI"
           },
           {
-            "name": "Mbeumo",
-            "club": "MUN",
+            "name": "Virgil",
+            "club": "LIV",
+            "flag": "XI"
+          },
+          {
+            "name": "Ajer",
+            "club": "BRE",
             "flag": "XI"
           },
           {
@@ -8250,13 +8563,13 @@
             "flag": "XI"
           },
           {
-            "name": "Cunha",
-            "club": "MUN",
+            "name": "Cherki",
+            "club": "MCI",
             "flag": "XI"
           },
           {
-            "name": "Cherki",
-            "club": "MCI",
+            "name": "Cunha",
+            "club": "MUN",
             "flag": "XI"
           },
           {
@@ -8275,8 +8588,8 @@
             "flag": "B"
           },
           {
-            "name": "Virgil",
-            "club": "LIV",
+            "name": "Guéhi",
+            "club": "MCI",
             "flag": "B"
           },
           {
@@ -8285,8 +8598,8 @@
             "flag": "B"
           },
           {
-            "name": "Ajer",
-            "club": "BRE",
+            "name": "Mbeumo",
+            "club": "MUN",
             "flag": "B"
           }
         ]
@@ -8411,6 +8724,14 @@
           "transfers": 0,
           "hit": 0,
           "bench": 2
+        },
+        {
+          "event": 16,
+          "points": 0,
+          "rank": null,
+          "transfers": 0,
+          "hit": 0,
+          "bench": 0
         }
       ],
       "transfers": [
@@ -8525,12 +8846,12 @@
         }
       ],
       "profile": {
-        "transferRate": 20,
+        "transferRate": 19,
         "avgMoves": 5.67,
         "hitRate": 13,
         "captainHaalandRate": 0,
         "chipCountRecent": 1,
-        "sampleGWs": 15
+        "sampleGWs": 16
       },
       "simulated": {
         "action": "likely_transfer",
@@ -8538,48 +8859,18 @@
         "transferPressure": 100,
         "candidates": [
           {
-            "out": "Calafiori",
-            "in": "Hill",
-            "outPrice": 5.6,
-            "inPrice": 5.9,
-            "club": "BOU",
-            "position": 2,
-            "form": 7,
-            "outgoingForm": 1.6,
-            "upgrade": 5.4,
-            "globalOwner": 12.8,
-            "fixture": "BOU H v COV",
-            "score": 28.08,
-            "threat": false
-          },
-          {
-            "out": "J.Angulo",
-            "in": "Mateta",
-            "outPrice": 4.4,
-            "inPrice": 6.4,
-            "club": "CRY",
-            "position": 4,
-            "form": 6.6,
-            "outgoingForm": 0,
-            "upgrade": 6.6,
-            "globalOwner": 3.6,
-            "fixture": "CRY A v SUN",
-            "score": 27.65,
-            "threat": false
-          },
-          {
             "out": "Cherki",
             "in": "O.Dango",
             "outPrice": 7.5,
             "inPrice": 6.3,
             "club": "BRE",
             "position": 3,
-            "form": 7,
-            "outgoingForm": 0.6,
-            "upgrade": 6.4,
-            "globalOwner": 2.7,
-            "fixture": "BRE H v NEW",
-            "score": 27.14,
+            "form": 5.8,
+            "outgoingForm": 0.5,
+            "upgrade": 5.3,
+            "globalOwner": 2.9,
+            "fixture": "BRE A v IPS",
+            "score": 23.75,
             "threat": false
           },
           {
@@ -8589,13 +8880,28 @@
             "inPrice": 6.5,
             "club": "NEW",
             "position": 3,
-            "form": 7.2,
-            "outgoingForm": 0.6,
-            "upgrade": 6.6,
-            "globalOwner": 23.2,
-            "fixture": "NEW A v BRE",
-            "score": 27.09,
+            "form": 6,
+            "outgoingForm": 0.5,
+            "upgrade": 5.5,
+            "globalOwner": 22.6,
+            "fixture": "NEW H v MCI",
+            "score": 23.13,
             "threat": true
+          },
+          {
+            "out": "J.Angulo",
+            "in": "Mateta",
+            "outPrice": 4.4,
+            "inPrice": 6.4,
+            "club": "CRY",
+            "position": 4,
+            "form": 5.5,
+            "outgoingForm": 0,
+            "upgrade": 5.5,
+            "globalOwner": 3.9,
+            "fixture": "CRY H v ARS",
+            "score": 22.55,
+            "threat": false
           },
           {
             "out": "Cherki",
@@ -8604,43 +8910,43 @@
             "inPrice": 5.6,
             "club": "BRE",
             "position": 3,
-            "form": 6.4,
-            "outgoingForm": 0.6,
-            "upgrade": 5.8,
-            "globalOwner": 3.8,
-            "fixture": "BRE H v NEW",
-            "score": 25.26,
+            "form": 5.3,
+            "outgoingForm": 0.5,
+            "upgrade": 4.8,
+            "globalOwner": 4,
+            "fixture": "BRE A v IPS",
+            "score": 22.05,
             "threat": false
           },
           {
-            "out": "Cherki",
-            "in": "Rudoni",
-            "outPrice": 7.5,
-            "inPrice": 5.1,
-            "club": "COV",
-            "position": 3,
-            "form": 6.4,
-            "outgoingForm": 0.6,
-            "upgrade": 5.8,
-            "globalOwner": 4.4,
-            "fixture": "COV A v BOU",
-            "score": 24.43,
-            "threat": false
-          },
-          {
-            "out": "Cherki",
-            "in": "Tavernier",
-            "outPrice": 7.5,
-            "inPrice": 6.9,
+            "out": "Calafiori",
+            "in": "Hill",
+            "outPrice": 5.6,
+            "inPrice": 5.9,
             "club": "BOU",
-            "position": 3,
-            "form": 4.6,
-            "outgoingForm": 0.6,
-            "upgrade": 4,
-            "globalOwner": 37.7,
-            "fixture": "BOU H v COV",
-            "score": 22.25,
-            "threat": true
+            "position": 2,
+            "form": 5.8,
+            "outgoingForm": 1.3,
+            "upgrade": 4.5,
+            "globalOwner": 13.5,
+            "fixture": "BOU A v TOT",
+            "score": 21.44,
+            "threat": false
+          },
+          {
+            "out": "Raya",
+            "in": "Kelleher",
+            "outPrice": 6.2,
+            "inPrice": 5,
+            "club": "BRE",
+            "position": 1,
+            "form": 5.3,
+            "outgoingForm": 1.7,
+            "upgrade": 3.6,
+            "globalOwner": 6.7,
+            "fixture": "BRE A v IPS",
+            "score": 21.23,
+            "threat": false
           },
           {
             "out": "Cherki",
@@ -8649,12 +8955,27 @@
             "inPrice": 6.4,
             "club": "BHA",
             "position": 3,
-            "form": 4.4,
-            "outgoingForm": 0.6,
-            "upgrade": 3.8,
-            "globalOwner": 49.5,
-            "fixture": "BHA H v IPS",
-            "score": 22.14,
+            "form": 3.7,
+            "outgoingForm": 0.5,
+            "upgrade": 3.2,
+            "globalOwner": 49.9,
+            "fixture": "BHA A v FUL",
+            "score": 18.75,
+            "threat": true
+          },
+          {
+            "out": "Raya",
+            "in": "Verbruggen",
+            "outPrice": 6.2,
+            "inPrice": 4.9,
+            "club": "BHA",
+            "position": 1,
+            "form": 4.2,
+            "outgoingForm": 1.7,
+            "upgrade": 2.5,
+            "globalOwner": 28.1,
+            "fixture": "BHA A v FUL",
+            "score": 18.45,
             "threat": true
           }
         ],
@@ -8665,16 +8986,7 @@
             "price": 15.8,
             "maxPrice": 7.7,
             "out": "McBurnie",
-            "globalOwner": 78.4,
-            "reason": "ราคาเกินงบของ transfer เดียว"
-          },
-          {
-            "in": "B.Fernandes",
-            "position": 3,
-            "price": 11.7,
-            "maxPrice": 10.2,
-            "out": "Wirtz",
-            "globalOwner": 20,
+            "globalOwner": 78.6,
             "reason": "ราคาเกินงบของ transfer เดียว"
           }
         ],
@@ -8685,7 +8997,7 @@
       "learning": {
         "forecastVsActual": [
           {
-            "targetEvent": 15,
+            "targetEvent": 16,
             "predictedAction": "likely_transfer",
             "actualAction": "likely_roll",
             "actionCorrect": false,
@@ -8704,18 +9016,13 @@
       "team": "Mr.Art",
       "total": 684,
       "current": {
-        "event": 15,
-        "points": 44,
-        "captain": "Barnes",
+        "event": 16,
+        "points": 0,
+        "captain": "Haaland",
         "captainMultiplier": 2,
         "picks": [
           {
             "name": "Raya",
-            "club": "ARS",
-            "flag": "XI"
-          },
-          {
-            "name": "Calafiori",
             "club": "ARS",
             "flag": "XI"
           },
@@ -8730,19 +9037,14 @@
             "flag": "XI"
           },
           {
+            "name": "Calafiori",
+            "club": "ARS",
+            "flag": "XI"
+          },
+          {
             "name": "Vuskovic",
             "club": "BHA",
-            "flag": "XI"
-          },
-          {
-            "name": "Tavernier",
-            "club": "BOU",
-            "flag": "XI"
-          },
-          {
-            "name": "Barnes",
-            "club": "NEW",
-            "flag": "C"
+            "flag": "VC"
           },
           {
             "name": "Wirtz",
@@ -8755,13 +9057,23 @@
             "flag": "XI"
           },
           {
-            "name": "Haaland",
-            "club": "MCI",
-            "flag": "VC"
+            "name": "Tavernier",
+            "club": "BOU",
+            "flag": "XI"
           },
           {
-            "name": "Calvert-Lewin",
-            "club": "LEE",
+            "name": "Neto",
+            "club": "CHE",
+            "flag": "XI"
+          },
+          {
+            "name": "Haaland",
+            "club": "MCI",
+            "flag": "C"
+          },
+          {
+            "name": "Evanilson",
+            "club": "BOU",
             "flag": "XI"
           },
           {
@@ -8770,18 +9082,18 @@
             "flag": "B"
           },
           {
-            "name": "Elanga",
-            "club": "NEW",
-            "flag": "B"
-          },
-          {
             "name": "Bogle",
             "club": "LEE",
             "flag": "B"
           },
           {
-            "name": "Evanilson",
-            "club": "BOU",
+            "name": "Calvert-Lewin",
+            "club": "LEE",
+            "flag": "B"
+          },
+          {
+            "name": "Barnes",
+            "club": "NEW",
             "flag": "B"
           }
         ]
@@ -8906,9 +9218,23 @@
           "transfers": 3,
           "hit": 8,
           "bench": 18
+        },
+        {
+          "event": 16,
+          "points": 0,
+          "rank": null,
+          "transfers": 1,
+          "hit": 0,
+          "bench": 0
         }
       ],
       "transfers": [
+        {
+          "event": 16,
+          "out": "Elanga",
+          "in": "Neto",
+          "time": "2026-12-13T15:58:21.218796Z"
+        },
         {
           "event": 15,
           "out": "Longstaff",
@@ -9341,12 +9667,12 @@
         }
       ],
       "profile": {
-        "transferRate": 93,
-        "avgMoves": 4.86,
-        "hitRate": 67,
-        "captainHaalandRate": 40,
+        "transferRate": 94,
+        "avgMoves": 4.6,
+        "hitRate": 63,
+        "captainHaalandRate": 44,
         "chipCountRecent": 0,
-        "sampleGWs": 15
+        "sampleGWs": 16
       },
       "simulated": {
         "action": "likely_transfer",
@@ -9360,42 +9686,12 @@
             "inPrice": 5.9,
             "club": "BOU",
             "position": 2,
-            "form": 7,
-            "outgoingForm": 1.6,
-            "upgrade": 5.4,
-            "globalOwner": 12.8,
-            "fixture": "BOU H v COV",
-            "score": 28.08,
-            "threat": false
-          },
-          {
-            "out": "Elanga",
-            "in": "O.Dango",
-            "outPrice": 6,
-            "inPrice": 6.3,
-            "club": "BRE",
-            "position": 3,
-            "form": 7,
-            "outgoingForm": 2.4,
-            "upgrade": 4.6,
-            "globalOwner": 2.7,
-            "fixture": "BRE H v NEW",
-            "score": 25.1,
-            "threat": false
-          },
-          {
-            "out": "Elanga",
-            "in": "Lewis-Potter",
-            "outPrice": 6,
-            "inPrice": 5.6,
-            "club": "BRE",
-            "position": 3,
-            "form": 6.4,
-            "outgoingForm": 2.4,
-            "upgrade": 4,
-            "globalOwner": 3.8,
-            "fixture": "BRE H v NEW",
-            "score": 23.22,
+            "form": 5.8,
+            "outgoingForm": 1.3,
+            "upgrade": 4.5,
+            "globalOwner": 13.5,
+            "fixture": "BOU A v TOT",
+            "score": 21.44,
             "threat": false
           },
           {
@@ -9405,58 +9701,73 @@
             "inPrice": 5,
             "club": "BRE",
             "position": 1,
-            "form": 6.4,
-            "outgoingForm": 2,
-            "upgrade": 4.4,
-            "globalOwner": 6.6,
-            "fixture": "BRE H v NEW",
-            "score": 22.63,
-            "threat": false
-          },
-          {
-            "out": "Elanga",
-            "in": "Rudoni",
-            "outPrice": 6,
-            "inPrice": 5.1,
-            "club": "COV",
-            "position": 3,
-            "form": 6.4,
-            "outgoingForm": 2.4,
-            "upgrade": 4,
-            "globalOwner": 4.4,
-            "fixture": "COV A v BOU",
-            "score": 22.39,
-            "threat": false
-          },
-          {
-            "out": "Elanga",
-            "in": "Neto",
-            "outPrice": 6,
-            "inPrice": 6.5,
-            "club": "CHE",
-            "position": 3,
-            "form": 6,
-            "outgoingForm": 2.4,
+            "form": 5.3,
+            "outgoingForm": 1.7,
             "upgrade": 3.6,
-            "globalOwner": 4.9,
-            "fixture": "CHE H v AVL",
-            "score": 21.84,
+            "globalOwner": 6.7,
+            "fixture": "BRE A v IPS",
+            "score": 20.03,
             "threat": false
           },
           {
-            "out": "Elanga",
-            "in": "Rogers",
-            "outPrice": 6,
-            "inPrice": 8,
-            "club": "CHE",
+            "out": "Groß",
+            "in": "O.Dango",
+            "outPrice": 6.4,
+            "inPrice": 6.3,
+            "club": "BRE",
             "position": 3,
-            "form": 4.4,
-            "outgoingForm": 2.4,
-            "upgrade": 2,
-            "globalOwner": 41.6,
-            "fixture": "CHE H v AVL",
-            "score": 18.31,
-            "threat": true
+            "form": 5.8,
+            "outgoingForm": 3.7,
+            "upgrade": 2.1,
+            "globalOwner": 2.9,
+            "fixture": "BRE A v IPS",
+            "score": 17.99,
+            "threat": false
+          },
+          {
+            "out": "Calafiori",
+            "in": "Ajayi",
+            "outPrice": 5.6,
+            "inPrice": 4.2,
+            "club": "HUL",
+            "position": 2,
+            "form": 5,
+            "outgoingForm": 1.3,
+            "upgrade": 3.7,
+            "globalOwner": 12.1,
+            "fixture": "HUL H v LIV",
+            "score": 17.67,
+            "threat": false
+          },
+          {
+            "out": "Calafiori",
+            "in": "Thiaw",
+            "outPrice": 5.6,
+            "inPrice": 4.9,
+            "club": "NEW",
+            "position": 2,
+            "form": 5,
+            "outgoingForm": 1.3,
+            "upgrade": 3.7,
+            "globalOwner": 2.2,
+            "fixture": "NEW H v MCI",
+            "score": 17.17,
+            "threat": false
+          },
+          {
+            "out": "Calafiori",
+            "in": "O'Nien",
+            "outPrice": 5.6,
+            "inPrice": 3.9,
+            "club": "SUN",
+            "position": 2,
+            "form": 4.7,
+            "outgoingForm": 1.3,
+            "upgrade": 3.4,
+            "globalOwner": 3.1,
+            "fixture": "SUN A v EVE",
+            "score": 17.07,
+            "threat": false
           },
           {
             "out": "Evanilson",
@@ -9465,39 +9776,54 @@
             "inPrice": 7.1,
             "club": "AVL",
             "position": 4,
-            "form": 5.4,
-            "outgoingForm": 3.8,
-            "upgrade": 1.6,
-            "globalOwner": 31.1,
-            "fixture": "AVL A v CHE",
-            "score": 17.02,
+            "form": 4.5,
+            "outgoingForm": 3.2,
+            "upgrade": 1.3,
+            "globalOwner": 30.8,
+            "fixture": "AVL H v LEE",
+            "score": 14.83,
+            "threat": true
+          },
+          {
+            "out": "Groß",
+            "in": "Rogers",
+            "outPrice": 6.4,
+            "inPrice": 8,
+            "club": "CHE",
+            "position": 3,
+            "form": 3.7,
+            "outgoingForm": 3.7,
+            "upgrade": 0,
+            "globalOwner": 41.9,
+            "fixture": "CHE A v COV",
+            "score": 12.59,
             "threat": true
           }
         ],
         "blockedTargets": [
           {
-            "in": "B.Fernandes",
-            "position": 3,
-            "price": 11.7,
-            "maxPrice": 10.4,
-            "out": "Wirtz",
-            "globalOwner": 20,
+            "in": "Isak",
+            "position": 4,
+            "price": 9.3,
+            "maxPrice": 8.6,
+            "out": "Evanilson",
+            "globalOwner": 24.5,
             "reason": "ราคาเกินงบของ transfer เดียว"
           }
         ],
-        "captain": "Barnes",
+        "captain": "Haaland",
         "captainConfidence": "last_revealed",
-        "reason": "มีผู้เล่น status ไม่พร้อม 2 คน"
+        "reason": "มีผู้เล่น status ไม่พร้อม 1 คน"
       },
       "learning": {
         "forecastVsActual": [
           {
-            "targetEvent": 15,
+            "targetEvent": 16,
             "predictedAction": "likely_transfer",
             "actualAction": "likely_transfer",
             "actionCorrect": true,
-            "predictedCaptain": "Calvert-Lewin",
-            "actualCaptain": "Barnes",
+            "predictedCaptain": "Barnes",
+            "actualCaptain": "Haaland",
             "captainCorrect": false
           }
         ],
@@ -9511,8 +9837,8 @@
       "team": "Talens10",
       "total": 574,
       "current": {
-        "event": 15,
-        "points": 61,
+        "event": 16,
+        "points": 0,
         "captain": "Haaland",
         "captainMultiplier": 2,
         "picks": [
@@ -9522,18 +9848,13 @@
             "flag": "XI"
           },
           {
-            "name": "De Cuyper",
-            "club": "BHA",
+            "name": "Branthwaite",
+            "club": "EVE",
             "flag": "XI"
           },
           {
-            "name": "Coyle",
-            "club": "HUL",
-            "flag": "XI"
-          },
-          {
-            "name": "Gabriel",
-            "club": "ARS",
+            "name": "Hume",
+            "club": "SUN",
             "flag": "XI"
           },
           {
@@ -9547,8 +9868,8 @@
             "flag": "XI"
           },
           {
-            "name": "Szoboszlai",
-            "club": "LIV",
+            "name": "Mbeumo",
+            "club": "MUN",
             "flag": "XI"
           },
           {
@@ -9557,8 +9878,13 @@
             "flag": "XI"
           },
           {
-            "name": "Mbeumo",
-            "club": "MUN",
+            "name": "Doku",
+            "club": "MCI",
+            "flag": "XI"
+          },
+          {
+            "name": "Evanilson",
+            "club": "BOU",
             "flag": "VC"
           },
           {
@@ -9577,18 +9903,18 @@
             "flag": "B"
           },
           {
-            "name": "Doku",
-            "club": "MCI",
+            "name": "Szoboszlai",
+            "club": "LIV",
             "flag": "B"
           },
           {
-            "name": "Evanilson",
-            "club": "BOU",
+            "name": "De Cuyper",
+            "club": "BHA",
             "flag": "B"
           },
           {
-            "name": "Branthwaite",
-            "club": "EVE",
+            "name": "Gabriel",
+            "club": "ARS",
             "flag": "B"
           }
         ]
@@ -9713,9 +10039,23 @@
           "transfers": 1,
           "hit": 0,
           "bench": 12
+        },
+        {
+          "event": 16,
+          "points": 0,
+          "rank": null,
+          "transfers": 1,
+          "hit": 0,
+          "bench": 0
         }
       ],
       "transfers": [
+        {
+          "event": 16,
+          "out": "Coyle",
+          "in": "Hume",
+          "time": "2026-12-15T10:32:15.359888Z"
+        },
         {
           "event": 15,
           "out": "Bassey",
@@ -10061,12 +10401,12 @@
       ],
       "chips": [],
       "profile": {
-        "transferRate": 93,
-        "avgMoves": 4.07,
-        "hitRate": 47,
-        "captainHaalandRate": 53,
+        "transferRate": 94,
+        "avgMoves": 3.87,
+        "hitRate": 44,
+        "captainHaalandRate": 56,
         "chipCountRecent": 0,
-        "sampleGWs": 15
+        "sampleGWs": 16
       },
       "simulated": {
         "action": "likely_transfer",
@@ -10074,78 +10414,78 @@
         "transferPressure": 100,
         "candidates": [
           {
-            "out": "Gabriel",
-            "in": "Hill",
-            "outPrice": 8.3,
-            "inPrice": 5.9,
-            "club": "BOU",
-            "position": 2,
-            "form": 7,
-            "outgoingForm": 3.2,
-            "upgrade": 3.8,
-            "globalOwner": 12.8,
-            "fixture": "BOU H v COV",
-            "score": 25.2,
-            "threat": false
-          },
-          {
             "out": "Raya",
             "in": "Kelleher",
             "outPrice": 6.2,
             "inPrice": 5,
             "club": "BRE",
             "position": 1,
-            "form": 6.4,
-            "outgoingForm": 2,
-            "upgrade": 4.4,
-            "globalOwner": 6.6,
-            "fixture": "BRE H v NEW",
-            "score": 23.83,
+            "form": 5.3,
+            "outgoingForm": 1.7,
+            "upgrade": 3.6,
+            "globalOwner": 6.7,
+            "fixture": "BRE A v IPS",
+            "score": 21.23,
             "threat": false
           },
           {
-            "out": "Doku",
+            "out": "Mbeumo",
             "in": "O.Dango",
-            "outPrice": 7.4,
+            "outPrice": 7.6,
             "inPrice": 6.3,
             "club": "BRE",
             "position": 3,
-            "form": 7,
-            "outgoingForm": 3.2,
-            "upgrade": 3.8,
-            "globalOwner": 2.7,
-            "fixture": "BRE H v NEW",
-            "score": 23.66,
+            "form": 5.8,
+            "outgoingForm": 2.3,
+            "upgrade": 3.5,
+            "globalOwner": 2.9,
+            "fixture": "BRE A v IPS",
+            "score": 20.51,
             "threat": false
           },
           {
-            "out": "Doku",
+            "out": "Gabriel",
+            "in": "Hill",
+            "outPrice": 8.3,
+            "inPrice": 5.9,
+            "club": "BOU",
+            "position": 2,
+            "form": 5.8,
+            "outgoingForm": 2.7,
+            "upgrade": 3.1,
+            "globalOwner": 13.5,
+            "fixture": "BOU A v TOT",
+            "score": 20.12,
+            "threat": false
+          },
+          {
+            "out": "Mbeumo",
             "in": "Barnes",
-            "outPrice": 7.4,
+            "outPrice": 7.6,
             "inPrice": 6.5,
             "club": "NEW",
             "position": 3,
-            "form": 7.2,
-            "outgoingForm": 3.2,
-            "upgrade": 4,
-            "globalOwner": 23.2,
-            "fixture": "NEW A v BRE",
-            "score": 23.61,
+            "form": 6,
+            "outgoingForm": 2.3,
+            "upgrade": 3.7,
+            "globalOwner": 22.6,
+            "fixture": "NEW H v MCI",
+            "score": 19.89,
             "threat": true
           },
           {
-            "out": "Doku",
+            "out": "Mbeumo",
             "in": "Lewis-Potter",
-            "outPrice": 7.4,
+            "outPrice": 7.6,
             "inPrice": 5.6,
             "club": "BRE",
             "position": 3,
-            "form": 6.4,
-            "outgoingForm": 3.2,
-            "upgrade": 3.2,
-            "globalOwner": 3.8,
-            "fixture": "BRE H v NEW",
-            "score": 21.78,
+            "form": 5.3,
+            "outgoingForm": 2.3,
+            "upgrade": 3,
+            "globalOwner": 4,
+            "fixture": "BRE A v IPS",
+            "score": 18.81,
             "threat": false
           },
           {
@@ -10155,12 +10495,42 @@
             "inPrice": 4.9,
             "club": "BHA",
             "position": 1,
-            "form": 5,
-            "outgoingForm": 2,
-            "upgrade": 3,
-            "globalOwner": 28,
-            "fixture": "BHA H v IPS",
-            "score": 21.54,
+            "form": 4.2,
+            "outgoingForm": 1.7,
+            "upgrade": 2.5,
+            "globalOwner": 28.1,
+            "fixture": "BHA A v FUL",
+            "score": 18.45,
+            "threat": true
+          },
+          {
+            "out": "De Cuyper",
+            "in": "Van Hecke",
+            "outPrice": 5.7,
+            "inPrice": 5.2,
+            "club": "TOT",
+            "position": 2,
+            "form": 2.5,
+            "outgoingForm": 2.7,
+            "upgrade": -0.2,
+            "globalOwner": 20.2,
+            "fixture": "TOT H v BOU",
+            "score": 9.4,
+            "threat": true
+          },
+          {
+            "out": "Gabriel",
+            "in": "Van Hecke",
+            "outPrice": 8.3,
+            "inPrice": 5.2,
+            "club": "TOT",
+            "position": 2,
+            "form": 2.5,
+            "outgoingForm": 2.7,
+            "upgrade": -0.2,
+            "globalOwner": 20.2,
+            "fixture": "TOT H v BOU",
+            "score": 9.4,
             "threat": true
           }
         ],
@@ -10169,56 +10539,47 @@
             "in": "N.Jackson",
             "position": 4,
             "price": 7.1,
-            "maxPrice": 6.9,
+            "maxPrice": 6.8,
             "out": "Evanilson",
-            "globalOwner": 31.1,
+            "globalOwner": 30.8,
             "reason": "ราคาเกินงบของ transfer เดียว"
           },
           {
             "in": "Rogers",
             "position": 3,
             "price": 8,
-            "maxPrice": 7.7,
+            "maxPrice": 7.6,
             "out": "Mbeumo",
-            "globalOwner": 41.6,
+            "globalOwner": 41.9,
             "reason": "ราคาเกินงบของ transfer เดียว"
           },
           {
             "in": "Wirtz",
             "position": 3,
             "price": 8.1,
-            "maxPrice": 7.7,
+            "maxPrice": 7.6,
             "out": "Mbeumo",
-            "globalOwner": 36.7,
+            "globalOwner": 36.8,
             "reason": "ราคาเกินงบของ transfer เดียว"
           },
           {
             "in": "Isak",
             "position": 4,
             "price": 9.3,
-            "maxPrice": 6.9,
+            "maxPrice": 6.8,
             "out": "Evanilson",
-            "globalOwner": 25.2,
-            "reason": "ราคาเกินงบของ transfer เดียว"
-          },
-          {
-            "in": "B.Fernandes",
-            "position": 3,
-            "price": 11.7,
-            "maxPrice": 7.7,
-            "out": "Mbeumo",
-            "globalOwner": 20,
+            "globalOwner": 24.5,
             "reason": "ราคาเกินงบของ transfer เดียว"
           }
         ],
         "captain": "Haaland",
         "captainConfidence": "last_revealed",
-        "reason": "อัตราใช้ FT จากอดีต 93%"
+        "reason": "อัตราใช้ FT จากอดีต 94%"
       },
       "learning": {
         "forecastVsActual": [
           {
-            "targetEvent": 15,
+            "targetEvent": 16,
             "predictedAction": "likely_transfer",
             "actualAction": "likely_transfer",
             "actionCorrect": true,
@@ -10237,10 +10598,10 @@
       "team": "Sweetzer's Team",
       "total": 427,
       "current": {
-        "event": 15,
-        "points": 62,
+        "event": 16,
+        "points": 0,
         "captain": "João Pedro",
-        "captainMultiplier": 0,
+        "captainMultiplier": 2,
         "picks": [
           {
             "name": "Verbruggen",
@@ -10268,11 +10629,6 @@
             "flag": "XI"
           },
           {
-            "name": "Shaw",
-            "club": "MUN",
-            "flag": "XI"
-          },
-          {
             "name": "Palmer",
             "club": "CHE",
             "flag": "XI"
@@ -10288,9 +10644,14 @@
             "flag": "XI"
           },
           {
-            "name": "Groß",
-            "club": "BHA",
+            "name": "Cunha",
+            "club": "MUN",
             "flag": "XI"
+          },
+          {
+            "name": "João Pedro",
+            "club": "CHE",
+            "flag": "C"
           },
           {
             "name": "Thiago",
@@ -10303,14 +10664,14 @@
             "flag": "B"
           },
           {
-            "name": "Cunha",
+            "name": "Shaw",
             "club": "MUN",
             "flag": "B"
           },
           {
-            "name": "João Pedro",
-            "club": "CHE",
-            "flag": "C"
+            "name": "Groß",
+            "club": "BHA",
+            "flag": "B"
           },
           {
             "name": "Isak",
@@ -10391,6 +10752,14 @@
           "transfers": 0,
           "hit": 0,
           "bench": 3
+        },
+        {
+          "event": 16,
+          "points": 0,
+          "rank": null,
+          "transfers": 0,
+          "hit": 0,
+          "bench": 0
         }
       ],
       "transfers": [],
@@ -10401,13 +10770,28 @@
         "hitRate": 0,
         "captainHaalandRate": 0,
         "chipCountRecent": 0,
-        "sampleGWs": 9
+        "sampleGWs": 10
       },
       "simulated": {
         "action": "likely_roll",
         "confidence": "low",
-        "transferPressure": 28,
+        "transferPressure": 46,
         "candidates": [
+          {
+            "out": "Mbeumo",
+            "in": "Wirtz",
+            "outPrice": 7.6,
+            "inPrice": 8.1,
+            "club": "LIV",
+            "position": 3,
+            "form": 6,
+            "outgoingForm": 2.3,
+            "upgrade": 3.7,
+            "globalOwner": 36.8,
+            "fixture": "LIV A v HUL",
+            "score": 21.5,
+            "threat": true
+          },
           {
             "out": "Calafiori",
             "in": "Hill",
@@ -10415,72 +10799,27 @@
             "inPrice": 5.9,
             "club": "BOU",
             "position": 2,
-            "form": 7,
-            "outgoingForm": 1.6,
-            "upgrade": 5.4,
-            "globalOwner": 12.8,
-            "fixture": "BOU H v COV",
-            "score": 28.08,
+            "form": 5.8,
+            "outgoingForm": 1.3,
+            "upgrade": 4.5,
+            "globalOwner": 13.5,
+            "fixture": "BOU A v TOT",
+            "score": 21.44,
             "threat": false
           },
           {
-            "out": "Cunha",
-            "in": "Wirtz",
-            "outPrice": 7.8,
-            "inPrice": 8.1,
-            "club": "LIV",
-            "position": 3,
-            "form": 7.2,
-            "outgoingForm": 3.4,
-            "upgrade": 3.8,
-            "globalOwner": 36.7,
-            "fixture": "LIV H v TOT",
-            "score": 25.99,
-            "threat": true
-          },
-          {
-            "out": "Cunha",
+            "out": "Mbeumo",
             "in": "O.Dango",
-            "outPrice": 7.8,
+            "outPrice": 7.6,
             "inPrice": 6.3,
             "club": "BRE",
             "position": 3,
-            "form": 7,
-            "outgoingForm": 3.4,
-            "upgrade": 3.6,
-            "globalOwner": 2.7,
-            "fixture": "BRE H v NEW",
-            "score": 23.3,
-            "threat": false
-          },
-          {
-            "out": "Cunha",
-            "in": "Barnes",
-            "outPrice": 7.8,
-            "inPrice": 6.5,
-            "club": "NEW",
-            "position": 3,
-            "form": 7.2,
-            "outgoingForm": 3.4,
-            "upgrade": 3.8,
-            "globalOwner": 23.2,
-            "fixture": "NEW A v BRE",
-            "score": 23.25,
-            "threat": true
-          },
-          {
-            "out": "Isak",
-            "in": "Mateta",
-            "outPrice": 9.3,
-            "inPrice": 6.4,
-            "club": "CRY",
-            "position": 4,
-            "form": 6.6,
-            "outgoingForm": 2.6,
-            "upgrade": 4,
-            "globalOwner": 3.6,
-            "fixture": "CRY A v SUN",
-            "score": 22.97,
+            "form": 5.8,
+            "outgoingForm": 2.3,
+            "upgrade": 3.5,
+            "globalOwner": 2.9,
+            "fixture": "BRE A v IPS",
+            "score": 20.51,
             "threat": false
           },
           {
@@ -10490,13 +10829,43 @@
             "inPrice": 5,
             "club": "BRE",
             "position": 1,
-            "form": 6.4,
-            "outgoingForm": 2.6,
-            "upgrade": 3.8,
-            "globalOwner": 6.6,
-            "fixture": "BRE H v NEW",
-            "score": 22.75,
+            "form": 5.3,
+            "outgoingForm": 2.2,
+            "upgrade": 3.1,
+            "globalOwner": 6.7,
+            "fixture": "BRE A v IPS",
+            "score": 20.33,
             "threat": false
+          },
+          {
+            "out": "Donnarumma",
+            "in": "Tzolakis",
+            "outPrice": 5.4,
+            "inPrice": 4.7,
+            "club": "HUL",
+            "position": 1,
+            "form": 5.8,
+            "outgoingForm": 2.2,
+            "upgrade": 3.6,
+            "globalOwner": 14.5,
+            "fixture": "HUL H v LIV",
+            "score": 20.17,
+            "threat": false
+          },
+          {
+            "out": "Mbeumo",
+            "in": "Barnes",
+            "outPrice": 7.6,
+            "inPrice": 6.5,
+            "club": "NEW",
+            "position": 3,
+            "form": 6,
+            "outgoingForm": 2.3,
+            "upgrade": 3.7,
+            "globalOwner": 22.6,
+            "fixture": "NEW H v MCI",
+            "score": 19.89,
+            "threat": true
           },
           {
             "out": "Isak",
@@ -10505,12 +10874,12 @@
             "inPrice": 7.1,
             "club": "AVL",
             "position": 4,
-            "form": 5.4,
-            "outgoingForm": 2.6,
-            "upgrade": 2.8,
-            "globalOwner": 31.1,
-            "fixture": "AVL A v CHE",
-            "score": 19.18,
+            "form": 4.5,
+            "outgoingForm": 2.2,
+            "upgrade": 2.3,
+            "globalOwner": 30.8,
+            "fixture": "AVL H v LEE",
+            "score": 17.83,
             "threat": true
           },
           {
@@ -10520,12 +10889,12 @@
             "inPrice": 7.1,
             "club": "AVL",
             "position": 4,
-            "form": 5.4,
-            "outgoingForm": 2.2,
-            "upgrade": 3.2,
-            "globalOwner": 31.1,
-            "fixture": "AVL A v CHE",
-            "score": 18.7,
+            "form": 4.5,
+            "outgoingForm": 1.8,
+            "upgrade": 2.7,
+            "globalOwner": 30.8,
+            "fixture": "AVL H v LEE",
+            "score": 17.35,
             "threat": true
           }
         ],
@@ -10536,7 +10905,7 @@
             "price": 8.3,
             "maxPrice": 6.8,
             "out": "De Cuyper",
-            "globalOwner": 30.2,
+            "globalOwner": 30.4,
             "reason": "ราคาเกินงบของ transfer เดียว"
           },
           {
@@ -10545,16 +10914,7 @@
             "price": 15.8,
             "maxPrice": 10.4,
             "out": "Isak",
-            "globalOwner": 78.4,
-            "reason": "ราคาเกินงบของ transfer เดียว"
-          },
-          {
-            "in": "B.Fernandes",
-            "position": 3,
-            "price": 11.7,
-            "maxPrice": 10.6,
-            "out": "Palmer",
-            "globalOwner": 20,
+            "globalOwner": 78.6,
             "reason": "ราคาเกินงบของ transfer เดียว"
           }
         ],
@@ -10565,7 +10925,7 @@
       "learning": {
         "forecastVsActual": [
           {
-            "targetEvent": 15,
+            "targetEvent": 16,
             "predictedAction": "likely_roll",
             "actualAction": "likely_roll",
             "actionCorrect": true,
