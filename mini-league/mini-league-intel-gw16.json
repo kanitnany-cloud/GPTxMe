@@ -19,9 +19,9 @@
     "name": "Gameweek 16",
     "deadline_time": "2026-12-19T11:00:00Z",
     "release_time": null,
-    "average_entry_score": 65,
-    "finished": false,
-    "data_checked": false,
+    "average_entry_score": 68,
+    "finished": true,
+    "data_checked": true,
     "highest_scoring_entry": 8236386,
     "deadline_time_epoch": 1797678000,
     "deadline_time_game_offset": 0,
@@ -34,7 +34,7 @@
     "can_enter": false,
     "can_manage": false,
     "released": true,
-    "ranked_count": 11391250,
+    "ranked_count": 11391204,
     "overrides": {
       "rules": {},
       "scoring": {},
@@ -70,7 +70,7 @@
     "most_captained": 411,
     "most_vice_captained": 1
   },
-  "generatedAt": "22/12/2569 14:24:07",
+  "generatedAt": "22/12/2569 22:13:37",
   "teams": [
     {
       "entry": 8479135,
@@ -299,8 +299,8 @@
           "event": 16,
           "points": 83,
           "total_points": 1034,
-          "rank": 2399507,
-          "overall_rank": 201541,
+          "rank": 2692696,
+          "overall_rank": 211015,
           "bank": 1.1,
           "team_value": 104.3,
           "event_transfers": 2,
@@ -842,8 +842,8 @@
           "event": 16,
           "points": 103,
           "total_points": 1029,
-          "rank": 285728,
-          "overall_rank": 235609,
+          "rank": 331622,
+          "overall_rank": 246675,
           "bank": 0.2,
           "team_value": 103.4,
           "event_transfers": 0,
@@ -1366,8 +1366,8 @@
           "event": 16,
           "points": 83,
           "total_points": 986,
-          "rank": 2356738,
-          "overall_rank": 833168,
+          "rank": 2648556,
+          "overall_rank": 865014,
           "bank": 0.1,
           "team_value": 104.8,
           "event_transfers": 1,
@@ -2046,8 +2046,8 @@
           "event": 16,
           "points": 120,
           "total_points": 982,
-          "rank": 17785,
-          "overall_rank": 911776,
+          "rank": 19907,
+          "overall_rank": 945953,
           "bank": 0.3,
           "team_value": 103.5,
           "event_transfers": 0,
@@ -2642,8 +2642,8 @@
           "event": 16,
           "points": 75,
           "total_points": 938,
-          "rank": 3765031,
-          "overall_rank": 2100918,
+          "rank": 4171161,
+          "overall_rank": 2158341,
           "bank": 2.1,
           "team_value": 102.5,
           "event_transfers": 0,
@@ -3184,8 +3184,8 @@
           "event": 16,
           "points": 69,
           "total_points": 936,
-          "rank": 5040269,
-          "overall_rank": 2183891,
+          "rank": 5519425,
+          "overall_rank": 2241928,
           "bank": 0.5,
           "team_value": 103.7,
           "event_transfers": 0,
@@ -3951,8 +3951,8 @@
           "event": 16,
           "points": 80,
           "total_points": 914,
-          "rank": 2797486,
-          "overall_rank": 2940446,
+          "rank": 3126563,
+          "overall_rank": 3006544,
           "bank": 1.4,
           "team_value": 103,
           "event_transfers": 0,
@@ -4271,12 +4271,546 @@
       ]
     },
     {
+      "entry": 192330,
+      "entry_name": "SilverBank",
+      "player_name": "Mr PHAKPHUM",
+      "rank": 8,
+      "event_total": 72,
+      "total": 902,
+      "team_value": 103,
+      "bank": 0.4,
+      "captain": "Haaland",
+      "captain_multiplier": 2,
+      "chips": [
+        {
+          "name": "3xc",
+          "time": "2026-08-31T05:09:10.727538Z",
+          "event": 3
+        },
+        {
+          "name": "wildcard",
+          "time": "2026-10-08T03:01:18.148204Z",
+          "event": 6
+        },
+        {
+          "name": "bboost",
+          "time": "2026-10-11T17:23:53.355991Z",
+          "event": 7
+        }
+      ],
+      "transfer_audit": {
+        "count": 2,
+        "cost": 0,
+        "moves": [
+          {
+            "out": "Okafor",
+            "in": "Lewis-Potter"
+          },
+          {
+            "out": "McGinn",
+            "in": "Rogers"
+          }
+        ]
+      },
+      "weekly_history": [
+        {
+          "event": 1,
+          "points": 44,
+          "total_points": 44,
+          "rank": 6124842,
+          "overall_rank": 6124832,
+          "bank": 1,
+          "team_value": 100,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 6
+        },
+        {
+          "event": 2,
+          "points": 80,
+          "total_points": 124,
+          "rank": 5042969,
+          "overall_rank": 5512019,
+          "bank": 2.5,
+          "team_value": 100.2,
+          "event_transfers": 1,
+          "event_transfers_cost": 0,
+          "points_on_bench": 21
+        },
+        {
+          "event": 3,
+          "points": 57,
+          "total_points": 181,
+          "rank": 3224540,
+          "overall_rank": 4757559,
+          "bank": 2.3,
+          "team_value": 100.3,
+          "event_transfers": 1,
+          "event_transfers_cost": 0,
+          "points_on_bench": 19
+        },
+        {
+          "event": 4,
+          "points": 87,
+          "total_points": 268,
+          "rank": 1251387,
+          "overall_rank": 2985052,
+          "bank": 1.2,
+          "team_value": 100.6,
+          "event_transfers": 1,
+          "event_transfers_cost": 0,
+          "points_on_bench": 3
+        },
+        {
+          "event": 5,
+          "points": 66,
+          "total_points": 334,
+          "rank": 767476,
+          "overall_rank": 1618362,
+          "bank": 1.2,
+          "team_value": 101,
+          "event_transfers": 1,
+          "event_transfers_cost": 0,
+          "points_on_bench": 0
+        },
+        {
+          "event": 6,
+          "points": 61,
+          "total_points": 395,
+          "rank": 4551923,
+          "overall_rank": 1879710,
+          "bank": 1.6,
+          "team_value": 100.8,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 22
+        },
+        {
+          "event": 7,
+          "points": 73,
+          "total_points": 468,
+          "rank": 1676084,
+          "overall_rank": 1526254,
+          "bank": 0,
+          "team_value": 101.7,
+          "event_transfers": 1,
+          "event_transfers_cost": 0,
+          "points_on_bench": 0
+        },
+        {
+          "event": 8,
+          "points": 28,
+          "total_points": 496,
+          "rank": 10406726,
+          "overall_rank": 2505175,
+          "bank": 0,
+          "team_value": 102.2,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 18
+        },
+        {
+          "event": 9,
+          "points": 50,
+          "total_points": 546,
+          "rank": 4646248,
+          "overall_rank": 2574913,
+          "bank": 1,
+          "team_value": 101.9,
+          "event_transfers": 2,
+          "event_transfers_cost": 0,
+          "points_on_bench": 24
+        },
+        {
+          "event": 10,
+          "points": 63,
+          "total_points": 609,
+          "rank": 2869923,
+          "overall_rank": 2386231,
+          "bank": 1,
+          "team_value": 102.1,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 13
+        },
+        {
+          "event": 11,
+          "points": 40,
+          "total_points": 649,
+          "rank": 2996298,
+          "overall_rank": 2208811,
+          "bank": 1,
+          "team_value": 102.4,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 5
+        },
+        {
+          "event": 12,
+          "points": 48,
+          "total_points": 697,
+          "rank": 5292613,
+          "overall_rank": 2295514,
+          "bank": 3.7,
+          "team_value": 102.9,
+          "event_transfers": 3,
+          "event_transfers_cost": 0,
+          "points_on_bench": 23
+        },
+        {
+          "event": 13,
+          "points": 34,
+          "total_points": 731,
+          "rank": 9278979,
+          "overall_rank": 2859666,
+          "bank": 3.7,
+          "team_value": 103,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 5
+        },
+        {
+          "event": 14,
+          "points": 37,
+          "total_points": 768,
+          "rank": 9420725,
+          "overall_rank": 3354860,
+          "bank": 2.9,
+          "team_value": 102.9,
+          "event_transfers": 2,
+          "event_transfers_cost": 0,
+          "points_on_bench": 11
+        },
+        {
+          "event": 15,
+          "points": 62,
+          "total_points": 830,
+          "rank": 3843063,
+          "overall_rank": 3284885,
+          "bank": 2.9,
+          "team_value": 103,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 5
+        },
+        {
+          "event": 16,
+          "points": 72,
+          "total_points": 902,
+          "rank": 5026567,
+          "overall_rank": 3453081,
+          "bank": 0.4,
+          "team_value": 103,
+          "event_transfers": 2,
+          "event_transfers_cost": 0,
+          "points_on_bench": 23
+        }
+      ],
+      "chip_history": [
+        {
+          "name": "3xc",
+          "event": 3,
+          "time": "2026-08-31T05:09:10.727538Z"
+        },
+        {
+          "name": "wildcard",
+          "event": 6,
+          "time": "2026-10-08T03:01:18.148204Z"
+        },
+        {
+          "name": "bboost",
+          "event": 7,
+          "time": "2026-10-11T17:23:53.355991Z"
+        }
+      ],
+      "transfer_history": [
+        {
+          "event": 16,
+          "time": "2026-12-14T05:42:40.508535Z",
+          "out": "Okafor",
+          "in": "Lewis-Potter"
+        },
+        {
+          "event": 16,
+          "time": "2026-12-14T05:42:40.503492Z",
+          "out": "McGinn",
+          "in": "Rogers"
+        },
+        {
+          "event": 14,
+          "time": "2026-12-04T05:24:09.998536Z",
+          "out": "King",
+          "in": "Barnes"
+        },
+        {
+          "event": 14,
+          "time": "2026-12-04T05:24:09.994400Z",
+          "out": "Rogers",
+          "in": "Wirtz"
+        },
+        {
+          "event": 12,
+          "time": "2026-11-21T16:32:24.912848Z",
+          "out": "Tarkowski",
+          "in": "Bogle"
+        },
+        {
+          "event": 12,
+          "time": "2026-11-21T16:32:24.912643Z",
+          "out": "Kostoulas",
+          "in": "Evanilson"
+        },
+        {
+          "event": 12,
+          "time": "2026-11-21T16:32:24.908463Z",
+          "out": "Gibbs-White",
+          "in": "Okafor"
+        },
+        {
+          "event": 9,
+          "time": "2026-10-28T02:48:01.296441Z",
+          "out": "João Pedro",
+          "in": "Isak"
+        },
+        {
+          "event": 9,
+          "time": "2026-10-26T01:41:04.632981Z",
+          "out": "Cherki",
+          "in": "McGinn"
+        },
+        {
+          "event": 7,
+          "time": "2026-10-13T13:09:40.510895Z",
+          "out": "Schade",
+          "in": "Cherki"
+        },
+        {
+          "event": 6,
+          "time": "2026-10-10T01:57:56.539540Z",
+          "out": "Barry",
+          "in": "Kostoulas"
+        },
+        {
+          "event": 6,
+          "time": "2026-10-10T01:54:25.727889Z",
+          "out": "N.Williams",
+          "in": "Van Hecke"
+        },
+        {
+          "event": 6,
+          "time": "2026-10-08T13:01:09.002789Z",
+          "out": "Szoboszlai",
+          "in": "Schade"
+        },
+        {
+          "event": 6,
+          "time": "2026-10-08T11:30:16.174399Z",
+          "out": "Brobbey",
+          "in": "Barry"
+        },
+        {
+          "event": 6,
+          "time": "2026-10-08T03:03:14.743238Z",
+          "out": "Elanga",
+          "in": "King"
+        },
+        {
+          "event": 6,
+          "time": "2026-10-08T03:03:14.743131Z",
+          "out": "van Ewijk",
+          "in": "Hall"
+        },
+        {
+          "event": 6,
+          "time": "2026-10-08T03:03:14.743019Z",
+          "out": "Roefs",
+          "in": "Kelleher"
+        },
+        {
+          "event": 6,
+          "time": "2026-10-08T03:03:14.742904Z",
+          "out": "Palmer",
+          "in": "Rogers"
+        },
+        {
+          "event": 6,
+          "time": "2026-10-08T03:03:14.742748Z",
+          "out": "Van Hecke",
+          "in": "Tarkowski"
+        },
+        {
+          "event": 5,
+          "time": "2026-09-13T15:12:17.859950Z",
+          "out": "Cunha",
+          "in": "Gibbs-White"
+        },
+        {
+          "event": 4,
+          "time": "2026-09-05T16:45:46.153481Z",
+          "out": "Semenyo",
+          "in": "Palmer"
+        },
+        {
+          "event": 3,
+          "time": "2026-09-01T06:41:53.018788Z",
+          "out": "Shaw",
+          "in": "De Cuyper"
+        },
+        {
+          "event": 2,
+          "time": "2026-08-25T15:21:10.424027Z",
+          "out": "Wirtz",
+          "in": "Elanga"
+        }
+      ],
+      "overlap15": 4,
+      "overlapXI": 3,
+      "transferLikelihood": "สูง",
+      "picks": [
+        {
+          "element": 82,
+          "web_name": "Kelleher",
+          "club": "BRE",
+          "multiplier": 1,
+          "flag": "XI",
+          "event_points": -4,
+          "points": -4
+        },
+        {
+          "element": 115,
+          "web_name": "De Cuyper",
+          "club": "BHA",
+          "multiplier": 1,
+          "flag": "XI",
+          "event_points": 14,
+          "points": 14
+        },
+        {
+          "element": 330,
+          "web_name": "Bogle",
+          "club": "LEE",
+          "multiplier": 1,
+          "flag": "XI",
+          "event_points": 7,
+          "points": 7
+        },
+        {
+          "element": 449,
+          "web_name": "Hall",
+          "club": "NEW",
+          "multiplier": 1,
+          "flag": "XI",
+          "event_points": 7,
+          "points": 7
+        },
+        {
+          "element": 40,
+          "web_name": "Rogers",
+          "club": "CHE",
+          "multiplier": 1,
+          "flag": "XI",
+          "event_points": 2,
+          "points": 2
+        },
+        {
+          "element": 86,
+          "web_name": "Lewis-Potter",
+          "club": "BRE",
+          "multiplier": 1,
+          "flag": "XI",
+          "event_points": 2,
+          "points": 2
+        },
+        {
+          "element": 124,
+          "web_name": "Groß",
+          "club": "BHA",
+          "multiplier": 1,
+          "flag": "XI",
+          "event_points": 8,
+          "points": 8
+        },
+        {
+          "element": 366,
+          "web_name": "Wirtz",
+          "club": "LIV",
+          "multiplier": 1,
+          "flag": "XI",
+          "event_points": 6,
+          "points": 6
+        },
+        {
+          "element": 379,
+          "web_name": "Isak",
+          "club": "LIV",
+          "multiplier": 1,
+          "flag": "XI",
+          "event_points": 2,
+          "points": 2
+        },
+        {
+          "element": 79,
+          "web_name": "Evanilson",
+          "club": "BOU",
+          "multiplier": 1,
+          "flag": "VC",
+          "event_points": 2,
+          "points": 2
+        },
+        {
+          "element": 411,
+          "web_name": "Haaland",
+          "club": "MCI",
+          "multiplier": 2,
+          "flag": "C",
+          "event_points": 13,
+          "points": 26
+        },
+        {
+          "element": 496,
+          "web_name": "Kinsky",
+          "club": "TOT",
+          "multiplier": 0,
+          "flag": "B",
+          "event_points": 2,
+          "points": 0
+        },
+        {
+          "element": 453,
+          "web_name": "Barnes",
+          "club": "NEW",
+          "multiplier": 0,
+          "flag": "B",
+          "event_points": 18,
+          "points": 0
+        },
+        {
+          "element": 8,
+          "web_name": "Calafiori",
+          "club": "ARS",
+          "multiplier": 0,
+          "flag": "B",
+          "event_points": 0,
+          "points": 0
+        },
+        {
+          "element": 112,
+          "web_name": "Van Hecke",
+          "club": "TOT",
+          "multiplier": 0,
+          "flag": "B",
+          "event_points": 3,
+          "points": 0
+        }
+      ]
+    },
+    {
       "entry": 7915661,
       "entry_name": "JedYubZ_WCC",
       "player_name": "Chetsada Muangsri",
-      "rank": 8,
-      "event_total": 71,
-      "total": 896,
+      "rank": 9,
+      "event_total": 74,
+      "total": 899,
       "team_value": 102.4,
       "bank": 0.3,
       "captain": "Groß",
@@ -4519,15 +5053,15 @@
         },
         {
           "event": 16,
-          "points": 71,
-          "total_points": 896,
-          "rank": 4603513,
-          "overall_rank": 3621229,
+          "points": 74,
+          "total_points": 899,
+          "rank": 4390077,
+          "overall_rank": 3578749,
           "bank": 0.3,
           "team_value": 102.4,
           "event_transfers": 0,
           "event_transfers_cost": 0,
-          "points_on_bench": 1
+          "points_on_bench": -2
         }
       ],
       "chip_history": [
@@ -4767,22 +5301,13 @@
           "points": 8
         },
         {
-          "element": 8,
-          "web_name": "Calafiori",
-          "club": "ARS",
+          "element": 229,
+          "web_name": "Tarkowski",
+          "club": "EVE",
           "multiplier": 1,
           "flag": "XI",
-          "event_points": 0,
-          "points": 0
-        },
-        {
-          "element": 115,
-          "web_name": "De Cuyper",
-          "club": "BHA",
-          "multiplier": 1,
-          "flag": "XI",
-          "event_points": 14,
-          "points": 14
+          "event_points": 3,
+          "points": 3
         },
         {
           "element": 60,
@@ -4794,13 +5319,31 @@
           "points": 5
         },
         {
-          "element": 15,
-          "web_name": "Ødegaard",
-          "club": "ARS",
+          "element": 115,
+          "web_name": "De Cuyper",
+          "club": "BHA",
           "multiplier": 1,
           "flag": "XI",
+          "event_points": 14,
+          "points": 14
+        },
+        {
+          "element": 40,
+          "web_name": "Rogers",
+          "club": "CHE",
+          "multiplier": 1,
+          "flag": "VC",
           "event_points": 2,
           "points": 2
+        },
+        {
+          "element": 366,
+          "web_name": "Wirtz",
+          "club": "LIV",
+          "multiplier": 1,
+          "flag": "XI",
+          "event_points": 6,
+          "points": 6
         },
         {
           "element": 124,
@@ -4821,27 +5364,9 @@
           "points": 3
         },
         {
-          "element": 366,
-          "web_name": "Wirtz",
-          "club": "LIV",
-          "multiplier": 1,
-          "flag": "XI",
-          "event_points": 6,
-          "points": 6
-        },
-        {
-          "element": 40,
-          "web_name": "Rogers",
-          "club": "CHE",
-          "multiplier": 1,
-          "flag": "VC",
-          "event_points": 2,
-          "points": 2
-        },
-        {
-          "element": 79,
-          "web_name": "Evanilson",
-          "club": "BOU",
+          "element": 15,
+          "web_name": "Ødegaard",
+          "club": "ARS",
           "multiplier": 1,
           "flag": "XI",
           "event_points": 2,
@@ -4855,6 +5380,15 @@
           "flag": "XI",
           "event_points": 13,
           "points": 13
+        },
+        {
+          "element": 79,
+          "web_name": "Evanilson",
+          "club": "BOU",
+          "multiplier": 1,
+          "flag": "XI",
+          "event_points": 2,
+          "points": 2
         },
         {
           "element": 82,
@@ -4875,12 +5409,12 @@
           "points": 0
         },
         {
-          "element": 229,
-          "web_name": "Tarkowski",
-          "club": "EVE",
+          "element": 8,
+          "web_name": "Calafiori",
+          "club": "ARS",
           "multiplier": 0,
           "flag": "B",
-          "event_points": 3,
+          "event_points": 0,
           "points": 0
         },
         {
@@ -4895,10 +5429,688 @@
       ]
     },
     {
+      "entry": 3800481,
+      "entry_name": "Sarumann",
+      "player_name": "Jetsadakorn Maungkum",
+      "rank": 10,
+      "event_total": 81,
+      "total": 897,
+      "team_value": 104.4,
+      "bank": 0,
+      "captain": "Evanilson",
+      "captain_multiplier": 2,
+      "chips": [
+        {
+          "name": "3xc",
+          "time": "2026-09-12T03:26:00.483290Z",
+          "event": 4
+        },
+        {
+          "name": "wildcard",
+          "time": "2026-09-13T00:53:17.429751Z",
+          "event": 5
+        },
+        {
+          "name": "bboost",
+          "time": "2026-10-21T06:19:20.873364Z",
+          "event": 8
+        }
+      ],
+      "transfer_audit": {
+        "count": 2,
+        "cost": 4,
+        "moves": [
+          {
+            "out": "Barnes",
+            "in": "Groß"
+          },
+          {
+            "out": "Maddison",
+            "in": "Ødegaard"
+          }
+        ]
+      },
+      "weekly_history": [
+        {
+          "event": 1,
+          "points": 52,
+          "total_points": 52,
+          "rank": 3770915,
+          "overall_rank": 3770910,
+          "bank": 0.5,
+          "team_value": 100,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 1
+        },
+        {
+          "event": 2,
+          "points": 90,
+          "total_points": 142,
+          "rank": 3143870,
+          "overall_rank": 3019222,
+          "bank": 1.5,
+          "team_value": 100.3,
+          "event_transfers": 1,
+          "event_transfers_cost": 0,
+          "points_on_bench": 16
+        },
+        {
+          "event": 3,
+          "points": 51,
+          "total_points": 193,
+          "rank": 5471861,
+          "overall_rank": 3198740,
+          "bank": 0.3,
+          "team_value": 100.5,
+          "event_transfers": 1,
+          "event_transfers_cost": 0,
+          "points_on_bench": 11
+        },
+        {
+          "event": 4,
+          "points": 61,
+          "total_points": 254,
+          "rank": 7592060,
+          "overall_rank": 4327799,
+          "bank": 0.3,
+          "team_value": 100.5,
+          "event_transfers": 1,
+          "event_transfers_cost": 0,
+          "points_on_bench": 2
+        },
+        {
+          "event": 5,
+          "points": 42,
+          "total_points": 296,
+          "rank": 7325912,
+          "overall_rank": 4844249,
+          "bank": 0.2,
+          "team_value": 100.6,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 14
+        },
+        {
+          "event": 6,
+          "points": 59,
+          "total_points": 355,
+          "rank": 5341466,
+          "overall_rank": 4781672,
+          "bank": 2.2,
+          "team_value": 101.1,
+          "event_transfers": 1,
+          "event_transfers_cost": 0,
+          "points_on_bench": 4
+        },
+        {
+          "event": 7,
+          "points": 77,
+          "total_points": 428,
+          "rank": 999152,
+          "overall_rank": 3907242,
+          "bank": 1.4,
+          "team_value": 101.9,
+          "event_transfers": 2,
+          "event_transfers_cost": 4,
+          "points_on_bench": 3
+        },
+        {
+          "event": 8,
+          "points": 59,
+          "total_points": 479,
+          "rank": 1489455,
+          "overall_rank": 3597923,
+          "bank": 0.4,
+          "team_value": 102.5,
+          "event_transfers": 3,
+          "event_transfers_cost": 8,
+          "points_on_bench": 0
+        },
+        {
+          "event": 9,
+          "points": 54,
+          "total_points": 533,
+          "rank": 3273742,
+          "overall_rank": 3312642,
+          "bank": 1.2,
+          "team_value": 103,
+          "event_transfers": 1,
+          "event_transfers_cost": 0,
+          "points_on_bench": 8
+        },
+        {
+          "event": 10,
+          "points": 60,
+          "total_points": 589,
+          "rank": 4071750,
+          "overall_rank": 3407170,
+          "bank": 0.4,
+          "team_value": 103.2,
+          "event_transfers": 2,
+          "event_transfers_cost": 4,
+          "points_on_bench": 13
+        },
+        {
+          "event": 11,
+          "points": 40,
+          "total_points": 629,
+          "rank": 2996298,
+          "overall_rank": 3191199,
+          "bank": 0.4,
+          "team_value": 103.7,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 5
+        },
+        {
+          "event": 12,
+          "points": 58,
+          "total_points": 687,
+          "rank": 1760225,
+          "overall_rank": 2760145,
+          "bank": 3.7,
+          "team_value": 104,
+          "event_transfers": 2,
+          "event_transfers_cost": 0,
+          "points_on_bench": 19
+        },
+        {
+          "event": 13,
+          "points": 40,
+          "total_points": 727,
+          "rank": 7094267,
+          "overall_rank": 3060409,
+          "bank": 3.7,
+          "team_value": 104.4,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 2
+        },
+        {
+          "event": 14,
+          "points": 54,
+          "total_points": 777,
+          "rank": 3466808,
+          "overall_rank": 2960471,
+          "bank": 6.3,
+          "team_value": 104,
+          "event_transfers": 3,
+          "event_transfers_cost": 4,
+          "points_on_bench": 9
+        },
+        {
+          "event": 15,
+          "points": 43,
+          "total_points": 820,
+          "rank": 8897606,
+          "overall_rank": 3740176,
+          "bank": 0.6,
+          "team_value": 104.4,
+          "event_transfers": 1,
+          "event_transfers_cost": 0,
+          "points_on_bench": 8
+        },
+        {
+          "event": 16,
+          "points": 81,
+          "total_points": 897,
+          "rank": 3080718,
+          "overall_rank": 3654846,
+          "bank": 0,
+          "team_value": 104.4,
+          "event_transfers": 2,
+          "event_transfers_cost": 4,
+          "points_on_bench": 15
+        }
+      ],
+      "chip_history": [
+        {
+          "name": "3xc",
+          "event": 4,
+          "time": "2026-09-12T03:26:00.483290Z"
+        },
+        {
+          "name": "wildcard",
+          "event": 5,
+          "time": "2026-09-13T00:53:17.429751Z"
+        },
+        {
+          "name": "bboost",
+          "event": 8,
+          "time": "2026-10-21T06:19:20.873364Z"
+        }
+      ],
+      "transfer_history": [
+        {
+          "event": 16,
+          "time": "2026-12-19T04:20:52.164107Z",
+          "out": "Barnes",
+          "in": "Groß"
+        },
+        {
+          "event": 16,
+          "time": "2026-12-19T04:20:52.162068Z",
+          "out": "Maddison",
+          "in": "Ødegaard"
+        },
+        {
+          "event": 15,
+          "time": "2026-12-07T06:43:33.009163Z",
+          "out": "Schade",
+          "in": "B.Fernandes"
+        },
+        {
+          "event": 14,
+          "time": "2026-12-03T05:12:51.810528Z",
+          "out": "Rogers",
+          "in": "Maddison"
+        },
+        {
+          "event": 14,
+          "time": "2026-12-03T02:29:12.363133Z",
+          "out": "Groß",
+          "in": "Barnes"
+        },
+        {
+          "event": 14,
+          "time": "2026-12-03T02:29:12.359602Z",
+          "out": "N.Jackson",
+          "in": "Calvert-Lewin"
+        },
+        {
+          "event": 12,
+          "time": "2026-11-24T00:13:58.635666Z",
+          "out": "Palmer",
+          "in": "Wirtz"
+        },
+        {
+          "event": 12,
+          "time": "2026-11-24T00:13:58.632099Z",
+          "out": "Raya",
+          "in": "Trafford"
+        },
+        {
+          "event": 10,
+          "time": "2026-11-01T02:56:24.724157Z",
+          "out": "Kostoulas",
+          "in": "Evanilson"
+        },
+        {
+          "event": 10,
+          "time": "2026-11-01T02:56:24.720304Z",
+          "out": "N.Williams",
+          "in": "Van Hecke"
+        },
+        {
+          "event": 9,
+          "time": "2026-10-31T10:03:32.550295Z",
+          "out": "João Pedro",
+          "in": "N.Jackson"
+        },
+        {
+          "event": 8,
+          "time": "2026-10-23T14:49:33.700904Z",
+          "out": "Calvert-Lewin",
+          "in": "Kostoulas"
+        },
+        {
+          "event": 8,
+          "time": "2026-10-18T15:00:35.976883Z",
+          "out": "Gibbs-White",
+          "in": "Palmer"
+        },
+        {
+          "event": 8,
+          "time": "2026-10-18T15:00:35.970727Z",
+          "out": "Gvardiol",
+          "in": "Muñoz"
+        },
+        {
+          "event": 7,
+          "time": "2026-10-16T00:21:14.355896Z",
+          "out": "Wirtz",
+          "in": "Groß"
+        },
+        {
+          "event": 7,
+          "time": "2026-10-10T18:38:39.148738Z",
+          "out": "Kostoulas",
+          "in": "João Pedro"
+        },
+        {
+          "event": 6,
+          "time": "2026-10-09T03:57:19.883348Z",
+          "out": "Havertz",
+          "in": "Kostoulas"
+        },
+        {
+          "event": 5,
+          "time": "2026-09-18T10:18:20.264842Z",
+          "out": "Isak",
+          "in": "Havertz"
+        },
+        {
+          "event": 5,
+          "time": "2026-09-18T10:18:20.264574Z",
+          "out": "Groß",
+          "in": "Wirtz"
+        },
+        {
+          "event": 5,
+          "time": "2026-09-18T10:16:45.445510Z",
+          "out": "Wirtz",
+          "in": "Groß"
+        },
+        {
+          "event": 5,
+          "time": "2026-09-18T10:16:45.445001Z",
+          "out": "João Pedro",
+          "in": "Isak"
+        },
+        {
+          "event": 5,
+          "time": "2026-09-18T02:35:24.156567Z",
+          "out": "Saka",
+          "in": "Wirtz"
+        },
+        {
+          "event": 5,
+          "time": "2026-09-18T02:35:24.156252Z",
+          "out": "Kostoulas",
+          "in": "João Pedro"
+        },
+        {
+          "event": 5,
+          "time": "2026-09-18T02:32:38.854537Z",
+          "out": "Szoboszlai",
+          "in": "Saka"
+        },
+        {
+          "event": 5,
+          "time": "2026-09-18T02:32:38.854258Z",
+          "out": "João Pedro",
+          "in": "Kostoulas"
+        },
+        {
+          "event": 5,
+          "time": "2026-09-17T15:54:41.431744Z",
+          "out": "Ødegaard",
+          "in": "Szoboszlai"
+        },
+        {
+          "event": 5,
+          "time": "2026-09-17T15:54:41.431462Z",
+          "out": "Mbeumo",
+          "in": "Gibbs-White"
+        },
+        {
+          "event": 5,
+          "time": "2026-09-15T00:38:39.815172Z",
+          "out": "Gibbs-White",
+          "in": "Ødegaard"
+        },
+        {
+          "event": 5,
+          "time": "2026-09-15T00:38:39.814943Z",
+          "out": "Davis",
+          "in": "Bogle"
+        },
+        {
+          "event": 5,
+          "time": "2026-09-15T00:27:50.711723Z",
+          "out": "Belloumi",
+          "in": "Gibbs-White"
+        },
+        {
+          "event": 5,
+          "time": "2026-09-15T00:27:50.711439Z",
+          "out": "Isak",
+          "in": "Calvert-Lewin"
+        },
+        {
+          "event": 5,
+          "time": "2026-09-14T03:57:00.280895Z",
+          "out": "Robertson",
+          "in": "Gvardiol"
+        },
+        {
+          "event": 5,
+          "time": "2026-09-14T03:57:00.280443Z",
+          "out": "Calvert-Lewin",
+          "in": "Isak"
+        },
+        {
+          "event": 5,
+          "time": "2026-09-14T03:57:00.279939Z",
+          "out": "B.Fernandes",
+          "in": "Mbeumo"
+        },
+        {
+          "event": 5,
+          "time": "2026-09-13T01:03:49.106905Z",
+          "out": "Barry",
+          "in": "Calvert-Lewin"
+        },
+        {
+          "event": 5,
+          "time": "2026-09-13T01:03:49.106696Z",
+          "out": "Kayode",
+          "in": "Davis"
+        },
+        {
+          "event": 5,
+          "time": "2026-09-13T00:53:26.861123Z",
+          "out": "Calvert-Lewin",
+          "in": "Barry"
+        },
+        {
+          "event": 5,
+          "time": "2026-09-13T00:53:26.860907Z",
+          "out": "Mitchell",
+          "in": "De Cuyper"
+        },
+        {
+          "event": 5,
+          "time": "2026-09-13T00:53:26.860677Z",
+          "out": "Mbeumo",
+          "in": "Rogers"
+        },
+        {
+          "event": 5,
+          "time": "2026-09-13T00:53:26.860440Z",
+          "out": "Shaw",
+          "in": "Robertson"
+        },
+        {
+          "event": 5,
+          "time": "2026-09-13T00:53:26.860079Z",
+          "out": "Cherki",
+          "in": "Schade"
+        },
+        {
+          "event": 5,
+          "time": "2026-09-13T00:53:26.859559Z",
+          "out": "Semenyo",
+          "in": "Belloumi"
+        },
+        {
+          "event": 5,
+          "time": "2026-09-13T00:53:26.859219Z",
+          "out": "Isak",
+          "in": "Haaland"
+        },
+        {
+          "event": 5,
+          "time": "2026-09-12T16:10:44.031537Z",
+          "out": "Szoboszlai",
+          "in": "Tavernier"
+        },
+        {
+          "event": 4,
+          "time": "2026-09-11T05:37:49.887827Z",
+          "out": "Cash",
+          "in": "Mitchell"
+        },
+        {
+          "event": 3,
+          "time": "2026-09-01T00:13:41.618335Z",
+          "out": "Tzolis",
+          "in": "Cherki"
+        },
+        {
+          "event": 2,
+          "time": "2026-08-24T12:56:31.523993Z",
+          "out": "Muñoz",
+          "in": "Kayode"
+        }
+      ],
+      "overlap15": 5,
+      "overlapXI": 4,
+      "transferLikelihood": "สูง",
+      "picks": [
+        {
+          "element": 385,
+          "web_name": "Trafford",
+          "club": "LEE",
+          "multiplier": 1,
+          "flag": "XI",
+          "event_points": 6,
+          "points": 6
+        },
+        {
+          "element": 330,
+          "web_name": "Bogle",
+          "club": "LEE",
+          "multiplier": 1,
+          "flag": "XI",
+          "event_points": 7,
+          "points": 7
+        },
+        {
+          "element": 115,
+          "web_name": "De Cuyper",
+          "club": "BHA",
+          "multiplier": 1,
+          "flag": "XI",
+          "event_points": 14,
+          "points": 14
+        },
+        {
+          "element": 112,
+          "web_name": "Van Hecke",
+          "club": "TOT",
+          "multiplier": 1,
+          "flag": "XI",
+          "event_points": 3,
+          "points": 3
+        },
+        {
+          "element": 366,
+          "web_name": "Wirtz",
+          "club": "LIV",
+          "multiplier": 1,
+          "flag": "XI",
+          "event_points": 6,
+          "points": 6
+        },
+        {
+          "element": 15,
+          "web_name": "Ødegaard",
+          "club": "ARS",
+          "multiplier": 1,
+          "flag": "XI",
+          "event_points": 2,
+          "points": 2
+        },
+        {
+          "element": 124,
+          "web_name": "Groß",
+          "club": "BHA",
+          "multiplier": 1,
+          "flag": "XI",
+          "event_points": 8,
+          "points": 8
+        },
+        {
+          "element": 68,
+          "web_name": "Tavernier",
+          "club": "BOU",
+          "multiplier": 1,
+          "flag": "XI",
+          "event_points": 3,
+          "points": 3
+        },
+        {
+          "element": 426,
+          "web_name": "B.Fernandes",
+          "club": "MUN",
+          "multiplier": 1,
+          "flag": "XI",
+          "event_points": 15,
+          "points": 15
+        },
+        {
+          "element": 79,
+          "web_name": "Evanilson",
+          "club": "BOU",
+          "multiplier": 2,
+          "flag": "C",
+          "event_points": 2,
+          "points": 4
+        },
+        {
+          "element": 411,
+          "web_name": "Haaland",
+          "club": "MCI",
+          "multiplier": 1,
+          "flag": "VC",
+          "event_points": 13,
+          "points": 13
+        },
+        {
+          "element": 497,
+          "web_name": "Dubravka",
+          "club": "TOT",
+          "multiplier": 0,
+          "flag": "B",
+          "event_points": 0,
+          "points": 0
+        },
+        {
+          "element": 346,
+          "web_name": "Calvert-Lewin",
+          "club": "LEE",
+          "multiplier": 0,
+          "flag": "B",
+          "event_points": 11,
+          "points": 0
+        },
+        {
+          "element": 8,
+          "web_name": "Calafiori",
+          "club": "ARS",
+          "multiplier": 0,
+          "flag": "B",
+          "event_points": 0,
+          "points": 0
+        },
+        {
+          "element": 201,
+          "web_name": "Muñoz",
+          "club": "NFO",
+          "multiplier": 0,
+          "flag": "B",
+          "event_points": 4,
+          "points": 0
+        }
+      ]
+    },
+    {
       "entry": 5229629,
       "entry_name": "Dek Dek FC",
       "player_name": "NTY D",
-      "rank": 9,
+      "rank": 11,
       "event_total": 89,
       "total": 895,
       "team_value": 102.3,
@@ -5112,8 +6324,8 @@
           "event": 16,
           "points": 89,
           "total_points": 895,
-          "rank": 1390628,
-          "overall_rank": 3638784,
+          "rank": 1585887,
+          "overall_rank": 3709507,
           "bank": 0.2,
           "team_value": 102.3,
           "event_transfers": 0,
@@ -5564,1218 +6776,6 @@
       ]
     },
     {
-      "entry": 192330,
-      "entry_name": "SilverBank",
-      "player_name": "Mr PHAKPHUM",
-      "rank": 10,
-      "event_total": 65,
-      "total": 895,
-      "team_value": 103,
-      "bank": 0.4,
-      "captain": "Haaland",
-      "captain_multiplier": 2,
-      "chips": [
-        {
-          "name": "3xc",
-          "time": "2026-08-31T05:09:10.727538Z",
-          "event": 3
-        },
-        {
-          "name": "wildcard",
-          "time": "2026-10-08T03:01:18.148204Z",
-          "event": 6
-        },
-        {
-          "name": "bboost",
-          "time": "2026-10-11T17:23:53.355991Z",
-          "event": 7
-        }
-      ],
-      "transfer_audit": {
-        "count": 2,
-        "cost": 0,
-        "moves": [
-          {
-            "out": "Okafor",
-            "in": "Lewis-Potter"
-          },
-          {
-            "out": "McGinn",
-            "in": "Rogers"
-          }
-        ]
-      },
-      "weekly_history": [
-        {
-          "event": 1,
-          "points": 44,
-          "total_points": 44,
-          "rank": 6124842,
-          "overall_rank": 6124832,
-          "bank": 1,
-          "team_value": 100,
-          "event_transfers": 0,
-          "event_transfers_cost": 0,
-          "points_on_bench": 6
-        },
-        {
-          "event": 2,
-          "points": 80,
-          "total_points": 124,
-          "rank": 5042969,
-          "overall_rank": 5512019,
-          "bank": 2.5,
-          "team_value": 100.2,
-          "event_transfers": 1,
-          "event_transfers_cost": 0,
-          "points_on_bench": 21
-        },
-        {
-          "event": 3,
-          "points": 57,
-          "total_points": 181,
-          "rank": 3224540,
-          "overall_rank": 4757559,
-          "bank": 2.3,
-          "team_value": 100.3,
-          "event_transfers": 1,
-          "event_transfers_cost": 0,
-          "points_on_bench": 19
-        },
-        {
-          "event": 4,
-          "points": 87,
-          "total_points": 268,
-          "rank": 1251387,
-          "overall_rank": 2985052,
-          "bank": 1.2,
-          "team_value": 100.6,
-          "event_transfers": 1,
-          "event_transfers_cost": 0,
-          "points_on_bench": 3
-        },
-        {
-          "event": 5,
-          "points": 66,
-          "total_points": 334,
-          "rank": 767476,
-          "overall_rank": 1618362,
-          "bank": 1.2,
-          "team_value": 101,
-          "event_transfers": 1,
-          "event_transfers_cost": 0,
-          "points_on_bench": 0
-        },
-        {
-          "event": 6,
-          "points": 61,
-          "total_points": 395,
-          "rank": 4551923,
-          "overall_rank": 1879710,
-          "bank": 1.6,
-          "team_value": 100.8,
-          "event_transfers": 0,
-          "event_transfers_cost": 0,
-          "points_on_bench": 22
-        },
-        {
-          "event": 7,
-          "points": 73,
-          "total_points": 468,
-          "rank": 1676084,
-          "overall_rank": 1526254,
-          "bank": 0,
-          "team_value": 101.7,
-          "event_transfers": 1,
-          "event_transfers_cost": 0,
-          "points_on_bench": 0
-        },
-        {
-          "event": 8,
-          "points": 28,
-          "total_points": 496,
-          "rank": 10406726,
-          "overall_rank": 2505175,
-          "bank": 0,
-          "team_value": 102.2,
-          "event_transfers": 0,
-          "event_transfers_cost": 0,
-          "points_on_bench": 18
-        },
-        {
-          "event": 9,
-          "points": 50,
-          "total_points": 546,
-          "rank": 4646248,
-          "overall_rank": 2574913,
-          "bank": 1,
-          "team_value": 101.9,
-          "event_transfers": 2,
-          "event_transfers_cost": 0,
-          "points_on_bench": 24
-        },
-        {
-          "event": 10,
-          "points": 63,
-          "total_points": 609,
-          "rank": 2869923,
-          "overall_rank": 2386231,
-          "bank": 1,
-          "team_value": 102.1,
-          "event_transfers": 0,
-          "event_transfers_cost": 0,
-          "points_on_bench": 13
-        },
-        {
-          "event": 11,
-          "points": 40,
-          "total_points": 649,
-          "rank": 2996298,
-          "overall_rank": 2208811,
-          "bank": 1,
-          "team_value": 102.4,
-          "event_transfers": 0,
-          "event_transfers_cost": 0,
-          "points_on_bench": 5
-        },
-        {
-          "event": 12,
-          "points": 48,
-          "total_points": 697,
-          "rank": 5292613,
-          "overall_rank": 2295514,
-          "bank": 3.7,
-          "team_value": 102.9,
-          "event_transfers": 3,
-          "event_transfers_cost": 0,
-          "points_on_bench": 23
-        },
-        {
-          "event": 13,
-          "points": 34,
-          "total_points": 731,
-          "rank": 9278979,
-          "overall_rank": 2859666,
-          "bank": 3.7,
-          "team_value": 103,
-          "event_transfers": 0,
-          "event_transfers_cost": 0,
-          "points_on_bench": 5
-        },
-        {
-          "event": 14,
-          "points": 37,
-          "total_points": 768,
-          "rank": 9420725,
-          "overall_rank": 3354860,
-          "bank": 2.9,
-          "team_value": 102.9,
-          "event_transfers": 2,
-          "event_transfers_cost": 0,
-          "points_on_bench": 11
-        },
-        {
-          "event": 15,
-          "points": 62,
-          "total_points": 830,
-          "rank": 3843063,
-          "overall_rank": 3284885,
-          "bank": 2.9,
-          "team_value": 103,
-          "event_transfers": 0,
-          "event_transfers_cost": 0,
-          "points_on_bench": 5
-        },
-        {
-          "event": 16,
-          "points": 65,
-          "total_points": 895,
-          "rank": 6074500,
-          "overall_rank": 3646504,
-          "bank": 0.4,
-          "team_value": 103,
-          "event_transfers": 2,
-          "event_transfers_cost": 0,
-          "points_on_bench": 30
-        }
-      ],
-      "chip_history": [
-        {
-          "name": "3xc",
-          "event": 3,
-          "time": "2026-08-31T05:09:10.727538Z"
-        },
-        {
-          "name": "wildcard",
-          "event": 6,
-          "time": "2026-10-08T03:01:18.148204Z"
-        },
-        {
-          "name": "bboost",
-          "event": 7,
-          "time": "2026-10-11T17:23:53.355991Z"
-        }
-      ],
-      "transfer_history": [
-        {
-          "event": 16,
-          "time": "2026-12-14T05:42:40.508535Z",
-          "out": "Okafor",
-          "in": "Lewis-Potter"
-        },
-        {
-          "event": 16,
-          "time": "2026-12-14T05:42:40.503492Z",
-          "out": "McGinn",
-          "in": "Rogers"
-        },
-        {
-          "event": 14,
-          "time": "2026-12-04T05:24:09.998536Z",
-          "out": "King",
-          "in": "Barnes"
-        },
-        {
-          "event": 14,
-          "time": "2026-12-04T05:24:09.994400Z",
-          "out": "Rogers",
-          "in": "Wirtz"
-        },
-        {
-          "event": 12,
-          "time": "2026-11-21T16:32:24.912848Z",
-          "out": "Tarkowski",
-          "in": "Bogle"
-        },
-        {
-          "event": 12,
-          "time": "2026-11-21T16:32:24.912643Z",
-          "out": "Kostoulas",
-          "in": "Evanilson"
-        },
-        {
-          "event": 12,
-          "time": "2026-11-21T16:32:24.908463Z",
-          "out": "Gibbs-White",
-          "in": "Okafor"
-        },
-        {
-          "event": 9,
-          "time": "2026-10-28T02:48:01.296441Z",
-          "out": "João Pedro",
-          "in": "Isak"
-        },
-        {
-          "event": 9,
-          "time": "2026-10-26T01:41:04.632981Z",
-          "out": "Cherki",
-          "in": "McGinn"
-        },
-        {
-          "event": 7,
-          "time": "2026-10-13T13:09:40.510895Z",
-          "out": "Schade",
-          "in": "Cherki"
-        },
-        {
-          "event": 6,
-          "time": "2026-10-10T01:57:56.539540Z",
-          "out": "Barry",
-          "in": "Kostoulas"
-        },
-        {
-          "event": 6,
-          "time": "2026-10-10T01:54:25.727889Z",
-          "out": "N.Williams",
-          "in": "Van Hecke"
-        },
-        {
-          "event": 6,
-          "time": "2026-10-08T13:01:09.002789Z",
-          "out": "Szoboszlai",
-          "in": "Schade"
-        },
-        {
-          "event": 6,
-          "time": "2026-10-08T11:30:16.174399Z",
-          "out": "Brobbey",
-          "in": "Barry"
-        },
-        {
-          "event": 6,
-          "time": "2026-10-08T03:03:14.743238Z",
-          "out": "Elanga",
-          "in": "King"
-        },
-        {
-          "event": 6,
-          "time": "2026-10-08T03:03:14.743131Z",
-          "out": "van Ewijk",
-          "in": "Hall"
-        },
-        {
-          "event": 6,
-          "time": "2026-10-08T03:03:14.743019Z",
-          "out": "Roefs",
-          "in": "Kelleher"
-        },
-        {
-          "event": 6,
-          "time": "2026-10-08T03:03:14.742904Z",
-          "out": "Palmer",
-          "in": "Rogers"
-        },
-        {
-          "event": 6,
-          "time": "2026-10-08T03:03:14.742748Z",
-          "out": "Van Hecke",
-          "in": "Tarkowski"
-        },
-        {
-          "event": 5,
-          "time": "2026-09-13T15:12:17.859950Z",
-          "out": "Cunha",
-          "in": "Gibbs-White"
-        },
-        {
-          "event": 4,
-          "time": "2026-09-05T16:45:46.153481Z",
-          "out": "Semenyo",
-          "in": "Palmer"
-        },
-        {
-          "event": 3,
-          "time": "2026-09-01T06:41:53.018788Z",
-          "out": "Shaw",
-          "in": "De Cuyper"
-        },
-        {
-          "event": 2,
-          "time": "2026-08-25T15:21:10.424027Z",
-          "out": "Wirtz",
-          "in": "Elanga"
-        }
-      ],
-      "overlap15": 4,
-      "overlapXI": 3,
-      "transferLikelihood": "สูง",
-      "picks": [
-        {
-          "element": 82,
-          "web_name": "Kelleher",
-          "club": "BRE",
-          "multiplier": 1,
-          "flag": "XI",
-          "event_points": -4,
-          "points": -4
-        },
-        {
-          "element": 115,
-          "web_name": "De Cuyper",
-          "club": "BHA",
-          "multiplier": 1,
-          "flag": "XI",
-          "event_points": 14,
-          "points": 14
-        },
-        {
-          "element": 330,
-          "web_name": "Bogle",
-          "club": "LEE",
-          "multiplier": 1,
-          "flag": "XI",
-          "event_points": 7,
-          "points": 7
-        },
-        {
-          "element": 8,
-          "web_name": "Calafiori",
-          "club": "ARS",
-          "multiplier": 1,
-          "flag": "XI",
-          "event_points": 0,
-          "points": 0
-        },
-        {
-          "element": 366,
-          "web_name": "Wirtz",
-          "club": "LIV",
-          "multiplier": 1,
-          "flag": "XI",
-          "event_points": 6,
-          "points": 6
-        },
-        {
-          "element": 40,
-          "web_name": "Rogers",
-          "club": "CHE",
-          "multiplier": 1,
-          "flag": "XI",
-          "event_points": 2,
-          "points": 2
-        },
-        {
-          "element": 124,
-          "web_name": "Groß",
-          "club": "BHA",
-          "multiplier": 1,
-          "flag": "XI",
-          "event_points": 8,
-          "points": 8
-        },
-        {
-          "element": 86,
-          "web_name": "Lewis-Potter",
-          "club": "BRE",
-          "multiplier": 1,
-          "flag": "XI",
-          "event_points": 2,
-          "points": 2
-        },
-        {
-          "element": 379,
-          "web_name": "Isak",
-          "club": "LIV",
-          "multiplier": 1,
-          "flag": "XI",
-          "event_points": 2,
-          "points": 2
-        },
-        {
-          "element": 79,
-          "web_name": "Evanilson",
-          "club": "BOU",
-          "multiplier": 1,
-          "flag": "VC",
-          "event_points": 2,
-          "points": 2
-        },
-        {
-          "element": 411,
-          "web_name": "Haaland",
-          "club": "MCI",
-          "multiplier": 2,
-          "flag": "C",
-          "event_points": 13,
-          "points": 26
-        },
-        {
-          "element": 496,
-          "web_name": "Kinsky",
-          "club": "TOT",
-          "multiplier": 0,
-          "flag": "B",
-          "event_points": 2,
-          "points": 0
-        },
-        {
-          "element": 453,
-          "web_name": "Barnes",
-          "club": "NEW",
-          "multiplier": 0,
-          "flag": "B",
-          "event_points": 18,
-          "points": 0
-        },
-        {
-          "element": 449,
-          "web_name": "Hall",
-          "club": "NEW",
-          "multiplier": 0,
-          "flag": "B",
-          "event_points": 7,
-          "points": 0
-        },
-        {
-          "element": 112,
-          "web_name": "Van Hecke",
-          "club": "TOT",
-          "multiplier": 0,
-          "flag": "B",
-          "event_points": 3,
-          "points": 0
-        }
-      ]
-    },
-    {
-      "entry": 3800481,
-      "entry_name": "Sarumann",
-      "player_name": "Jetsadakorn Maungkum",
-      "rank": 11,
-      "event_total": 78,
-      "total": 894,
-      "team_value": 104.4,
-      "bank": 0,
-      "captain": "Evanilson",
-      "captain_multiplier": 2,
-      "chips": [
-        {
-          "name": "3xc",
-          "time": "2026-09-12T03:26:00.483290Z",
-          "event": 4
-        },
-        {
-          "name": "wildcard",
-          "time": "2026-09-13T00:53:17.429751Z",
-          "event": 5
-        },
-        {
-          "name": "bboost",
-          "time": "2026-10-21T06:19:20.873364Z",
-          "event": 8
-        }
-      ],
-      "transfer_audit": {
-        "count": 2,
-        "cost": 4,
-        "moves": [
-          {
-            "out": "Barnes",
-            "in": "Groß"
-          },
-          {
-            "out": "Maddison",
-            "in": "Ødegaard"
-          }
-        ]
-      },
-      "weekly_history": [
-        {
-          "event": 1,
-          "points": 52,
-          "total_points": 52,
-          "rank": 3770915,
-          "overall_rank": 3770910,
-          "bank": 0.5,
-          "team_value": 100,
-          "event_transfers": 0,
-          "event_transfers_cost": 0,
-          "points_on_bench": 1
-        },
-        {
-          "event": 2,
-          "points": 90,
-          "total_points": 142,
-          "rank": 3143870,
-          "overall_rank": 3019222,
-          "bank": 1.5,
-          "team_value": 100.3,
-          "event_transfers": 1,
-          "event_transfers_cost": 0,
-          "points_on_bench": 16
-        },
-        {
-          "event": 3,
-          "points": 51,
-          "total_points": 193,
-          "rank": 5471861,
-          "overall_rank": 3198740,
-          "bank": 0.3,
-          "team_value": 100.5,
-          "event_transfers": 1,
-          "event_transfers_cost": 0,
-          "points_on_bench": 11
-        },
-        {
-          "event": 4,
-          "points": 61,
-          "total_points": 254,
-          "rank": 7592060,
-          "overall_rank": 4327799,
-          "bank": 0.3,
-          "team_value": 100.5,
-          "event_transfers": 1,
-          "event_transfers_cost": 0,
-          "points_on_bench": 2
-        },
-        {
-          "event": 5,
-          "points": 42,
-          "total_points": 296,
-          "rank": 7325912,
-          "overall_rank": 4844249,
-          "bank": 0.2,
-          "team_value": 100.6,
-          "event_transfers": 0,
-          "event_transfers_cost": 0,
-          "points_on_bench": 14
-        },
-        {
-          "event": 6,
-          "points": 59,
-          "total_points": 355,
-          "rank": 5341466,
-          "overall_rank": 4781672,
-          "bank": 2.2,
-          "team_value": 101.1,
-          "event_transfers": 1,
-          "event_transfers_cost": 0,
-          "points_on_bench": 4
-        },
-        {
-          "event": 7,
-          "points": 77,
-          "total_points": 428,
-          "rank": 999152,
-          "overall_rank": 3907242,
-          "bank": 1.4,
-          "team_value": 101.9,
-          "event_transfers": 2,
-          "event_transfers_cost": 4,
-          "points_on_bench": 3
-        },
-        {
-          "event": 8,
-          "points": 59,
-          "total_points": 479,
-          "rank": 1489455,
-          "overall_rank": 3597923,
-          "bank": 0.4,
-          "team_value": 102.5,
-          "event_transfers": 3,
-          "event_transfers_cost": 8,
-          "points_on_bench": 0
-        },
-        {
-          "event": 9,
-          "points": 54,
-          "total_points": 533,
-          "rank": 3273742,
-          "overall_rank": 3312642,
-          "bank": 1.2,
-          "team_value": 103,
-          "event_transfers": 1,
-          "event_transfers_cost": 0,
-          "points_on_bench": 8
-        },
-        {
-          "event": 10,
-          "points": 60,
-          "total_points": 589,
-          "rank": 4071750,
-          "overall_rank": 3407170,
-          "bank": 0.4,
-          "team_value": 103.2,
-          "event_transfers": 2,
-          "event_transfers_cost": 4,
-          "points_on_bench": 13
-        },
-        {
-          "event": 11,
-          "points": 40,
-          "total_points": 629,
-          "rank": 2996298,
-          "overall_rank": 3191199,
-          "bank": 0.4,
-          "team_value": 103.7,
-          "event_transfers": 0,
-          "event_transfers_cost": 0,
-          "points_on_bench": 5
-        },
-        {
-          "event": 12,
-          "points": 58,
-          "total_points": 687,
-          "rank": 1760225,
-          "overall_rank": 2760145,
-          "bank": 3.7,
-          "team_value": 104,
-          "event_transfers": 2,
-          "event_transfers_cost": 0,
-          "points_on_bench": 19
-        },
-        {
-          "event": 13,
-          "points": 40,
-          "total_points": 727,
-          "rank": 7094267,
-          "overall_rank": 3060409,
-          "bank": 3.7,
-          "team_value": 104.4,
-          "event_transfers": 0,
-          "event_transfers_cost": 0,
-          "points_on_bench": 2
-        },
-        {
-          "event": 14,
-          "points": 54,
-          "total_points": 777,
-          "rank": 3466808,
-          "overall_rank": 2960471,
-          "bank": 6.3,
-          "team_value": 104,
-          "event_transfers": 3,
-          "event_transfers_cost": 4,
-          "points_on_bench": 9
-        },
-        {
-          "event": 15,
-          "points": 43,
-          "total_points": 820,
-          "rank": 8897606,
-          "overall_rank": 3740176,
-          "bank": 0.6,
-          "team_value": 104.4,
-          "event_transfers": 1,
-          "event_transfers_cost": 0,
-          "points_on_bench": 8
-        },
-        {
-          "event": 16,
-          "points": 78,
-          "total_points": 894,
-          "rank": 3314486,
-          "overall_rank": 3697700,
-          "bank": 0,
-          "team_value": 104.4,
-          "event_transfers": 2,
-          "event_transfers_cost": 4,
-          "points_on_bench": 18
-        }
-      ],
-      "chip_history": [
-        {
-          "name": "3xc",
-          "event": 4,
-          "time": "2026-09-12T03:26:00.483290Z"
-        },
-        {
-          "name": "wildcard",
-          "event": 5,
-          "time": "2026-09-13T00:53:17.429751Z"
-        },
-        {
-          "name": "bboost",
-          "event": 8,
-          "time": "2026-10-21T06:19:20.873364Z"
-        }
-      ],
-      "transfer_history": [
-        {
-          "event": 16,
-          "time": "2026-12-19T04:20:52.164107Z",
-          "out": "Barnes",
-          "in": "Groß"
-        },
-        {
-          "event": 16,
-          "time": "2026-12-19T04:20:52.162068Z",
-          "out": "Maddison",
-          "in": "Ødegaard"
-        },
-        {
-          "event": 15,
-          "time": "2026-12-07T06:43:33.009163Z",
-          "out": "Schade",
-          "in": "B.Fernandes"
-        },
-        {
-          "event": 14,
-          "time": "2026-12-03T05:12:51.810528Z",
-          "out": "Rogers",
-          "in": "Maddison"
-        },
-        {
-          "event": 14,
-          "time": "2026-12-03T02:29:12.363133Z",
-          "out": "Groß",
-          "in": "Barnes"
-        },
-        {
-          "event": 14,
-          "time": "2026-12-03T02:29:12.359602Z",
-          "out": "N.Jackson",
-          "in": "Calvert-Lewin"
-        },
-        {
-          "event": 12,
-          "time": "2026-11-24T00:13:58.635666Z",
-          "out": "Palmer",
-          "in": "Wirtz"
-        },
-        {
-          "event": 12,
-          "time": "2026-11-24T00:13:58.632099Z",
-          "out": "Raya",
-          "in": "Trafford"
-        },
-        {
-          "event": 10,
-          "time": "2026-11-01T02:56:24.724157Z",
-          "out": "Kostoulas",
-          "in": "Evanilson"
-        },
-        {
-          "event": 10,
-          "time": "2026-11-01T02:56:24.720304Z",
-          "out": "N.Williams",
-          "in": "Van Hecke"
-        },
-        {
-          "event": 9,
-          "time": "2026-10-31T10:03:32.550295Z",
-          "out": "João Pedro",
-          "in": "N.Jackson"
-        },
-        {
-          "event": 8,
-          "time": "2026-10-23T14:49:33.700904Z",
-          "out": "Calvert-Lewin",
-          "in": "Kostoulas"
-        },
-        {
-          "event": 8,
-          "time": "2026-10-18T15:00:35.976883Z",
-          "out": "Gibbs-White",
-          "in": "Palmer"
-        },
-        {
-          "event": 8,
-          "time": "2026-10-18T15:00:35.970727Z",
-          "out": "Gvardiol",
-          "in": "Muñoz"
-        },
-        {
-          "event": 7,
-          "time": "2026-10-16T00:21:14.355896Z",
-          "out": "Wirtz",
-          "in": "Groß"
-        },
-        {
-          "event": 7,
-          "time": "2026-10-10T18:38:39.148738Z",
-          "out": "Kostoulas",
-          "in": "João Pedro"
-        },
-        {
-          "event": 6,
-          "time": "2026-10-09T03:57:19.883348Z",
-          "out": "Havertz",
-          "in": "Kostoulas"
-        },
-        {
-          "event": 5,
-          "time": "2026-09-18T10:18:20.264842Z",
-          "out": "Isak",
-          "in": "Havertz"
-        },
-        {
-          "event": 5,
-          "time": "2026-09-18T10:18:20.264574Z",
-          "out": "Groß",
-          "in": "Wirtz"
-        },
-        {
-          "event": 5,
-          "time": "2026-09-18T10:16:45.445510Z",
-          "out": "Wirtz",
-          "in": "Groß"
-        },
-        {
-          "event": 5,
-          "time": "2026-09-18T10:16:45.445001Z",
-          "out": "João Pedro",
-          "in": "Isak"
-        },
-        {
-          "event": 5,
-          "time": "2026-09-18T02:35:24.156567Z",
-          "out": "Saka",
-          "in": "Wirtz"
-        },
-        {
-          "event": 5,
-          "time": "2026-09-18T02:35:24.156252Z",
-          "out": "Kostoulas",
-          "in": "João Pedro"
-        },
-        {
-          "event": 5,
-          "time": "2026-09-18T02:32:38.854537Z",
-          "out": "Szoboszlai",
-          "in": "Saka"
-        },
-        {
-          "event": 5,
-          "time": "2026-09-18T02:32:38.854258Z",
-          "out": "João Pedro",
-          "in": "Kostoulas"
-        },
-        {
-          "event": 5,
-          "time": "2026-09-17T15:54:41.431744Z",
-          "out": "Ødegaard",
-          "in": "Szoboszlai"
-        },
-        {
-          "event": 5,
-          "time": "2026-09-17T15:54:41.431462Z",
-          "out": "Mbeumo",
-          "in": "Gibbs-White"
-        },
-        {
-          "event": 5,
-          "time": "2026-09-15T00:38:39.815172Z",
-          "out": "Gibbs-White",
-          "in": "Ødegaard"
-        },
-        {
-          "event": 5,
-          "time": "2026-09-15T00:38:39.814943Z",
-          "out": "Davis",
-          "in": "Bogle"
-        },
-        {
-          "event": 5,
-          "time": "2026-09-15T00:27:50.711723Z",
-          "out": "Belloumi",
-          "in": "Gibbs-White"
-        },
-        {
-          "event": 5,
-          "time": "2026-09-15T00:27:50.711439Z",
-          "out": "Isak",
-          "in": "Calvert-Lewin"
-        },
-        {
-          "event": 5,
-          "time": "2026-09-14T03:57:00.280895Z",
-          "out": "Robertson",
-          "in": "Gvardiol"
-        },
-        {
-          "event": 5,
-          "time": "2026-09-14T03:57:00.280443Z",
-          "out": "Calvert-Lewin",
-          "in": "Isak"
-        },
-        {
-          "event": 5,
-          "time": "2026-09-14T03:57:00.279939Z",
-          "out": "B.Fernandes",
-          "in": "Mbeumo"
-        },
-        {
-          "event": 5,
-          "time": "2026-09-13T01:03:49.106905Z",
-          "out": "Barry",
-          "in": "Calvert-Lewin"
-        },
-        {
-          "event": 5,
-          "time": "2026-09-13T01:03:49.106696Z",
-          "out": "Kayode",
-          "in": "Davis"
-        },
-        {
-          "event": 5,
-          "time": "2026-09-13T00:53:26.861123Z",
-          "out": "Calvert-Lewin",
-          "in": "Barry"
-        },
-        {
-          "event": 5,
-          "time": "2026-09-13T00:53:26.860907Z",
-          "out": "Mitchell",
-          "in": "De Cuyper"
-        },
-        {
-          "event": 5,
-          "time": "2026-09-13T00:53:26.860677Z",
-          "out": "Mbeumo",
-          "in": "Rogers"
-        },
-        {
-          "event": 5,
-          "time": "2026-09-13T00:53:26.860440Z",
-          "out": "Shaw",
-          "in": "Robertson"
-        },
-        {
-          "event": 5,
-          "time": "2026-09-13T00:53:26.860079Z",
-          "out": "Cherki",
-          "in": "Schade"
-        },
-        {
-          "event": 5,
-          "time": "2026-09-13T00:53:26.859559Z",
-          "out": "Semenyo",
-          "in": "Belloumi"
-        },
-        {
-          "event": 5,
-          "time": "2026-09-13T00:53:26.859219Z",
-          "out": "Isak",
-          "in": "Haaland"
-        },
-        {
-          "event": 5,
-          "time": "2026-09-12T16:10:44.031537Z",
-          "out": "Szoboszlai",
-          "in": "Tavernier"
-        },
-        {
-          "event": 4,
-          "time": "2026-09-11T05:37:49.887827Z",
-          "out": "Cash",
-          "in": "Mitchell"
-        },
-        {
-          "event": 3,
-          "time": "2026-09-01T00:13:41.618335Z",
-          "out": "Tzolis",
-          "in": "Cherki"
-        },
-        {
-          "event": 2,
-          "time": "2026-08-24T12:56:31.523993Z",
-          "out": "Muñoz",
-          "in": "Kayode"
-        }
-      ],
-      "overlap15": 5,
-      "overlapXI": 4,
-      "transferLikelihood": "สูง",
-      "picks": [
-        {
-          "element": 385,
-          "web_name": "Trafford",
-          "club": "LEE",
-          "multiplier": 1,
-          "flag": "XI",
-          "event_points": 6,
-          "points": 6
-        },
-        {
-          "element": 115,
-          "web_name": "De Cuyper",
-          "club": "BHA",
-          "multiplier": 1,
-          "flag": "XI",
-          "event_points": 14,
-          "points": 14
-        },
-        {
-          "element": 8,
-          "web_name": "Calafiori",
-          "club": "ARS",
-          "multiplier": 1,
-          "flag": "XI",
-          "event_points": 0,
-          "points": 0
-        },
-        {
-          "element": 330,
-          "web_name": "Bogle",
-          "club": "LEE",
-          "multiplier": 1,
-          "flag": "XI",
-          "event_points": 7,
-          "points": 7
-        },
-        {
-          "element": 426,
-          "web_name": "B.Fernandes",
-          "club": "MUN",
-          "multiplier": 1,
-          "flag": "XI",
-          "event_points": 15,
-          "points": 15
-        },
-        {
-          "element": 366,
-          "web_name": "Wirtz",
-          "club": "LIV",
-          "multiplier": 1,
-          "flag": "XI",
-          "event_points": 6,
-          "points": 6
-        },
-        {
-          "element": 124,
-          "web_name": "Groß",
-          "club": "BHA",
-          "multiplier": 1,
-          "flag": "XI",
-          "event_points": 8,
-          "points": 8
-        },
-        {
-          "element": 68,
-          "web_name": "Tavernier",
-          "club": "BOU",
-          "multiplier": 1,
-          "flag": "XI",
-          "event_points": 3,
-          "points": 3
-        },
-        {
-          "element": 15,
-          "web_name": "Ødegaard",
-          "club": "ARS",
-          "multiplier": 1,
-          "flag": "XI",
-          "event_points": 2,
-          "points": 2
-        },
-        {
-          "element": 79,
-          "web_name": "Evanilson",
-          "club": "BOU",
-          "multiplier": 2,
-          "flag": "C",
-          "event_points": 2,
-          "points": 4
-        },
-        {
-          "element": 411,
-          "web_name": "Haaland",
-          "club": "MCI",
-          "multiplier": 1,
-          "flag": "VC",
-          "event_points": 13,
-          "points": 13
-        },
-        {
-          "element": 497,
-          "web_name": "Dubravka",
-          "club": "TOT",
-          "multiplier": 0,
-          "flag": "B",
-          "event_points": 0,
-          "points": 0
-        },
-        {
-          "element": 346,
-          "web_name": "Calvert-Lewin",
-          "club": "LEE",
-          "multiplier": 0,
-          "flag": "B",
-          "event_points": 11,
-          "points": 0
-        },
-        {
-          "element": 112,
-          "web_name": "Van Hecke",
-          "club": "TOT",
-          "multiplier": 0,
-          "flag": "B",
-          "event_points": 3,
-          "points": 0
-        },
-        {
-          "element": 201,
-          "web_name": "Muñoz",
-          "club": "NFO",
-          "multiplier": 0,
-          "flag": "B",
-          "event_points": 4,
-          "points": 0
-        }
-      ]
-    },
-    {
       "entry": 7002589,
       "entry_name": "On",
       "player_name": "Peerawat Y",
@@ -7009,8 +7009,8 @@
           "event": 16,
           "points": 76,
           "total_points": 889,
-          "rank": 3560534,
-          "overall_rank": 3865702,
+          "rank": 3955378,
+          "overall_rank": 3937642,
           "bank": 1.5,
           "team_value": 101.9,
           "event_transfers": 0,
@@ -7556,8 +7556,8 @@
           "event": 16,
           "points": 58,
           "total_points": 888,
-          "rank": 7465845,
-          "overall_rank": 3906620,
+          "rank": 7995092,
+          "overall_rank": 3978813,
           "bank": 11.9,
           "team_value": 101.9,
           "event_transfers": 2,
@@ -7970,8 +7970,8 @@
       "entry_name": "Long_Darkz",
       "player_name": "Pisanu Wongsaard",
       "rank": 14,
-      "event_total": 52,
-      "total": 843,
+      "event_total": 63,
+      "total": 854,
       "team_value": 101.2,
       "bank": 3.1,
       "captain": "Haaland",
@@ -8171,15 +8171,15 @@
         },
         {
           "event": 16,
-          "points": 52,
-          "total_points": 843,
-          "rank": 8363126,
-          "overall_rank": 5556546,
+          "points": 63,
+          "total_points": 854,
+          "rank": 6834968,
+          "overall_rank": 5241186,
           "bank": 3.1,
           "team_value": 101.2,
           "event_transfers": 0,
           "event_transfers_cost": 0,
-          "points_on_bench": 32
+          "points_on_bench": 21
         }
       ],
       "chip_history": [
@@ -8270,7 +8270,7 @@
         }
       ],
       "overlap15": 3,
-      "overlapXI": 2,
+      "overlapXI": 3,
       "transferLikelihood": "สูง",
       "picks": [
         {
@@ -8283,13 +8283,13 @@
           "points": 0
         },
         {
-          "element": 8,
-          "web_name": "Calafiori",
-          "club": "ARS",
+          "element": 449,
+          "web_name": "Hall",
+          "club": "NEW",
           "multiplier": 1,
           "flag": "XI",
-          "event_points": 0,
-          "points": 0
+          "event_points": 7,
+          "points": 7
         },
         {
           "element": 279,
@@ -8301,13 +8301,13 @@
           "points": 1
         },
         {
-          "element": 449,
-          "web_name": "Hall",
-          "club": "NEW",
+          "element": 504,
+          "web_name": "Vuskovic",
+          "club": "BHA",
           "multiplier": 1,
           "flag": "XI",
-          "event_points": 7,
-          "points": 7
+          "event_points": 6,
+          "points": 6
         },
         {
           "element": 88,
@@ -8317,15 +8317,6 @@
           "flag": "XI",
           "event_points": 0,
           "points": 0
-        },
-        {
-          "element": 504,
-          "web_name": "Vuskovic",
-          "club": "BHA",
-          "multiplier": 1,
-          "flag": "XI",
-          "event_points": 6,
-          "points": 6
         },
         {
           "element": 94,
@@ -8364,6 +8355,15 @@
           "points": 2
         },
         {
+          "element": 346,
+          "web_name": "Calvert-Lewin",
+          "club": "LEE",
+          "multiplier": 1,
+          "flag": "XI",
+          "event_points": 11,
+          "points": 11
+        },
+        {
           "element": 411,
           "web_name": "Haaland",
           "club": "MCI",
@@ -8382,12 +8382,12 @@
           "points": 0
         },
         {
-          "element": 346,
-          "web_name": "Calvert-Lewin",
-          "club": "LEE",
+          "element": 8,
+          "web_name": "Calafiori",
+          "club": "ARS",
           "multiplier": 0,
           "flag": "B",
-          "event_points": 11,
+          "event_points": 0,
           "points": 0
         },
         {
@@ -8415,8 +8415,8 @@
       "entry_name": "Mr.Art",
       "player_name": "TANAWIN NUTCANAT",
       "rank": 15,
-      "event_total": 72,
-      "total": 756,
+      "event_total": 79,
+      "total": 763,
       "team_value": 106.2,
       "bank": 1.8,
       "captain": "Haaland",
@@ -8636,15 +8636,15 @@
         },
         {
           "event": 16,
-          "points": 72,
-          "total_points": 756,
-          "rank": 4522282,
-          "overall_rank": 8124673,
+          "points": 79,
+          "total_points": 763,
+          "rank": 3438134,
+          "overall_rank": 8032318,
           "bank": 1.8,
           "team_value": 106.2,
           "event_transfers": 1,
           "event_transfers_cost": 0,
-          "points_on_bench": 36
+          "points_on_bench": 29
         }
       ],
       "chip_history": [
@@ -9099,6 +9099,15 @@
           "points": 2
         },
         {
+          "element": 330,
+          "web_name": "Bogle",
+          "club": "LEE",
+          "multiplier": 1,
+          "flag": "XI",
+          "event_points": 7,
+          "points": 7
+        },
+        {
           "element": 115,
           "web_name": "De Cuyper",
           "club": "BHA",
@@ -9117,15 +9126,6 @@
           "points": 3
         },
         {
-          "element": 8,
-          "web_name": "Calafiori",
-          "club": "ARS",
-          "multiplier": 1,
-          "flag": "XI",
-          "event_points": 0,
-          "points": 0
-        },
-        {
           "element": 504,
           "web_name": "Vuskovic",
           "club": "BHA",
@@ -9133,6 +9133,15 @@
           "flag": "VC",
           "event_points": 6,
           "points": 6
+        },
+        {
+          "element": 156,
+          "web_name": "Neto",
+          "club": "CHE",
+          "multiplier": 1,
+          "flag": "XI",
+          "event_points": 2,
+          "points": 2
         },
         {
           "element": 366,
@@ -9162,15 +9171,6 @@
           "points": 3
         },
         {
-          "element": 156,
-          "web_name": "Neto",
-          "club": "CHE",
-          "multiplier": 1,
-          "flag": "XI",
-          "event_points": 2,
-          "points": 2
-        },
-        {
           "element": 411,
           "web_name": "Haaland",
           "club": "MCI",
@@ -9198,12 +9198,12 @@
           "points": 0
         },
         {
-          "element": 330,
-          "web_name": "Bogle",
-          "club": "LEE",
+          "element": 8,
+          "web_name": "Calafiori",
+          "club": "ARS",
           "multiplier": 0,
           "flag": "B",
-          "event_points": 7,
+          "event_points": 0,
           "points": 0
         },
         {
@@ -9231,8 +9231,8 @@
       "entry_name": "Goal888",
       "player_name": "Pichai Boonlay",
       "rank": 16,
-      "event_total": 22,
-      "total": 750,
+      "event_total": 27,
+      "total": 755,
       "team_value": 99.6,
       "bank": 2.1,
       "captain": "Isak",
@@ -9432,15 +9432,15 @@
         },
         {
           "event": 16,
-          "points": 22,
-          "total_points": 750,
-          "rank": 11159956,
-          "overall_rank": 8261239,
+          "points": 27,
+          "total_points": 755,
+          "rank": 11156937,
+          "overall_rank": 8219759,
           "bank": 2.1,
           "team_value": 99.6,
           "event_transfers": 0,
           "event_transfers_cost": 0,
-          "points_on_bench": 7
+          "points_on_bench": 2
         }
       ],
       "chip_history": [
@@ -9568,6 +9568,15 @@
           "points": 1
         },
         {
+          "element": 388,
+          "web_name": "Guéhi",
+          "club": "MCI",
+          "multiplier": 1,
+          "flag": "XI",
+          "event_points": 2,
+          "points": 2
+        },
+        {
           "element": 4,
           "web_name": "Gabriel",
           "club": "ARS",
@@ -9575,24 +9584,6 @@
           "flag": "XI",
           "event_points": 3,
           "points": 3
-        },
-        {
-          "element": 8,
-          "web_name": "Calafiori",
-          "club": "ARS",
-          "multiplier": 1,
-          "flag": "XI",
-          "event_points": 0,
-          "points": 0
-        },
-        {
-          "element": 356,
-          "web_name": "Virgil",
-          "club": "LIV",
-          "multiplier": 1,
-          "flag": "XI",
-          "event_points": 0,
-          "points": 0
         },
         {
           "element": 87,
@@ -9622,6 +9613,15 @@
           "points": 2
         },
         {
+          "element": 428,
+          "web_name": "Cunha",
+          "club": "MUN",
+          "multiplier": 1,
+          "flag": "XI",
+          "event_points": 1,
+          "points": 1
+        },
+        {
           "element": 399,
           "web_name": "Cherki",
           "club": "MCI",
@@ -9631,9 +9631,18 @@
           "points": 3
         },
         {
-          "element": 428,
-          "web_name": "Cunha",
+          "element": 427,
+          "web_name": "Mbeumo",
           "club": "MUN",
+          "multiplier": 1,
+          "flag": "XI",
+          "event_points": 2,
+          "points": 2
+        },
+        {
+          "element": 651,
+          "web_name": "J.Angulo",
+          "club": "SUN",
           "multiplier": 1,
           "flag": "XI",
           "event_points": 1,
@@ -9649,15 +9658,6 @@
           "points": 4
         },
         {
-          "element": 295,
-          "web_name": "McBurnie",
-          "club": "HUL",
-          "multiplier": 1,
-          "flag": "XI",
-          "event_points": 0,
-          "points": 0
-        },
-        {
           "element": 1,
           "web_name": "Raya",
           "club": "ARS",
@@ -9667,30 +9667,30 @@
           "points": 0
         },
         {
-          "element": 388,
-          "web_name": "Guéhi",
-          "club": "MCI",
+          "element": 8,
+          "web_name": "Calafiori",
+          "club": "ARS",
           "multiplier": 0,
           "flag": "B",
-          "event_points": 2,
+          "event_points": 0,
           "points": 0
         },
         {
-          "element": 651,
-          "web_name": "J.Angulo",
-          "club": "SUN",
+          "element": 356,
+          "web_name": "Virgil",
+          "club": "LIV",
           "multiplier": 0,
           "flag": "B",
-          "event_points": 1,
+          "event_points": 0,
           "points": 0
         },
         {
-          "element": 427,
-          "web_name": "Mbeumo",
-          "club": "MUN",
+          "element": 295,
+          "web_name": "McBurnie",
+          "club": "HUL",
           "multiplier": 0,
           "flag": "B",
-          "event_points": 2,
+          "event_points": 0,
           "points": 0
         }
       ]
@@ -9902,8 +9902,8 @@
           "event": 16,
           "points": 57,
           "total_points": 631,
-          "rank": 7636370,
-          "overall_rank": 10174949,
+          "rank": 8165546,
+          "overall_rank": 10212808,
           "bank": 0,
           "team_value": 102.5,
           "event_transfers": 1,
@@ -10408,8 +10408,8 @@
       "entry_name": "Sweetzer's Team",
       "player_name": "Sweetzer level",
       "rank": 18,
-      "event_total": 49,
-      "total": 476,
+      "event_total": 50,
+      "total": 477,
       "team_value": 100.9,
       "bank": 1.1,
       "captain": "João Pedro",
@@ -10531,15 +10531,15 @@
         },
         {
           "event": 16,
-          "points": 49,
-          "total_points": 476,
-          "rank": 8839908,
-          "overall_rank": 10944854,
+          "points": 50,
+          "total_points": 477,
+          "rank": 9180278,
+          "overall_rank": 10950312,
           "bank": 1.1,
           "team_value": 100.9,
           "event_transfers": 0,
           "event_transfers_cost": 0,
-          "points_on_bench": 14
+          "points_on_bench": 13
         }
       ],
       "chip_history": [],
@@ -10567,13 +10567,13 @@
           "points": 7
         },
         {
-          "element": 8,
-          "web_name": "Calafiori",
-          "club": "ARS",
+          "element": 423,
+          "web_name": "Shaw",
+          "club": "MUN",
           "multiplier": 1,
           "flag": "XI",
-          "event_points": 0,
-          "points": 0
+          "event_points": 1,
+          "points": 1
         },
         {
           "element": 115,
@@ -10657,12 +10657,12 @@
           "points": 0
         },
         {
-          "element": 423,
-          "web_name": "Shaw",
-          "club": "MUN",
+          "element": 8,
+          "web_name": "Calafiori",
+          "club": "ARS",
           "multiplier": 0,
           "flag": "B",
-          "event_points": 1,
+          "event_points": 0,
           "points": 0
         },
         {
@@ -10772,7 +10772,7 @@
       "captains": 0,
       "tripleCaptains": 0,
       "event_points": 3,
-      "total_points": 6,
+      "total_points": 9,
       "ownedByMe": false
     },
     {
@@ -10853,17 +10853,6 @@
       "ownedByMe": false
     },
     {
-      "id": 334,
-      "web_name": "Muharemović",
-      "team_short": "LEE",
-      "owners": 5,
-      "captains": 0,
-      "tripleCaptains": 0,
-      "event_points": 6,
-      "total_points": 30,
-      "ownedByMe": true
-    },
-    {
       "id": 330,
       "web_name": "Bogle",
       "team_short": "LEE",
@@ -10871,7 +10860,7 @@
       "captains": 0,
       "tripleCaptains": 0,
       "event_points": 7,
-      "total_points": 28,
+      "total_points": 35,
       "ownedByMe": false
     },
     {
@@ -10882,7 +10871,18 @@
       "captains": 0,
       "tripleCaptains": 0,
       "event_points": 11,
-      "total_points": 22,
+      "total_points": 33,
+      "ownedByMe": true
+    },
+    {
+      "id": 334,
+      "web_name": "Muharemović",
+      "team_short": "LEE",
+      "owners": 5,
+      "captains": 0,
+      "tripleCaptains": 0,
+      "event_points": 6,
+      "total_points": 30,
       "ownedByMe": true
     },
     {
@@ -10897,6 +10897,17 @@
       "ownedByMe": false
     },
     {
+      "id": 449,
+      "web_name": "Hall",
+      "team_short": "NEW",
+      "owners": 4,
+      "captains": 0,
+      "tripleCaptains": 0,
+      "event_points": 7,
+      "total_points": 28,
+      "ownedByMe": false
+    },
+    {
       "id": 504,
       "web_name": "Vuskovic",
       "team_short": "BHA",
@@ -10905,17 +10916,6 @@
       "tripleCaptains": 0,
       "event_points": 6,
       "total_points": 24,
-      "ownedByMe": false
-    },
-    {
-      "id": 449,
-      "web_name": "Hall",
-      "team_short": "NEW",
-      "owners": 4,
-      "captains": 0,
-      "tripleCaptains": 0,
-      "event_points": 7,
-      "total_points": 21,
       "ownedByMe": false
     },
     {
@@ -10981,7 +10981,7 @@
       "captains": 0,
       "tripleCaptains": 0,
       "event_points": 2,
-      "total_points": 4,
+      "total_points": 6,
       "ownedByMe": false
     },
     {
@@ -11271,6 +11271,17 @@
       "ownedByMe": false
     },
     {
+      "id": 229,
+      "web_name": "Tarkowski",
+      "team_short": "EVE",
+      "owners": 1,
+      "captains": 0,
+      "tripleCaptains": 0,
+      "event_points": 3,
+      "total_points": 3,
+      "ownedByMe": false
+    },
+    {
       "id": 87,
       "web_name": "Ajer",
       "team_short": "BRE",
@@ -11285,6 +11296,17 @@
       "id": 338,
       "web_name": "Ampadu",
       "team_short": "LEE",
+      "owners": 1,
+      "captains": 0,
+      "tripleCaptains": 0,
+      "event_points": 2,
+      "total_points": 2,
+      "ownedByMe": false
+    },
+    {
+      "id": 388,
+      "web_name": "Guéhi",
+      "team_short": "MCI",
       "owners": 1,
       "captains": 0,
       "tripleCaptains": 0,
@@ -11312,6 +11334,17 @@
       "tripleCaptains": 0,
       "event_points": 2,
       "total_points": 2,
+      "ownedByMe": false
+    },
+    {
+      "id": 651,
+      "web_name": "J.Angulo",
+      "team_short": "SUN",
+      "owners": 1,
+      "captains": 0,
+      "tripleCaptains": 0,
+      "event_points": 1,
+      "total_points": 1,
       "ownedByMe": false
     },
     {
@@ -11351,6 +11384,17 @@
       "id": 94,
       "web_name": "Schade",
       "team_short": "BRE",
+      "owners": 1,
+      "captains": 0,
+      "tripleCaptains": 0,
+      "event_points": 1,
+      "total_points": 1,
+      "ownedByMe": false
+    },
+    {
+      "id": 423,
+      "web_name": "Shaw",
+      "team_short": "MUN",
       "owners": 1,
       "captains": 0,
       "tripleCaptains": 0,
@@ -11414,28 +11458,6 @@
       "ownedByMe": false
     },
     {
-      "id": 388,
-      "web_name": "Guéhi",
-      "team_short": "MCI",
-      "owners": 1,
-      "captains": 0,
-      "tripleCaptains": 0,
-      "event_points": 2,
-      "total_points": 0,
-      "ownedByMe": false
-    },
-    {
-      "id": 651,
-      "web_name": "J.Angulo",
-      "team_short": "SUN",
-      "owners": 1,
-      "captains": 0,
-      "tripleCaptains": 0,
-      "event_points": 1,
-      "total_points": 0,
-      "ownedByMe": false
-    },
-    {
       "id": 295,
       "web_name": "McBurnie",
       "team_short": "HUL",
@@ -11480,17 +11502,6 @@
       "ownedByMe": false
     },
     {
-      "id": 423,
-      "web_name": "Shaw",
-      "team_short": "MUN",
-      "owners": 1,
-      "captains": 0,
-      "tripleCaptains": 0,
-      "event_points": 1,
-      "total_points": 0,
-      "ownedByMe": false
-    },
-    {
       "id": 290,
       "web_name": "Slater",
       "team_short": "HUL",
@@ -11509,17 +11520,6 @@
       "captains": 0,
       "tripleCaptains": 0,
       "event_points": 0,
-      "total_points": 0,
-      "ownedByMe": false
-    },
-    {
-      "id": 229,
-      "web_name": "Tarkowski",
-      "team_short": "EVE",
-      "owners": 1,
-      "captains": 0,
-      "tripleCaptains": 0,
-      "event_points": 3,
       "total_points": 0,
       "ownedByMe": false
     },
@@ -11550,7 +11550,7 @@
     {
       "kickoff_time": "2026-12-19T12:30:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "home": "BRE",
       "away": "NEW",
       "home_score": 1,
@@ -11559,7 +11559,7 @@
     {
       "kickoff_time": "2026-12-19T15:00:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "home": "BOU",
       "away": "COV",
       "home_score": 1,
@@ -11568,7 +11568,7 @@
     {
       "kickoff_time": "2026-12-19T15:00:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "home": "LEE",
       "away": "FUL",
       "home_score": 3,
@@ -11577,7 +11577,7 @@
     {
       "kickoff_time": "2026-12-19T15:00:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "home": "MCI",
       "away": "HUL",
       "home_score": 2,
@@ -11586,7 +11586,7 @@
     {
       "kickoff_time": "2026-12-19T17:30:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "home": "LIV",
       "away": "TOT",
       "home_score": 2,
@@ -11595,7 +11595,7 @@
     {
       "kickoff_time": "2026-12-20T14:00:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "home": "BHA",
       "away": "IPS",
       "home_score": 4,
@@ -11604,7 +11604,7 @@
     {
       "kickoff_time": "2026-12-20T14:00:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "home": "NFO",
       "away": "EVE",
       "home_score": 2,
@@ -11613,7 +11613,7 @@
     {
       "kickoff_time": "2026-12-20T14:00:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "home": "SUN",
       "away": "CRY",
       "home_score": 2,
@@ -11622,7 +11622,7 @@
     {
       "kickoff_time": "2026-12-20T16:30:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "home": "ARS",
       "away": "MUN",
       "home_score": 3,
@@ -11631,7 +11631,7 @@
     {
       "kickoff_time": "2026-12-21T20:00:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "home": "CHE",
       "away": "AVL",
       "home_score": 0,
