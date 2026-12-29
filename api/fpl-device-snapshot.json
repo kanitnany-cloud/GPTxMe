@@ -1,27 +1,27 @@
 {
   "project": "AI x Kanitnan FPL Quest",
-  "updated_at_th": "2026-12-30T00:44:25.366+07:00",
-  "generated_at": "2026-12-29T17:44:25.366Z",
-  "gameweek": 17,
-  "deadline_th": "2026-12-26T18:00:00.000+07:00",
-  "deadline_utc": "2026-12-26T11:00:00Z",
-  "status": "final",
+  "updated_at_th": "2026-12-30T06:09:55.371+07:00",
+  "generated_at": "2026-12-29T23:09:55.371Z",
+  "gameweek": 18,
+  "deadline_th": "2026-12-30T01:00:00.000+07:00",
+  "deadline_utc": "2026-12-29T18:00:00Z",
+  "status": "provisional",
   "team": {
     "name": "Yedtsuna",
     "entry_id": 3944270,
     "rank": 2,
-    "points": 1084,
-    "gw_points": 55,
+    "points": 1110,
+    "gw_points": 26,
     "money_in_bank": "£0.2m",
     "confidence": null,
     "risk_level": "not_assessed"
   },
-  "starting_formation": "4-4-2",
+  "starting_formation": "3-4-3",
   "starting_xi": [
     {
-      "name": "Raya",
-      "club": "Arsenal",
-      "fixture": "CRY (A)",
+      "name": "Lammens",
+      "club": "Man Utd",
+      "fixture": "SUN (H)",
       "kit": null,
       "captain": false,
       "vice_captain": false
@@ -29,15 +29,7 @@
     {
       "name": "Gabriel",
       "club": "Arsenal",
-      "fixture": "CRY (A)",
-      "kit": null,
-      "captain": false,
-      "vice_captain": false
-    },
-    {
-      "name": "N.Williams",
-      "club": "Nott'm Forest",
-      "fixture": "MUN (A)",
+      "fixture": "FUL (A)",
       "kit": null,
       "captain": false,
       "vice_captain": false
@@ -45,39 +37,39 @@
     {
       "name": "Muharemović",
       "club": "Leeds",
-      "fixture": "AVL (A)",
-      "kit": null,
-      "captain": false,
-      "vice_captain": false
-    },
-    {
-      "name": "Hill",
-      "club": "Bournemouth",
-      "fixture": "TOT (A)",
-      "kit": null,
-      "captain": false,
-      "vice_captain": false
-    },
-    {
-      "name": "Wirtz",
-      "club": "Liverpool",
       "fixture": "HUL (A)",
       "kit": null,
       "captain": false,
       "vice_captain": false
     },
     {
-      "name": "Groß",
-      "club": "Brighton",
-      "fixture": "FUL (A)",
+      "name": "Justin",
+      "club": "Leeds",
+      "fixture": "HUL (A)",
       "kit": null,
       "captain": false,
-      "vice_captain": true
+      "vice_captain": false
     },
     {
-      "name": "Szoboszlai",
-      "club": "Liverpool",
-      "fixture": "HUL (A)",
+      "name": "Barnes",
+      "club": "Newcastle",
+      "fixture": "NFO (H)",
+      "kit": null,
+      "captain": false,
+      "vice_captain": false
+    },
+    {
+      "name": "B.Fernandes",
+      "club": "Man Utd",
+      "fixture": "SUN (H)",
+      "kit": null,
+      "captain": true,
+      "vice_captain": false
+    },
+    {
+      "name": "Neto",
+      "club": "Chelsea",
+      "fixture": "IPS (A)",
       "kit": null,
       "captain": false,
       "vice_captain": false
@@ -85,7 +77,15 @@
     {
       "name": "Ødegaard",
       "club": "Arsenal",
-      "fixture": "CRY (A)",
+      "fixture": "FUL (A)",
+      "kit": null,
+      "captain": false,
+      "vice_captain": false
+    },
+    {
+      "name": "Thiago",
+      "club": "Brentford",
+      "fixture": "COV (A)",
       "kit": null,
       "captain": false,
       "vice_captain": false
@@ -93,15 +93,15 @@
     {
       "name": "Haaland",
       "club": "Man City",
-      "fixture": "NEW (A)",
+      "fixture": "EVE (A)",
       "kit": null,
-      "captain": true,
-      "vice_captain": false
+      "captain": false,
+      "vice_captain": true
     },
     {
       "name": "Calvert-Lewin",
       "club": "Leeds",
-      "fixture": "AVL (A)",
+      "fixture": "HUL (A)",
       "kit": null,
       "captain": false,
       "vice_captain": false
@@ -109,26 +109,26 @@
   ],
   "bench": [
     "Verbruggen",
-    "Barnes",
-    "Jacquet",
-    "Barry"
+    "Maguire",
+    "Slater",
+    "O'Nien"
   ],
-  "captain": "Haaland",
-  "vice_captain": "Groß",
+  "captain": "B.Fernandes",
+  "vice_captain": "Haaland",
   "mini_league": {
     "id": 872362,
     "name": "AFC Premier",
     "leader": {
       "team": "ช่วยใจดีกับลุงหน่อย",
       "manager": "Palm Xavier",
-      "points": 1105,
+      "points": 1119,
       "captain": "Haaland"
     },
     "top": [
       {
         "rank": 1,
         "team": "ช่วยใจดีกับลุงหน่อย",
-        "points": 1105,
+        "points": 1119,
         "captain": "Haaland",
         "chips": [
           "bboost",
@@ -139,19 +139,20 @@
       {
         "rank": 2,
         "team": "Yedtsuna",
-        "points": 1084,
-        "captain": "Haaland",
+        "points": 1110,
+        "captain": "B.Fernandes",
         "chips": [
           "3xc",
           "wildcard",
-          "bboost"
+          "bboost",
+          "freehit"
         ]
       },
       {
         "rank": 3,
         "team": "Runner Up FC",
-        "points": 1062,
-        "captain": "João Pedro",
+        "points": 1079,
+        "captain": "B.Fernandes",
         "chips": [
           "bboost",
           "3xc",
@@ -162,8 +163,8 @@
       {
         "rank": 4,
         "team": "GrossProfit United",
-        "points": 1050,
-        "captain": "Thiago",
+        "points": 1062,
+        "captain": "Haaland",
         "chips": [
           "bboost",
           "wildcard",
@@ -173,18 +174,19 @@
       {
         "rank": 5,
         "team": "KC888",
-        "points": 1021,
-        "captain": "João Pedro",
+        "points": 1047,
+        "captain": "Haaland",
         "chips": [
           "3xc",
           "wildcard",
-          "freehit"
+          "freehit",
+          "bboost"
         ]
       },
       {
         "rank": 6,
         "team": "tamako-",
-        "points": 1015,
+        "points": 1028,
         "captain": "Haaland",
         "chips": [
           "bboost",
@@ -196,18 +198,19 @@
       {
         "rank": 7,
         "team": "RelegationBattle",
-        "points": 1004,
-        "captain": "João Pedro",
+        "points": 1020,
+        "captain": "Gabriel",
         "chips": [
           "bboost",
           "3xc",
-          "freehit"
+          "freehit",
+          "wildcard"
         ]
       },
       {
         "rank": 8,
         "team": "JedYubZ_WCC",
-        "points": 988,
+        "points": 997,
         "captain": "João Pedro",
         "chips": [
           "3xc",

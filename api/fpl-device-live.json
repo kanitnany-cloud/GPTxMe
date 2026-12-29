@@ -1,14 +1,14 @@
 {
   "project": "AI x Kanitnan FPL Quest",
-  "updated_at_th": "30/12/2569 00:44:23",
-  "gameweek": 17,
+  "updated_at_th": "30/12/2569 06:09:52",
+  "gameweek": 18,
   "team": {
     "name": "Yedtsuna",
     "entry_id": 3944270,
     "rank": 2,
-    "points": 1084,
-    "gw_points": 55,
-    "captain": "Haaland",
+    "points": 1110,
+    "gw_points": 26,
+    "captain": "B.Fernandes",
     "captain_multiplier": 2
   },
   "mini_league": {
@@ -17,14 +17,14 @@
     "leader": {
       "team": "ช่วยใจดีกับลุงหน่อย",
       "manager": "Palm Xavier",
-      "points": 1105,
+      "points": 1119,
       "captain": "Haaland"
     },
     "top": [
       {
         "rank": 1,
         "team": "ช่วยใจดีกับลุงหน่อย",
-        "points": 1105,
+        "points": 1119,
         "captain": "Haaland",
         "chips": [
           "bboost",
@@ -35,19 +35,20 @@
       {
         "rank": 2,
         "team": "Yedtsuna",
-        "points": 1084,
-        "captain": "Haaland",
+        "points": 1110,
+        "captain": "B.Fernandes",
         "chips": [
           "3xc",
           "wildcard",
-          "bboost"
+          "bboost",
+          "freehit"
         ]
       },
       {
         "rank": 3,
         "team": "Runner Up FC",
-        "points": 1062,
-        "captain": "João Pedro",
+        "points": 1079,
+        "captain": "B.Fernandes",
         "chips": [
           "bboost",
           "3xc",
@@ -58,8 +59,8 @@
       {
         "rank": 4,
         "team": "GrossProfit United",
-        "points": 1050,
-        "captain": "Thiago",
+        "points": 1062,
+        "captain": "Haaland",
         "chips": [
           "bboost",
           "wildcard",
@@ -69,18 +70,19 @@
       {
         "rank": 5,
         "team": "KC888",
-        "points": 1021,
-        "captain": "João Pedro",
+        "points": 1047,
+        "captain": "Haaland",
         "chips": [
           "3xc",
           "wildcard",
-          "freehit"
+          "freehit",
+          "bboost"
         ]
       },
       {
         "rank": 6,
         "team": "tamako-",
-        "points": 1015,
+        "points": 1028,
         "captain": "Haaland",
         "chips": [
           "bboost",
@@ -92,18 +94,19 @@
       {
         "rank": 7,
         "team": "RelegationBattle",
-        "points": 1004,
-        "captain": "João Pedro",
+        "points": 1020,
+        "captain": "Gabriel",
         "chips": [
           "bboost",
           "3xc",
-          "freehit"
+          "freehit",
+          "wildcard"
         ]
       },
       {
         "rank": 8,
         "team": "JedYubZ_WCC",
-        "points": 988,
+        "points": 997,
         "captain": "João Pedro",
         "chips": [
           "3xc",
@@ -116,72 +119,72 @@
   },
   "template_players": [
     {
-      "name": "Groß",
-      "club": "BHA",
-      "owners": 16,
-      "captains": 0,
-      "gw_points": 3,
-      "total_points": 45,
-      "owned_by_me": true
-    },
-    {
       "name": "Haaland",
       "club": "MCI",
       "owners": 15,
-      "captains": 6,
-      "gw_points": 12,
-      "total_points": 252,
+      "captains": 9,
+      "gw_points": 2,
+      "total_points": 48,
       "owned_by_me": true
+    },
+    {
+      "name": "Groß",
+      "club": "BHA",
+      "owners": 14,
+      "captains": 0,
+      "gw_points": 5,
+      "total_points": 55,
+      "owned_by_me": false
     },
     {
       "name": "De Cuyper",
       "club": "BHA",
       "owners": 14,
       "captains": 0,
-      "gw_points": 10,
-      "total_points": 140,
+      "gw_points": 2,
+      "total_points": 28,
       "owned_by_me": false
     },
     {
       "name": "Wirtz",
       "club": "LIV",
-      "owners": 11,
+      "owners": 10,
       "captains": 0,
-      "gw_points": 1,
-      "total_points": 11,
-      "owned_by_me": true
+      "gw_points": 0,
+      "total_points": 0,
+      "owned_by_me": false
     },
     {
       "name": "Verbruggen",
       "club": "BHA",
-      "owners": 10,
-      "captains": 0,
-      "gw_points": 7,
-      "total_points": 56,
-      "owned_by_me": true
-    },
-    {
-      "name": "Rogers",
-      "club": "CHE",
       "owners": 9,
-      "captains": 2,
-      "gw_points": 5,
-      "total_points": 55,
-      "owned_by_me": false
+      "captains": 0,
+      "gw_points": 2,
+      "total_points": 12,
+      "owned_by_me": true
     },
     {
       "name": "Barnes",
       "club": "NEW",
       "owners": 9,
       "captains": 0,
-      "gw_points": 2,
-      "total_points": 16,
+      "gw_points": 0,
+      "total_points": 0,
       "owned_by_me": true
     },
     {
-      "name": "Calafiori",
+      "name": "Gabriel",
       "club": "ARS",
-      "owners": 9,
+      "owners": 8,
+      "captains": 1,
+      "gw_points": 0,
+      "total_points": 0,
+      "owned_by_me": true
+    },
+    {
+      "name": "Rogers",
+      "club": "CHE",
+      "owners": 8,
       "captains": 0,
       "gw_points": 0,
       "total_points": 0,
@@ -190,94 +193,94 @@
   ],
   "fixtures": [
     {
-      "kickoff_time": "2026-12-26T12:30:00Z",
+      "kickoff_time": "2026-12-29T19:30:00Z",
       "started": true,
-      "finished": true,
-      "home": "AVL",
-      "away": "LEE",
-      "home_score": 2,
-      "away_score": 0
-    },
-    {
-      "kickoff_time": "2026-12-26T15:00:00Z",
-      "started": true,
-      "finished": true,
-      "home": "EVE",
-      "away": "SUN",
-      "home_score": 0,
-      "away_score": 2
-    },
-    {
-      "kickoff_time": "2026-12-26T15:00:00Z",
-      "started": true,
-      "finished": true,
-      "home": "FUL",
-      "away": "BHA",
-      "home_score": 0,
-      "away_score": 4
-    },
-    {
-      "kickoff_time": "2026-12-26T15:00:00Z",
-      "started": true,
-      "finished": true,
-      "home": "IPS",
-      "away": "BRE",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "kickoff_time": "2026-12-26T15:00:00Z",
-      "started": true,
-      "finished": true,
-      "home": "TOT",
-      "away": "BOU",
-      "home_score": 1,
-      "away_score": 0
-    },
-    {
-      "kickoff_time": "2026-12-26T17:30:00Z",
-      "started": true,
-      "finished": true,
+      "finished": false,
       "home": "HUL",
-      "away": "LIV",
+      "away": "LEE",
+      "home_score": 0,
+      "away_score": 5
+    },
+    {
+      "kickoff_time": "2026-12-29T19:30:00Z",
+      "started": true,
+      "finished": false,
+      "home": "TOT",
+      "away": "BHA",
       "home_score": 1,
       "away_score": 1
     },
     {
-      "kickoff_time": "2026-12-26T20:00:00Z",
+      "kickoff_time": "2026-12-29T20:15:00Z",
       "started": true,
-      "finished": true,
-      "home": "NEW",
+      "finished": false,
+      "home": "EVE",
       "away": "MCI",
-      "home_score": 1,
-      "away_score": 2
-    },
-    {
-      "kickoff_time": "2026-12-27T14:00:00Z",
-      "started": true,
-      "finished": true,
-      "home": "COV",
-      "away": "CHE",
-      "home_score": 1,
-      "away_score": 3
-    },
-    {
-      "kickoff_time": "2026-12-27T16:30:00Z",
-      "started": true,
-      "finished": true,
-      "home": "MUN",
-      "away": "NFO",
-      "home_score": 2,
+      "home_score": 0,
       "away_score": 0
     },
     {
-      "kickoff_time": "2026-12-27T19:00:00Z",
-      "started": true,
-      "finished": true,
+      "kickoff_time": "2026-12-30T19:30:00Z",
+      "started": false,
+      "finished": false,
+      "home": "COV",
+      "away": "BRE",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "kickoff_time": "2026-12-30T19:30:00Z",
+      "started": false,
+      "finished": false,
       "home": "CRY",
+      "away": "BOU",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "kickoff_time": "2026-12-30T19:30:00Z",
+      "started": false,
+      "finished": false,
+      "home": "FUL",
       "away": "ARS",
-      "home_score": 1,
-      "away_score": 1
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "kickoff_time": "2026-12-30T19:30:00Z",
+      "started": false,
+      "finished": false,
+      "home": "MUN",
+      "away": "SUN",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "kickoff_time": "2026-12-30T19:30:00Z",
+      "started": false,
+      "finished": false,
+      "home": "NEW",
+      "away": "NFO",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "kickoff_time": "2026-12-30T20:15:00Z",
+      "started": false,
+      "finished": false,
+      "home": "AVL",
+      "away": "LIV",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "kickoff_time": "2026-12-30T20:15:00Z",
+      "started": false,
+      "finished": false,
+      "home": "IPS",
+      "away": "CHE",
+      "home_score": null,
+      "away_score": null
     }
   ],
   "strategy": {
