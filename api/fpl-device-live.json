@@ -1,13 +1,13 @@
 {
   "project": "AI x Kanitnan FPL Quest",
-  "updated_at_th": "31/12/2569 07:34:47",
+  "updated_at_th": "31/12/2569 23:00:18",
   "gameweek": 18,
   "team": {
     "name": "Yedtsuna",
     "entry_id": 3944270,
-    "rank": 1,
-    "points": 1175,
-    "gw_points": 91,
+    "rank": 2,
+    "points": 1171,
+    "gw_points": 87,
     "captain": "B.Fernandes",
     "captain_multiplier": 2
   },
@@ -15,26 +15,14 @@
     "id": 872362,
     "name": "AFC Premier",
     "leader": {
-      "team": "Yedtsuna",
-      "manager": "Kanitnan Yamjongkol",
-      "points": 1175,
-      "captain": "B.Fernandes"
+      "team": "ช่วยใจดีกับลุงหน่อย",
+      "manager": "Palm Xavier",
+      "points": 1174,
+      "captain": "Haaland"
     },
     "top": [
       {
         "rank": 1,
-        "team": "Yedtsuna",
-        "points": 1175,
-        "captain": "B.Fernandes",
-        "chips": [
-          "3xc",
-          "wildcard",
-          "bboost",
-          "freehit"
-        ]
-      },
-      {
-        "rank": 2,
         "team": "ช่วยใจดีกับลุงหน่อย",
         "points": 1174,
         "captain": "Haaland",
@@ -45,9 +33,21 @@
         ]
       },
       {
+        "rank": 2,
+        "team": "Yedtsuna",
+        "points": 1171,
+        "captain": "B.Fernandes",
+        "chips": [
+          "3xc",
+          "wildcard",
+          "bboost",
+          "freehit"
+        ]
+      },
+      {
         "rank": 3,
         "team": "Runner Up FC",
-        "points": 1147,
+        "points": 1143,
         "captain": "B.Fernandes",
         "chips": [
           "bboost",
@@ -70,7 +70,7 @@
       {
         "rank": 5,
         "team": "KC888",
-        "points": 1089,
+        "points": 1088,
         "captain": "Haaland",
         "chips": [
           "3xc",
@@ -106,7 +106,7 @@
       {
         "rank": 8,
         "team": "Sarumann",
-        "points": 1056,
+        "points": 1051,
         "captain": "B.Fernandes",
         "chips": [
           "3xc",
@@ -133,7 +133,7 @@
       "owners": 14,
       "captains": 0,
       "gw_points": 5,
-      "total_points": 55,
+      "total_points": 60,
       "owned_by_me": false
     },
     {
@@ -151,7 +151,7 @@
       "owners": 10,
       "captains": 0,
       "gw_points": 16,
-      "total_points": 144,
+      "total_points": 160,
       "owned_by_me": false
     },
     {
@@ -186,8 +186,8 @@
       "club": "CHE",
       "owners": 8,
       "captains": 0,
-      "gw_points": 17,
-      "total_points": 136,
+      "gw_points": 16,
+      "total_points": 128,
       "owned_by_me": false
     }
   ],
@@ -195,7 +195,7 @@
     {
       "kickoff_time": "2026-12-29T19:30:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "home": "HUL",
       "away": "LEE",
       "home_score": 0,
@@ -204,7 +204,7 @@
     {
       "kickoff_time": "2026-12-29T19:30:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "home": "TOT",
       "away": "BHA",
       "home_score": 1,
@@ -213,7 +213,7 @@
     {
       "kickoff_time": "2026-12-29T20:15:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "home": "EVE",
       "away": "MCI",
       "home_score": 0,
@@ -222,7 +222,7 @@
     {
       "kickoff_time": "2026-12-30T19:30:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "home": "COV",
       "away": "BRE",
       "home_score": 1,
@@ -231,7 +231,7 @@
     {
       "kickoff_time": "2026-12-30T19:30:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "home": "CRY",
       "away": "BOU",
       "home_score": 0,
@@ -240,7 +240,7 @@
     {
       "kickoff_time": "2026-12-30T19:30:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "home": "FUL",
       "away": "ARS",
       "home_score": 1,
@@ -249,7 +249,7 @@
     {
       "kickoff_time": "2026-12-30T19:30:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "home": "MUN",
       "away": "SUN",
       "home_score": 2,
@@ -258,7 +258,7 @@
     {
       "kickoff_time": "2026-12-30T19:30:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "home": "NEW",
       "away": "NFO",
       "home_score": 2,
@@ -267,7 +267,7 @@
     {
       "kickoff_time": "2026-12-30T20:15:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "home": "AVL",
       "away": "LIV",
       "home_score": 2,
@@ -276,7 +276,7 @@
     {
       "kickoff_time": "2026-12-30T20:15:00Z",
       "started": true,
-      "finished": false,
+      "finished": true,
       "home": "IPS",
       "away": "CHE",
       "home_score": 0,
