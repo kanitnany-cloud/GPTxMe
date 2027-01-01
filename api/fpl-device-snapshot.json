@@ -1,27 +1,27 @@
 {
   "project": "AI x Kanitnan FPL Quest",
-  "updated_at_th": "2027-01-01T18:39:43.278+07:00",
-  "generated_at": "2027-01-01T11:39:43.278Z",
-  "gameweek": 18,
-  "deadline_th": "2026-12-30T01:00:00.000+07:00",
-  "deadline_utc": "2026-12-29T18:00:00Z",
-  "status": "final",
+  "updated_at_th": "2027-01-02T02:29:42.449+07:00",
+  "generated_at": "2027-01-01T19:29:42.449Z",
+  "gameweek": 19,
+  "deadline_th": "2027-01-02T01:30:00.000+07:00",
+  "deadline_utc": "2027-01-01T18:30:00Z",
+  "status": "provisional",
   "team": {
     "name": "Yedtsuna",
     "entry_id": 3944270,
     "rank": 2,
     "points": 1171,
-    "gw_points": 87,
-    "money_in_bank": "£0.2m",
+    "gw_points": 0,
+    "money_in_bank": "£0.1m",
     "confidence": null,
     "risk_level": "not_assessed"
   },
   "starting_formation": "3-4-3",
   "starting_xi": [
     {
-      "name": "Lammens",
-      "club": "Man Utd",
-      "fixture": "SUN (H)",
+      "name": "Trafford",
+      "club": "Leeds",
+      "fixture": "EVE (H)",
       "kit": null,
       "captain": false,
       "vice_captain": false
@@ -29,7 +29,7 @@
     {
       "name": "Gabriel",
       "club": "Arsenal",
-      "fixture": "FUL (A)",
+      "fixture": "IPS (H)",
       "kit": null,
       "captain": false,
       "vice_captain": false
@@ -37,39 +37,39 @@
     {
       "name": "Muharemović",
       "club": "Leeds",
-      "fixture": "HUL (A)",
+      "fixture": "EVE (H)",
       "kit": null,
       "captain": false,
       "vice_captain": false
     },
     {
-      "name": "Justin",
-      "club": "Leeds",
-      "fixture": "HUL (A)",
+      "name": "De Cuyper",
+      "club": "Brighton",
+      "fixture": "MUN (H)",
       "kit": null,
       "captain": false,
       "vice_captain": false
     },
     {
-      "name": "Barnes",
-      "club": "Newcastle",
-      "fixture": "NFO (H)",
-      "kit": null,
-      "captain": false,
-      "vice_captain": false
-    },
-    {
-      "name": "B.Fernandes",
-      "club": "Man Utd",
-      "fixture": "SUN (H)",
+      "name": "Wirtz",
+      "club": "Liverpool",
+      "fixture": "COV (H)",
       "kit": null,
       "captain": true,
       "vice_captain": false
     },
     {
-      "name": "Neto",
-      "club": "Chelsea",
-      "fixture": "IPS (A)",
+      "name": "Groß",
+      "club": "Brighton",
+      "fixture": "MUN (H)",
+      "kit": null,
+      "captain": false,
+      "vice_captain": false
+    },
+    {
+      "name": "Szoboszlai",
+      "club": "Liverpool",
+      "fixture": "COV (H)",
       "kit": null,
       "captain": false,
       "vice_captain": false
@@ -77,7 +77,7 @@
     {
       "name": "Ødegaard",
       "club": "Arsenal",
-      "fixture": "FUL (A)",
+      "fixture": "IPS (H)",
       "kit": null,
       "captain": false,
       "vice_captain": false
@@ -85,7 +85,7 @@
     {
       "name": "Thiago",
       "club": "Brentford",
-      "fixture": "COV (A)",
+      "fixture": "CRY (H)",
       "kit": null,
       "captain": false,
       "vice_captain": false
@@ -93,7 +93,7 @@
     {
       "name": "Haaland",
       "club": "Man City",
-      "fixture": "EVE (A)",
+      "fixture": "TOT (H)",
       "kit": null,
       "captain": false,
       "vice_captain": true
@@ -101,7 +101,7 @@
     {
       "name": "Calvert-Lewin",
       "club": "Leeds",
-      "fixture": "HUL (A)",
+      "fixture": "EVE (H)",
       "kit": null,
       "captain": false,
       "vice_captain": false
@@ -109,11 +109,11 @@
   ],
   "bench": [
     "Verbruggen",
-    "Maguire",
-    "Slater",
-    "O'Nien"
+    "Jacquet",
+    "N.Williams",
+    "Damsgaard"
   ],
-  "captain": "B.Fernandes",
+  "captain": "Wirtz",
   "vice_captain": "Haaland",
   "mini_league": {
     "id": 872362,
@@ -122,25 +122,26 @@
       "team": "ช่วยใจดีกับลุงหน่อย",
       "manager": "Palm Xavier",
       "points": 1174,
-      "captain": "Haaland"
+      "captain": "Wirtz"
     },
     "top": [
       {
         "rank": 1,
         "team": "ช่วยใจดีกับลุงหน่อย",
         "points": 1174,
-        "captain": "Haaland",
+        "captain": "Wirtz",
         "chips": [
           "bboost",
           "3xc",
-          "wildcard"
+          "wildcard",
+          "freehit"
         ]
       },
       {
         "rank": 2,
         "team": "Yedtsuna",
         "points": 1171,
-        "captain": "B.Fernandes",
+        "captain": "Wirtz",
         "chips": [
           "3xc",
           "wildcard",
@@ -152,7 +153,7 @@
         "rank": 3,
         "team": "Runner Up FC",
         "points": 1143,
-        "captain": "B.Fernandes",
+        "captain": "Wirtz",
         "chips": [
           "bboost",
           "3xc",
@@ -164,18 +165,19 @@
         "rank": 4,
         "team": "GrossProfit United",
         "points": 1099,
-        "captain": "Haaland",
+        "captain": "Wirtz",
         "chips": [
           "bboost",
           "wildcard",
-          "3xc"
+          "3xc",
+          "freehit"
         ]
       },
       {
         "rank": 5,
         "team": "KC888",
-        "points": 1088,
-        "captain": "Haaland",
+        "points": 1084,
+        "captain": "João Pedro",
         "chips": [
           "3xc",
           "wildcard",
@@ -187,7 +189,7 @@
         "rank": 6,
         "team": "tamako-",
         "points": 1076,
-        "captain": "Haaland",
+        "captain": "João Pedro",
         "chips": [
           "bboost",
           "freehit",
@@ -199,7 +201,7 @@
         "rank": 7,
         "team": "RelegationBattle",
         "points": 1056,
-        "captain": "Gabriel",
+        "captain": "Wirtz",
         "chips": [
           "bboost",
           "3xc",
@@ -209,14 +211,14 @@
       },
       {
         "rank": 8,
-        "team": "Sarumann",
-        "points": 1051,
-        "captain": "B.Fernandes",
+        "team": "JedYubZ_WCC",
+        "points": 1049,
+        "captain": "Wirtz",
         "chips": [
           "3xc",
+          "freehit",
           "wildcard",
-          "bboost",
-          "freehit"
+          "bboost"
         ]
       }
     ]
