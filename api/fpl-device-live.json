@@ -1,13 +1,13 @@
 {
   "project": "AI x Kanitnan FPL Quest",
-  "updated_at_th": "2/1/2570 02:29:41",
+  "updated_at_th": "2/1/2570 07:54:09",
   "gameweek": 19,
   "team": {
     "name": "Yedtsuna",
     "entry_id": 3944270,
-    "rank": 2,
-    "points": 1171,
-    "gw_points": 0,
+    "rank": 1,
+    "points": 1187,
+    "gw_points": 16,
     "captain": "Wirtz",
     "captain_multiplier": 2
   },
@@ -15,33 +15,33 @@
     "id": 872362,
     "name": "AFC Premier",
     "leader": {
-      "team": "ช่วยใจดีกับลุงหน่อย",
-      "manager": "Palm Xavier",
-      "points": 1174,
+      "team": "Yedtsuna",
+      "manager": "Kanitnan Yamjongkol",
+      "points": 1187,
       "captain": "Wirtz"
     },
     "top": [
       {
         "rank": 1,
-        "team": "ช่วยใจดีกับลุงหน่อย",
-        "points": 1174,
+        "team": "Yedtsuna",
+        "points": 1187,
         "captain": "Wirtz",
         "chips": [
-          "bboost",
           "3xc",
           "wildcard",
+          "bboost",
           "freehit"
         ]
       },
       {
         "rank": 2,
-        "team": "Yedtsuna",
-        "points": 1171,
+        "team": "ช่วยใจดีกับลุงหน่อย",
+        "points": 1178,
         "captain": "Wirtz",
         "chips": [
+          "bboost",
           "3xc",
           "wildcard",
-          "bboost",
           "freehit"
         ]
       },
@@ -60,7 +60,7 @@
       {
         "rank": 4,
         "team": "GrossProfit United",
-        "points": 1099,
+        "points": 1103,
         "captain": "Wirtz",
         "chips": [
           "bboost",
@@ -72,7 +72,7 @@
       {
         "rank": 5,
         "team": "KC888",
-        "points": 1084,
+        "points": 1096,
         "captain": "João Pedro",
         "chips": [
           "3xc",
@@ -84,7 +84,7 @@
       {
         "rank": 6,
         "team": "tamako-",
-        "points": 1076,
+        "points": 1078,
         "captain": "João Pedro",
         "chips": [
           "bboost",
@@ -96,7 +96,7 @@
       {
         "rank": 7,
         "team": "RelegationBattle",
-        "points": 1056,
+        "points": 1070,
         "captain": "Wirtz",
         "chips": [
           "bboost",
@@ -107,14 +107,14 @@
       },
       {
         "rank": 8,
-        "team": "JedYubZ_WCC",
-        "points": 1049,
+        "team": "Sarumann",
+        "points": 1065,
         "captain": "Wirtz",
         "chips": [
           "3xc",
-          "freehit",
           "wildcard",
-          "bboost"
+          "bboost",
+          "freehit"
         ]
       }
     ]
@@ -175,17 +175,17 @@
       "owned_by_me": false
     },
     {
-      "name": "Calafiori",
-      "club": "ARS",
+      "name": "Trafford",
+      "club": "LEE",
       "owners": 7,
       "captains": 0,
-      "gw_points": 0,
-      "total_points": 0,
-      "owned_by_me": false
+      "gw_points": 2,
+      "total_points": 10,
+      "owned_by_me": true
     },
     {
-      "name": "Rogers",
-      "club": "CHE",
+      "name": "Calafiori",
+      "club": "ARS",
       "owners": 7,
       "captains": 0,
       "gw_points": 0,
@@ -196,12 +196,12 @@
   "fixtures": [
     {
       "kickoff_time": "2027-01-01T20:00:00Z",
-      "started": false,
+      "started": true,
       "finished": false,
       "home": "LEE",
       "away": "EVE",
-      "home_score": null,
-      "away_score": null
+      "home_score": 3,
+      "away_score": 1
     },
     {
       "kickoff_time": "2027-01-02T12:30:00Z",
