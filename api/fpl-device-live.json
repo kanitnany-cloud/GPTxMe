@@ -1,13 +1,13 @@
 {
   "project": "AI x Kanitnan FPL Quest",
-  "updated_at_th": "2/1/2570 14:32:20",
+  "updated_at_th": "2/1/2570 22:07:36",
   "gameweek": 19,
   "team": {
     "name": "Yedtsuna",
     "entry_id": 3944270,
     "rank": 1,
-    "points": 1187,
-    "gw_points": 16,
+    "points": 1212,
+    "gw_points": 41,
     "captain": "Wirtz",
     "captain_multiplier": 2
   },
@@ -17,14 +17,14 @@
     "leader": {
       "team": "Yedtsuna",
       "manager": "Kanitnan Yamjongkol",
-      "points": 1187,
+      "points": 1212,
       "captain": "Wirtz"
     },
     "top": [
       {
         "rank": 1,
         "team": "Yedtsuna",
-        "points": 1187,
+        "points": 1212,
         "captain": "Wirtz",
         "chips": [
           "3xc",
@@ -36,7 +36,7 @@
       {
         "rank": 2,
         "team": "ช่วยใจดีกับลุงหน่อย",
-        "points": 1178,
+        "points": 1204,
         "captain": "Wirtz",
         "chips": [
           "bboost",
@@ -48,7 +48,7 @@
       {
         "rank": 3,
         "team": "Runner Up FC",
-        "points": 1143,
+        "points": 1163,
         "captain": "Wirtz",
         "chips": [
           "bboost",
@@ -59,20 +59,8 @@
       },
       {
         "rank": 4,
-        "team": "GrossProfit United",
-        "points": 1103,
-        "captain": "Wirtz",
-        "chips": [
-          "bboost",
-          "wildcard",
-          "3xc",
-          "freehit"
-        ]
-      },
-      {
-        "rank": 5,
         "team": "KC888",
-        "points": 1096,
+        "points": 1118,
         "captain": "João Pedro",
         "chips": [
           "3xc",
@@ -82,9 +70,21 @@
         ]
       },
       {
+        "rank": 5,
+        "team": "GrossProfit United",
+        "points": 1113,
+        "captain": "Wirtz",
+        "chips": [
+          "bboost",
+          "wildcard",
+          "3xc",
+          "freehit"
+        ]
+      },
+      {
         "rank": 6,
         "team": "tamako-",
-        "points": 1078,
+        "points": 1092,
         "captain": "João Pedro",
         "chips": [
           "bboost",
@@ -96,7 +96,7 @@
       {
         "rank": 7,
         "team": "RelegationBattle",
-        "points": 1070,
+        "points": 1086,
         "captain": "Wirtz",
         "chips": [
           "bboost",
@@ -108,7 +108,7 @@
       {
         "rank": 8,
         "team": "Sarumann",
-        "points": 1065,
+        "points": 1079,
         "captain": "Wirtz",
         "chips": [
           "3xc",
@@ -134,8 +134,8 @@
       "club": "BHA",
       "owners": 14,
       "captains": 0,
-      "gw_points": 0,
-      "total_points": 0,
+      "gw_points": 7,
+      "total_points": 84,
       "owned_by_me": true
     },
     {
@@ -143,8 +143,8 @@
       "club": "LIV",
       "owners": 13,
       "captains": 10,
-      "gw_points": 0,
-      "total_points": 0,
+      "gw_points": 1,
+      "total_points": 23,
       "owned_by_me": true
     },
     {
@@ -152,8 +152,8 @@
       "club": "BHA",
       "owners": 13,
       "captains": 0,
-      "gw_points": 0,
-      "total_points": 0,
+      "gw_points": 12,
+      "total_points": 132,
       "owned_by_me": true
     },
     {
@@ -161,8 +161,8 @@
       "club": "ARS",
       "owners": 10,
       "captains": 0,
-      "gw_points": 0,
-      "total_points": 0,
+      "gw_points": 1,
+      "total_points": 10,
       "owned_by_me": true
     },
     {
@@ -184,13 +184,13 @@
       "owned_by_me": true
     },
     {
-      "name": "Calafiori",
-      "club": "ARS",
+      "name": "Verbruggen",
+      "club": "BHA",
       "owners": 7,
       "captains": 0,
-      "gw_points": 0,
-      "total_points": 0,
-      "owned_by_me": false
+      "gw_points": 2,
+      "total_points": 8,
+      "owned_by_me": true
     }
   ],
   "fixtures": [
@@ -205,57 +205,57 @@
     },
     {
       "kickoff_time": "2027-01-02T12:30:00Z",
-      "started": false,
+      "started": true,
       "finished": false,
       "home": "BHA",
       "away": "MUN",
-      "home_score": null,
-      "away_score": null
+      "home_score": 4,
+      "away_score": 2
     },
     {
       "kickoff_time": "2027-01-02T15:00:00Z",
-      "started": false,
+      "started": true,
       "finished": false,
       "home": "ARS",
       "away": "IPS",
-      "home_score": null,
-      "away_score": null
+      "home_score": 0,
+      "away_score": 0
     },
     {
       "kickoff_time": "2027-01-02T15:00:00Z",
-      "started": false,
+      "started": true,
       "finished": false,
       "home": "BRE",
       "away": "CRY",
-      "home_score": null,
-      "away_score": null
+      "home_score": 0,
+      "away_score": 0
     },
     {
       "kickoff_time": "2027-01-02T15:00:00Z",
-      "started": false,
+      "started": true,
       "finished": false,
       "home": "LIV",
       "away": "COV",
-      "home_score": null,
-      "away_score": null
+      "home_score": 0,
+      "away_score": 0
     },
     {
       "kickoff_time": "2027-01-02T15:00:00Z",
-      "started": false,
+      "started": true,
       "finished": false,
       "home": "NFO",
       "away": "FUL",
-      "home_score": null,
-      "away_score": null
+      "home_score": 0,
+      "away_score": 0
     },
     {
       "kickoff_time": "2027-01-02T15:00:00Z",
-      "started": false,
+      "started": true,
       "finished": false,
       "home": "SUN",
       "away": "HUL",
-      "home_score": null,
-      "away_score": null
+      "home_score": 0,
+      "away_score": 0
     },
     {
       "kickoff_time": "2027-01-02T17:30:00Z",
